@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://brgjndy0mp3yb"
+path="res://.godot/imported/Crazy Pickle - Silly Sausage (Resausaged).ogg-58aeed7d59fdd21cdc921fa04bb13def.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Crazy Pickle - Silly Sausage (Resausaged).ogg"
+dest_files=["res://.godot/imported/Crazy Pickle - Silly Sausage (Resausaged).ogg-58aeed7d59fdd21cdc921fa04bb13def.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.35
+bpm=0.0
+beat_count=0
+bar_beats=4

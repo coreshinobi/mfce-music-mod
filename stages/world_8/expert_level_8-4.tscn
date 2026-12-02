@@ -168,7 +168,7 @@ script = ExtResource("20_cjelg")
 creation_nodepack = ExtResource("49_cjelg")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_hk6ul"]
+[sub_resource type="Resource" id="Resource_qnykm"]
 resource_local_to_scene = true
 script = ExtResource("20_cjelg")
 creation_nodepack = ExtResource("30_ws6nv")
@@ -192,7 +192,6 @@ volume_db = Array[float]([0.0])
 layer = 11
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_25ek7")]
-text = Array[String](["Unknown Modland Artist - Kyxi Techno #1"])
 
 [node name="Mario" parent="." unique_id=963192229 instance=ExtResource("5_xgxqh")]
 position = Vector2(192, 400)
@@ -1009,7 +1008,7 @@ position = Vector2(5872, 208)
 position = Vector2(4016, 208)
 result_counter_value = 1.0
 max_items = 1
-result = SubResource("Resource_hk6ul")
+result = SubResource("Resource_qnykm")
 
 [connection signal="scroll_stopped" from="Path2D/PathFollow2D" to="Layer0" method="set_process_mode" binds= [4]]
 

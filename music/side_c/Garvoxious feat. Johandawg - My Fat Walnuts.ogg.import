@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dbakmva5o5chw"
+path="res://.godot/imported/Garvoxious feat. Johandawg - My Fat Walnuts.ogg-e4bb1af80aa1915d297b30ffbab04df3.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/Garvoxious feat. Johandawg - My Fat Walnuts.ogg"
+dest_files=["res://.godot/imported/Garvoxious feat. Johandawg - My Fat Walnuts.ogg-e4bb1af80aa1915d297b30ffbab04df3.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -15,7 +15,9 @@
 [ext_resource type="AudioStream" uid="uid://cfbym2rmb6io3" path="res://music/newermod/toal nkor - paradise bird.xm" id="9_33mf5"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_bx07w"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="9_tel57"]
+[ext_resource type="AudioStream" uid="uid://dbakmva5o5chw" path="res://music/side_c/Garvoxious feat. Johandawg - My Fat Walnuts.ogg" id="10_07bax"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_idx82"]
+[ext_resource type="AudioStream" uid="uid://crk2hqljvly0i" path="res://music/side_c/ronny - funky!.mod" id="11_aoa8x"]
 [ext_resource type="TileSet" uid="uid://bkax37l1q8oni" path="res://engine/tilesets/underground/underground.tres" id="11_qwjdh"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="12_8aahq"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="12_ua0kn"]
@@ -106,13 +108,13 @@ gradient = SubResource("Gradient_5c5uj")
 height = 18
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_jbnu4"]
+[sub_resource type="Resource" id="Resource_8f5jt"]
 resource_local_to_scene = true
 script = ExtResource("25_dpbfw")
 creation_nodepack = ExtResource("24_412ap")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_8aahq"]
+[sub_resource type="Resource" id="Resource_xs1jy"]
 resource_local_to_scene = true
 script = ExtResource("25_dpbfw")
 creation_fallback_node = ExtResource("26_2fvdu")
@@ -223,13 +225,13 @@ tweaked_completion_music = ExtResource("5_fe86e")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_jbnu4"), ExtResource("6_jbnu4"), ExtResource("7_8aahq")])
 music_var_2 = Array[Resource]([ExtResource("6_laf2w"), ExtResource("6_laf2w"), ExtResource("7_33mf5")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("10_07bax"), ExtResource("10_07bax"), ExtResource("11_aoa8x")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0, 0.0, 0.8])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
-var_3_start_from_sec = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.0, 0.0, 1.6])
+var_3_start_from_sec = Array[float]([])
 boss_music_var_1 = null
 boss_music_var_2 = null
 boss_music_var_3 = null
@@ -1533,11 +1535,11 @@ position = Vector2(592, 112)
 
 [node name="QuestionBlock" parent="." unique_id=1887936978 instance=ExtResource("23_iq25h")]
 position = Vector2(592, 304)
-result = SubResource("Resource_jbnu4")
+result = SubResource("Resource_8f5jt")
 
 [node name="QuestionBlock2" parent="." unique_id=1334342450 instance=ExtResource("23_iq25h")]
 position = Vector2(4240, 176)
-result = SubResource("Resource_8aahq")
+result = SubResource("Resource_xs1jy")
 
 [node name="CheepBlue" parent="." unique_id=1946420876 instance=ExtResource("28_5vgec")]
 position = Vector2(976, 336)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://davuqrjgylo6m"
+path="res://.godot/imported/ShlorpTWOosh - MEGALOVANIA (ALTERNATE) [Cover].ogg-c585c069ec4e0804ce471082c0c96505.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/ShlorpTWOosh - MEGALOVANIA (ALTERNATE) [Cover].ogg"
+dest_files=["res://.godot/imported/ShlorpTWOosh - MEGALOVANIA (ALTERNATE) [Cover].ogg-c585c069ec4e0804ce471082c0c96505.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

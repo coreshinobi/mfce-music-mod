@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bjsf641jgfa1q"
+path="res://.godot/imported/marley jauz (ft. felfeb) - castle & fortress.ogg-2dced2c20d0b37429ad0bdf02642a4a3.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/marley jauz (ft. felfeb) - castle & fortress.ogg"
+dest_files=["res://.godot/imported/marley jauz (ft. felfeb) - castle & fortress.ogg-2dced2c20d0b37429ad0bdf02642a4a3.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

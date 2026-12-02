@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_ypccd"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_nloet"]
 [ext_resource type="AudioStream" uid="uid://vsiuftbtmu28" path="res://music/newermod/iteachvader - Objection Funk (Instrumental).ogg" id="6_roepk"]
+[ext_resource type="AudioStream" uid="uid://b0qm10fkarh4t" path="res://music/side_a/Ghost Trick - Changing Fate (8 Hours Slight Edit).ogg" id="6_wwy81"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_wjw7s"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_wwy81"]
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="9_cfor1"]
@@ -41,7 +42,7 @@ height = 480
 fill_from = Vector2(1, 0)
 fill_to = Vector2(1, 1)
 
-[sub_resource type="Resource" id="Resource_roepk"]
+[sub_resource type="Resource" id="Resource_irnp4"]
 resource_local_to_scene = true
 script = ExtResource("19_u3e7d")
 creation_nodepack = ExtResource("18_3ulbo")
@@ -62,7 +63,7 @@ jump_to_scene = "res://stages/extra/hardcore_2/hardcore_2.tscn"
 script = ExtResource("3_2sqaq")
 tweaked_completion_music = ExtResource("4_xln5m")
 ignore_fade_in_tweak = false
-music_var_1 = Array[Resource]([])
+music_var_1 = Array[Resource]([ExtResource("6_wwy81")])
 music_var_2 = Array[Resource]([])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
@@ -180,7 +181,7 @@ metadata/_edit_pinned_properties_ = [&"medium", &"minimum", &"maximum"]
 
 [node name="QuestionBlockLife" parent="." unique_id=1511535961 instance=ExtResource("17_ub02r")]
 position = Vector2(6640, 208)
-result = SubResource("Resource_roepk")
+result = SubResource("Resource_irnp4")
 initially_visible_and_solid = false
 exists_once = true
 

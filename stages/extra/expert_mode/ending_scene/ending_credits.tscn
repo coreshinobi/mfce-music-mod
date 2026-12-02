@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmmdbn3mplkrh" path="res://stages/extra/expert_mode/ending_scene/ending_credits.gd" id="1_3wkjl"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="1_jvknq"]
+[ext_resource type="AudioStream" uid="uid://laxl0b8l7078" path="res://music/side_b/Area 51 DNA - Beyond The Stars.xm" id="3_4ehtj"]
 [ext_resource type="Texture2D" uid="uid://b0iqsi0hiekpd" path="res://gfx/cutscene/toad_balloon.png" id="3_175al"]
 [ext_resource type="AudioStream" uid="uid://crieov7cxxcpg" path="res://music/newermod/Denes Nagy @ Wendetta 2175 - Nevermind.MOD" id="3_lw1ue"]
 [ext_resource type="Texture2D" uid="uid://eidowujcvgat" path="res://objects/final_boss_cell/textures/cell_peach_walking.png" id="4_22aeb"]
@@ -627,6 +628,8 @@ goto_path = "res://stages/main_menu/main_menu.tscn"
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1888355422]
 script = ExtResource("1_jvknq")
+music_var_2 = Array[Resource]([ExtResource("3_4ehtj")])
+var_2_volume_db = Array[float]([6.8])
 music = Array[Resource]([ExtResource("3_lw1ue")])
 volume_db = Array[float]([0.0])
 

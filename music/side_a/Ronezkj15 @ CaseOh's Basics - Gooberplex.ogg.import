@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://chv3fsojlpu5p"
+path="res://.godot/imported/Ronezkj15 @ CaseOh's Basics - Gooberplex.ogg-2205464cd7f18d8f22c7783f161c53f6.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Ronezkj15 @ CaseOh's Basics - Gooberplex.ogg"
+dest_files=["res://.godot/imported/Ronezkj15 @ CaseOh's Basics - Gooberplex.ogg-2205464cd7f18d8f22c7783f161c53f6.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=3.2800000000000002
+bpm=0.0
+beat_count=0
+bar_beats=4

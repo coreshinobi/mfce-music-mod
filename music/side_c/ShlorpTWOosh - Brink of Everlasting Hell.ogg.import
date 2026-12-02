@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dvp3xhm65avmc"
+path="res://.godot/imported/ShlorpTWOosh - Brink of Everlasting Hell.ogg-2b89ab718004caf84a21212cada82e3e.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/ShlorpTWOosh - Brink of Everlasting Hell.ogg"
+dest_files=["res://.godot/imported/ShlorpTWOosh - Brink of Everlasting Hell.ogg-2b89ab718004caf84a21212cada82e3e.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=17.29
+bpm=0.0
+beat_count=0
+bar_beats=4
