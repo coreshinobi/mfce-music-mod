@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://day41fctvlqwt"
+path="res://.godot/imported/Jester's Challenge - Boss.ogg-61d0bd0046870e2358141d8a79a82ffb.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Jester's Challenge - Boss.ogg"
+dest_files=["res://.godot/imported/Jester's Challenge - Boss.ogg-61d0bd0046870e2358141d8a79a82ffb.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

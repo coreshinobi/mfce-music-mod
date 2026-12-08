@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bblg8jjd6o6a7"
+path="res://.godot/imported/Duke Nukem 2 - You Be Dead!.ogg-d2300361c7d24203894dd4f941395144.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Duke Nukem 2 - You Be Dead!.ogg"
+dest_files=["res://.godot/imported/Duke Nukem 2 - You Be Dead!.ogg-d2300361c7d24203894dd4f941395144.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

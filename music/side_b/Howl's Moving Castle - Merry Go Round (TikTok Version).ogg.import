@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cv6vxdhvsrc2d"
+path="res://.godot/imported/Howl's Moving Castle - Merry Go Round (TikTok Version).ogg-f9e0ab3d97d32baf702d824ec44642dc.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/Howl's Moving Castle - Merry Go Round (TikTok Version).ogg"
+dest_files=["res://.godot/imported/Howl's Moving Castle - Merry Go Round (TikTok Version).ogg-f9e0ab3d97d32baf702d824ec44642dc.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

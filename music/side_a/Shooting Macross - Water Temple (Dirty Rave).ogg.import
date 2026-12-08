@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://r6np4v6cci15"
+path="res://.godot/imported/Shooting Macross - Water Temple (Dirty Rave).ogg-23cc880dc102993c1bf3f0e9cd2e12ef.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Shooting Macross - Water Temple (Dirty Rave).ogg"
+dest_files=["res://.godot/imported/Shooting Macross - Water Temple (Dirty Rave).ogg-23cc880dc102993c1bf3f0e9cd2e12ef.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=31.598
+bpm=0.0
+beat_count=0
+bar_beats=4

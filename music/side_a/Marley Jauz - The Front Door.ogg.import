@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://myfsud7dl4g3"
+path="res://.godot/imported/Marley Jauz - The Front Door.ogg-dafd26ca9a93db283307b7a191ce33b5.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Marley Jauz - The Front Door.ogg"
+dest_files=["res://.godot/imported/Marley Jauz - The Front Door.ogg-dafd26ca9a93db283307b7a191ce33b5.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=23.7
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cwxipil456vkb"
+path="res://.godot/imported/Jean-Michel Panunzio - U Campanile Di San Ghjuvan.ogg-a9e27fe9c185145cc8d808b6f3226055.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Jean-Michel Panunzio - U Campanile Di San Ghjuvan.ogg"
+dest_files=["res://.godot/imported/Jean-Michel Panunzio - U Campanile Di San Ghjuvan.ogg-a9e27fe9c185145cc8d808b6f3226055.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

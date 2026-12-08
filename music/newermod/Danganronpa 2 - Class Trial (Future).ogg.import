@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://db8llpdbgs0w6"
+path="res://.godot/imported/Danganronpa 2 - Class Trial (Future).ogg-d756a0b835324d81f493c91a1f6bae33.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Danganronpa 2 - Class Trial (Future).ogg"
+dest_files=["res://.godot/imported/Danganronpa 2 - Class Trial (Future).ogg-d756a0b835324d81f493c91a1f6bae33.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_vbxse"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_8l5mj"]
 [ext_resource type="AudioStream" uid="uid://by0sft02equf2" path="res://music/newermod/Toby Fox, Spy Trolling - Attack of the Killer Queen (Early 90's Pop Mix).ogg" id="6_h43nk"]
+[ext_resource type="AudioStream" uid="uid://myfsud7dl4g3" path="res://music/side_a/Marley Jauz - The Front Door.ogg" id="6_hxpbk"]
+[ext_resource type="AudioStream" uid="uid://00v67hnqaaqs" path="res://music/side_b/SMB Daredevil Edition - 1-4 Vertical.ogg" id="7_e6ny4"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_8l1nh"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="8_80hea"]
 [ext_resource type="PackedScene" uid="uid://dw54kg4ssaj3o" path="res://objects/otherworld/secret_otherworld_unlocker_choicer.tscn" id="8_mj82y"]
@@ -128,7 +130,7 @@ creation_fallback_node = ExtResource("22_a8vqf")
 creation_nodepack = ExtResource("23_uiwhp")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_gw76b"]
+[sub_resource type="Resource" id="Resource_5nnsi"]
 resource_local_to_scene = true
 script = ExtResource("24_7ghvk")
 creation_nodepack = ExtResource("25_e7yay")
@@ -335,12 +337,12 @@ jump_to_scene = "res://stages/world_8/expert_map_8.tscn"
 script = ExtResource("4_vbxse")
 tweaked_completion_music = ExtResource("5_8l5mj")
 ignore_fade_in_tweak = false
-music_var_1 = Array[Resource]([])
-music_var_2 = Array[Resource]([])
+music_var_1 = Array[Resource]([ExtResource("6_hxpbk")])
+music_var_2 = Array[Resource]([ExtResource("7_e6ny4")])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
-var_2_volume_db = Array[float]([0.0])
+var_2_volume_db = Array[float]([2.8])
 var_2_start_from_sec = Array[float]([0.0])
 var_3_volume_db = Array[float]([0.0])
 var_3_start_from_sec = Array[float]([0.0])
@@ -349,14 +351,12 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("6_h43nk")])
 volume_db = Array[float]([0.2])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=1027450119 instance=ExtResource("2_y61n0")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("8_80hea")]
-text = Array[String](["Toby Fox, Spy Trolling - Attack of the Killer Queen (Early 90's Pop Mix)"])
 
 [node name="SecretUnlockerOther2" parent="." unique_id=789675881 instance=ExtResource("8_mj82y")]
 you_found_text = "the last otherworld level (8)!
@@ -1144,7 +1144,7 @@ result = SubResource("Resource_tjcsc")
 
 [node name="QuestionBlock28" parent="." unique_id=1469215134 instance=ExtResource("21_8jppn")]
 position = Vector2(176, -8944)
-result = SubResource("Resource_gw76b")
+result = SubResource("Resource_5nnsi")
 
 [node name="QuestionBlock27" parent="." unique_id=1040506231 instance=ExtResource("21_8jppn")]
 position = Vector2(592, -4880)

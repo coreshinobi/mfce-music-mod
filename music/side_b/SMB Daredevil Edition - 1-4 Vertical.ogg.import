@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://00v67hnqaaqs"
+path="res://.godot/imported/SMB Daredevil Edition - 1-4 Vertical.ogg-c8a9bbfe082557ecc8b9b0a7670209f5.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/SMB Daredevil Edition - 1-4 Vertical.ogg"
+dest_files=["res://.godot/imported/SMB Daredevil Edition - 1-4 Vertical.ogg-c8a9bbfe082557ecc8b9b0a7670209f5.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

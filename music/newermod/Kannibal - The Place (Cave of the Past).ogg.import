@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://nnv386d6ci6"
+path="res://.godot/imported/Kannibal - The Place (Cave of the Past).ogg-b8c9b88c175334bd7e775853e78b9e3c.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Kannibal - The Place (Cave of the Past).ogg"
+dest_files=["res://.godot/imported/Kannibal - The Place (Cave of the Past).ogg-b8c9b88c175334bd7e775853e78b9e3c.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=4.88
+bpm=0.0
+beat_count=0
+bar_beats=4

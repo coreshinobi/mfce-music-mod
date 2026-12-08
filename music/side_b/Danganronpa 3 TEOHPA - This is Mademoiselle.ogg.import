@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://btu51hvkn2or8"
+path="res://.godot/imported/Danganronpa 3 TEOHPA - This is Mademoiselle.ogg-04134d9c9d76bd37f34e39a17b3864d1.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/Danganronpa 3 TEOHPA - This is Mademoiselle.ogg"
+dest_files=["res://.godot/imported/Danganronpa 3 TEOHPA - This is Mademoiselle.ogg-04134d9c9d76bd37f34e39a17b3864d1.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=131.27
+beat_count=0
+bar_beats=4
