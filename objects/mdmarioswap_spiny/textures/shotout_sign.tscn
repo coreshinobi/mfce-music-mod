@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://cfrc34v11wigf"]
+
+[ext_resource type="Script" uid="uid://ctggojyi618up" path="res://engine/objects/enemies/_dead/enemy_killed.gd" id="1_fxlcy"]
+[ext_resource type="Texture2D" uid="uid://cy8l4ojo25jxx" path="res://gfx/sign/sign_minix_score.png" id="2_nn3he"]
+[ext_resource type="Texture2D" uid="uid://q8l5ujr14min" path="res://gfx/sign/sign_leg.png" id="3_w7ajx"]
+[ext_resource type="FontVariation" uid="uid://qyudyhura28u" path="res://gfx/fonts/comixheavy_condensed.tres" id="4_0awlb"]
+
+[node name="KeyboardEffect" type="CharacterBody2D" unique_id=2107483375]
+collision_layer = 0
+collision_mask = 0
+platform_on_leave = 2
+script = ExtResource("1_fxlcy")
+turn_sprite = false
+sprite = NodePath("Node2D")
+speed = Vector2(125, 0)
+gravity_dir_rotation = false
+gravity_scale = 0.5
+max_falling_speed = 1000.0
+collision = false
+
+[node name="Node2D" type="Node2D" parent="." unique_id=49523750]
+
+[node name="SignMinixScore" type="Sprite2D" parent="Node2D" unique_id=1878116336]
+position = Vector2(-30, -26)
+texture = ExtResource("2_nn3he")
+region_enabled = true
+region_rect = Rect2(0, 0, 19, 23)
+
+[node name="SignMinixScore3" type="Sprite2D" parent="Node2D" unique_id=1292511821]
+position = Vector2(18, -26)
+texture = ExtResource("2_nn3he")
+region_enabled = true
+region_rect = Rect2(116, 0, 48, 23)
+
+[node name="SignMinixScore4" type="Sprite2D" parent="Node2D" unique_id=1871804263]
+position = Vector2(-13, -26)
+texture = ExtResource("2_nn3he")
+region_enabled = true
+region_rect = Rect2(38, 0, 14, 23)
+
+[node name="SignMinixScore2" type="Sprite2D" parent="Node2D" unique_id=1386823420]
+position = Vector2(-26, -7)
+texture = ExtResource("2_nn3he")
+region_enabled = true
+region_rect = Rect2(0, 80, 26, 14)
+
+[node name="SignMinixScore5" type="Sprite2D" parent="Node2D" unique_id=1811471837]
+position = Vector2(14, -7)
+texture = ExtResource("2_nn3he")
+region_enabled = true
+region_rect = Rect2(109, 80, 55, 14)
+
+[node name="SignLeg" type="Sprite2D" parent="Node2D" unique_id=904102316]
+position = Vector2(0, 13.999996)
+texture = ExtResource("3_w7ajx")
+region_enabled = true
+region_rect = Rect2(0, 0, 8, 31)
+
+[node name="Label" type="Label" parent="Node2D" unique_id=1707161922]
+offset_left = -52.0
+offset_top = -44.0
+offset_right = 57.0
+offset_bottom = 7.0
+theme_override_colors/font_outline_color = Color(0, 0, 0.360784, 1)
+theme_override_constants/line_spacing = 0
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("4_0awlb")
+theme_override_font_sizes/font_size = 9
+text = "SHOTOUT TO ME
+I AM FROM
+MD!MARIOSWAP"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+metadata/_edit_use_anchors_ = true

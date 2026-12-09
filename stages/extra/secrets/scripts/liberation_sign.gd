@@ -1,6 +1,6 @@
 extends Node2D
 
-const LIBERATION_SIGN = preload("res://stages/extra/secrets/scripts/liberation_sign.tscn")
+@export var LIBERATION_SIGN = preload("res://stages/extra/secrets/scripts/liberation_sign.tscn")
 @onready var marker: Marker2D = $Marker2D
 
 func create(upwards: bool = false) -> void:
