@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_yv082"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_6uhfe"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_csfh4"]
-[ext_resource type="AudioStream" uid="uid://1u711kfxetb7" path="res://music/newermod/CoreSHINOBI - The Fall of Apoplexy.mod" id="4_bvktt"]
+[ext_resource type="AudioStream" uid="uid://dahm3stxhlbgw" path="res://music/sera/alarm_in_the_mind.mod" id="4_djipu"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_0opou"]
-[ext_resource type="AudioStream" uid="uid://cnu7278tdh0r1" path="res://music/newermod/the fall of apoplexy - lyrics.ogg" id="5_bvktt"]
+[ext_resource type="AudioStream" uid="uid://bos7x4s7qm6xu" path="res://music/newermod/CoreSHINOBI - The Fall of Apoplexy.tres" id="5_djipu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_k2qwk"]
 [ext_resource type="Script" uid="uid://dc824j5folagw" path="res://engine/objects/players/player_camera_autoscroll.gd" id="6_ud7yp"]
 [ext_resource type="AudioStream" uid="uid://cusrgc7jqf7qy" path="res://music/extra/expert_mode/short-die.ogg" id="7_bkord"]
@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="7_nvefh"]
 [ext_resource type="Script" uid="uid://ck0i5tcbxjott" path="res://engine/objects/platform/platform_path.gd" id="9_byyey"]
 [ext_resource type="Script" uid="uid://dr6il33yar063" path="res://stages/extra/expert_mode/otherworld/scripts/84scroll_stopper.gd" id="9_ci46v"]
+[ext_resource type="Script" uid="uid://db3v8dvxp805g" path="res://components/music_overlay/music_overlay.gd" id="9_i5rdm"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="9_tb558"]
 [ext_resource type="Script" uid="uid://ddh5g4b7vqg8n" path="res://engine/objects/platform/platform_block.gd" id="10_1r7q0"]
 [ext_resource type="TileSet" uid="uid://c40wyx3trs5d2" path="res://tilesets/tanks/tank_tileset.tres" id="10_to642"]
@@ -60,13 +61,6 @@
 [ext_resource type="Script" uid="uid://b03mfsh5rvxsr" path="res://stages/extra/expert_mode/otherworld/scripts/level8_kevin.gd" id="56_i6dqp"]
 [ext_resource type="PackedScene" uid="uid://bj3fvmd6bah6d" path="res://engine/fonts/templates/mister_earl_font.tscn" id="57_uwrsc"]
 
-[sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_djipu"]
-stream_count = 2
-stream_0/stream = ExtResource("4_bvktt")
-stream_0/volume = 2.3
-stream_1/stream = ExtResource("5_bvktt")
-stream_1/volume = -2.2
-
 [sub_resource type="Curve2D" id="Curve2D_fbsdy"]
 _data = {
 "points": PackedVector2Array(0, 0, 0, 0, 320, 240, 0, 0, 0, 0, 7504, 240)
@@ -96,12 +90,6 @@ trans_inheritances = 7
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ycrm"]
 size = Vector2(26, 352)
 
-[sub_resource type="Resource" id="Resource_djipu"]
-resource_local_to_scene = true
-script = ExtResource("20_y3043")
-creation_nodepack = ExtResource("46_1r7q0")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_i5rdm"]
 resource_local_to_scene = true
 script = ExtResource("20_y3043")
@@ -120,6 +108,12 @@ script = ExtResource("20_y3043")
 creation_nodepack = ExtResource("46_1r7q0")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_kyrvk"]
+resource_local_to_scene = true
+script = ExtResource("20_y3043")
+creation_nodepack = ExtResource("46_1r7q0")
+trans_inheritances = 7
+
 [node name="Level8-4" type="Node2D" unique_id=1127540583]
 script = ExtResource("1_yv082")
 completion_music = ExtResource("2_6uhfe")
@@ -129,7 +123,8 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=622492729]
 script = ExtResource("3_csfh4")
-music = Array[Resource]([SubResource("AudioStreamSynchronized_djipu")])
+music_var_2 = Array[Resource]([ExtResource("4_djipu")])
+music = Array[Resource]([ExtResource("5_djipu")])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=2112042400 instance=ExtResource("5_0opou")]
 is_expert_mode = false
@@ -137,7 +132,7 @@ item_store_enabled = false
 antiafk_enabled = false
 
 [node name="MusicOverlay2" parent="." unique_id=1155586920 instance=ExtResource("7_bvktt")]
-text = Array[String](["CoreSHINOBI - The Fall of Apoplexy"])
+script = ExtResource("9_i5rdm")
 
 [node name="Mario" parent="." unique_id=1104337063 instance=ExtResource("5_k2qwk")]
 position = Vector2(80, 400)
@@ -937,21 +932,21 @@ position = Vector2(4688, 304)
 
 [node name="QuestionBlock" parent="." unique_id=447306649 instance=ExtResource("17_ax5ta")]
 position = Vector2(1776, 208)
-result = SubResource("Resource_djipu")
+result = SubResource("Resource_i5rdm")
 
 [node name="QuestionBlock3" parent="." unique_id=1062191143 instance=ExtResource("17_ax5ta")]
 position = Vector2(1712, 208)
-result = SubResource("Resource_i5rdm")
+result = SubResource("Resource_l0v3a")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="." unique_id=1663540196 instance=ExtResource("17_ax5ta")]
 position = Vector2(1648, 208)
-result = SubResource("Resource_l0v3a")
+result = SubResource("Resource_yj0ng")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="." unique_id=1818283557 instance=ExtResource("17_ax5ta")]
 position = Vector2(912, 304)
-result = SubResource("Resource_yj0ng")
+result = SubResource("Resource_kyrvk")
 
 [node name="Coin" parent="." unique_id=502595507 instance=ExtResource("50_n5aq1")]
 position = Vector2(1680, 128)

@@ -5,8 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_mvyvm"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_7k3u2"]
 [ext_resource type="AudioStream" uid="uid://dsn3klgjkowxd" path="res://music/extra/squario/im_coming.mod" id="5_4hbmk"]
-[ext_resource type="AudioStream" uid="uid://c8gbceeyp84i" path="res://music/extra/mf_flash/smb_castle.ogg" id="5_bfrmu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_fmy3p"]
+[ext_resource type="AudioStream" uid="uid://4homkx6n1hxo" path="res://music/sera/jazz_-_quit.mod" id="6_mirga"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_vm12a"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_g0cnm"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="9_052p4"]
@@ -46,7 +46,7 @@ colors = PackedColorArray(0.364706, 0.00392157, 0.00392157, 0, 0.364706, 0.00392
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_cxhyf"]
 gradient = SubResource("Gradient_sobna")
 
-[sub_resource type="Resource" id="Resource_mirga"]
+[sub_resource type="Resource" id="Resource_3kmph"]
 resource_local_to_scene = true
 script = ExtResource("23_iniw2")
 creation_nodepack = ExtResource("13_yfb3f")
@@ -126,7 +126,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_bfrmu")])
+music = Array[Resource]([ExtResource("6_mirga")])
 
 [node name="Player" parent="." unique_id=1240032557 instance=ExtResource("6_fmy3p")]
 position = Vector2(48, 272)
@@ -416,7 +416,7 @@ texture = SubResource("GradientTexture2D_cxhyf")
 [node name="QuestionBlock" parent="." unique_id=1683987588 instance=ExtResource("20_s3rcu")]
 modulate = Color(0.803922, 0.929412, 0.937255, 1)
 position = Vector2(528, 240)
-result = SubResource("Resource_mirga")
+result = SubResource("Resource_3kmph")
 initially_visible_and_solid = false
 
 [node name="ParallaxBackground2" type="ParallaxBackground" parent="." unique_id=1980743953]

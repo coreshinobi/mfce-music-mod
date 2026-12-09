@@ -42,8 +42,9 @@
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="40_ugh7l"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="40_w0xjk"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="41_ugh7l"]
-[ext_resource type="AudioStream" uid="uid://bjxgnmvy3r7cs" path="res://music/smas-bowser.ogg" id="41_y68hg"]
+[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/bad_words.mod" id="42_iunpb"]
 [ext_resource type="PackedScene" uid="uid://b88ks57c23lyq" path="res://engine/objects/effects/bubble/lava_bubbles.tscn" id="44_iunpb"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="45_k6avx"]
 
 [sub_resource type="Gradient" id="Gradient_u78k0"]
 colors = PackedColorArray(0.972549, 0.658824, 0.658824, 1, 0.972549, 0.658824, 0.658824, 0)
@@ -79,12 +80,6 @@ creation_fallback_node = ExtResource("24_m1x2c")
 creation_nodepack = ExtResource("25_ud1px")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_iunpb"]
-resource_local_to_scene = true
-script = ExtResource("25_sskux")
-creation_nodepack = ExtResource("17_x6228")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_k6avx"]
 resource_local_to_scene = true
 script = ExtResource("25_sskux")
@@ -98,6 +93,12 @@ creation_nodepack = ExtResource("17_x6228")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_lofb3"]
+resource_local_to_scene = true
+script = ExtResource("25_sskux")
+creation_nodepack = ExtResource("17_x6228")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_7yqmr"]
 resource_local_to_scene = true
 script = ExtResource("25_sskux")
 creation_nodepack = ExtResource("17_x6228")
@@ -704,19 +705,19 @@ position = Vector2(4336, 208)
 
 [node name="QuestionBlock" parent="." unique_id=1961233789 instance=ExtResource("24_aa8dt")]
 position = Vector2(880, 208)
-result = SubResource("Resource_iunpb")
+result = SubResource("Resource_k6avx")
 
 [node name="QuestionBlock2" parent="." unique_id=282688140 instance=ExtResource("24_aa8dt")]
 position = Vector2(1968, 240)
-result = SubResource("Resource_k6avx")
+result = SubResource("Resource_x6228")
 
 [node name="QuestionBlock3" parent="." unique_id=464437924 instance=ExtResource("24_aa8dt")]
 position = Vector2(1936, 240)
-result = SubResource("Resource_x6228")
+result = SubResource("Resource_lofb3")
 
 [node name="QuestionBlock4" parent="." unique_id=1579736155 instance=ExtResource("24_aa8dt")]
 position = Vector2(5328, 176)
-result = SubResource("Resource_lofb3")
+result = SubResource("Resource_7yqmr")
 
 [node name="QuestionBlock23" parent="." unique_id=1644048452 instance=ExtResource("24_aa8dt")]
 position = Vector2(4496, 304)
@@ -869,7 +870,7 @@ position = Vector2(5824, 240)
 curve = SubResource("Curve2D_n44j3")
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("41_y68hg")
+boss_music = ExtResource("42_iunpb")
 
 [node name="Checkpoint" parent="." unique_id=1915216409 instance=ExtResource("41_ugh7l")]
 position = Vector2(5280, 288)
@@ -879,3 +880,5 @@ position = Vector2(1008, 464)
 
 [node name="LavaBubbles2" parent="." unique_id=2051036639 instance=ExtResource("44_iunpb")]
 position = Vector2(1232, 464)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("45_k6avx")]

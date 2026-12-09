@@ -9,6 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://drhdpd4cdu1cf" path="res://music/newermod/punnik - drum & bass.mod" id="4_yei5s"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="5_5en8e"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_e8o0n"]
+[ext_resource type="AudioStream" uid="uid://dhadekqhdugsq" path="res://music/sera/curse_of_pacman.mod" id="5_h8meu"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="6_fekmq"]
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="7_1pdcq"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="8_0gq48"]
@@ -141,8 +142,8 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=540105261]
 script = ExtResource("3_ply3w")
-music_var_1 = Array[Resource]([ExtResource("4_h8meu")])
-music = Array[Resource]([ExtResource("4_yei5s")])
+music_var_1 = Array[Resource]([ExtResource("4_h8meu"), ExtResource("5_h8meu")])
+music = Array[Resource]([ExtResource("4_yei5s"), ExtResource("5_h8meu")])
 volume_db = Array[float]([4.0])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("5_e8o0n")]
@@ -163,6 +164,9 @@ metadata/_edit_lock_ = true
 [node name="CameraArea" parent="." unique_id=1157617229 instance=ExtResource("6_fekmq")]
 offset_right = 9000.0
 offset_bottom = 480.0
+change_music = true
+set_music_index = 0
+music_loader_ref = NodePath("../MusicLoader")
 metadata/_edit_lock_ = true
 
 [node name="Layer0" type="TileMapLayer" parent="." unique_id=1961206910]
@@ -578,6 +582,8 @@ offset_left = 4512.0
 offset_top = 704.0
 offset_right = 5152.0
 offset_bottom = 1184.0
+change_music = true
+music_loader_ref = NodePath("../MusicLoader")
 metadata/_edit_lock_ = true
 
 [node name="QuestionBlock" parent="." unique_id=2083944180 instance=ExtResource("27_6sfnr")]

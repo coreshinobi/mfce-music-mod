@@ -18,8 +18,8 @@
 [ext_resource type="Script" uid="uid://cor7d6o1ein1m" path="res://stages/mario_forever_flash/scripts/final_boss_logic.gd" id="15_s7kox"]
 [ext_resource type="Texture2D" uid="uid://cwc3illfrnkws" path="res://engine/tilesets/castle/gfx/gray_pipe.png" id="16_ewf40"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="17_jtakk"]
-[ext_resource type="AudioStream" uid="uid://btk1ebe7xufut" path="res://music/extra/mf_flash/smb_last_battle.ogg" id="18_vb1pd"]
 [ext_resource type="PackedScene" uid="uid://b8q8ngpgfgjl5" path="res://engine/objects/bosses/bowser/bowser.tscn" id="19_msrk4"]
+[ext_resource type="AudioStream" uid="uid://bptfba06xgujk" path="res://music/sera/doc-ultr.xm" id="19_shd7d"]
 [ext_resource type="Script" uid="uid://dj1lojmei1a1t" path="res://stages/mario_forever_flash/scripts/bowser_attack_fireball.gd" id="20_tkcoo"]
 [ext_resource type="Script" uid="uid://cuk2r1fe7ae7n" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_random.gd" id="23_32733"]
 [ext_resource type="Script" uid="uid://co2tyasfdab1" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_flame.gd" id="23_shd7d"]
@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://72feht11cer2" path="res://engine/components/audio_area/audio_area_cave.tscn" id="29_kjex7"]
 [ext_resource type="Texture2D" uid="uid://co1mcd5uv4qvx" path="res://stages/extra/squario/gfx/GFX_KISS.png" id="29_shd7d"]
 [ext_resource type="PackedScene" uid="uid://d0121yqkw7b6i" path="res://engine/objects/fluid/lava_area.tscn" id="30_uugwo"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="34_uugwo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v4rwb"]
 size = Vector2(64, 32)
@@ -199,7 +200,7 @@ curve = SubResource("Curve2D_lcesf")
 trigger_area = Rect2(0, 32, 64, 480)
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("18_vb1pd")
+boss_music = ExtResource("19_shd7d")
 boss_music_fading = false
 
 [node name="LavaHeat" type="Sprite2D" parent="." unique_id=1124225236]
@@ -369,6 +370,8 @@ offset_left = 608.0
 offset_top = 448.0
 offset_right = 640.0
 offset_bottom = 528.0
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("34_uugwo")]
 
 [connection signal="level_completed" from="." to="SecretUnlocker" method="unlock_secret"]
 [connection signal="level_completed" from="." to="SecretUnlocker" method="unlock_with_kevin" binds= [1]]

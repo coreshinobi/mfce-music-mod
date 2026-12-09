@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="3_nb7ib"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="3_xnnua"]
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="4_ad18a"]
-[ext_resource type="AudioStream" uid="uid://diuf7iidscu13" path="res://music/smw-underwater.ogg" id="4_madm4"]
+[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/sera/mus_2.xm" id="4_dths0"]
 [ext_resource type="FontFile" uid="uid://8het0yea87eq" path="res://gfx/fonts/tahomabd.ttf" id="5_ay83c"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_f731h"]
 [ext_resource type="AudioStream" uid="uid://no8rqi6mwk8c" path="res://music/smw-overworld.ogg" id="5_mljo6"]
@@ -133,7 +133,7 @@ gradient = SubResource("Gradient_cfp1v")
 height = 16
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_madm4"]
+[sub_resource type="Resource" id="Resource_n7v1q"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_fallback_node = ExtResource("3_nb7ib")
@@ -146,7 +146,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_mljo6"]
+[sub_resource type="Resource" id="Resource_g10ld"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_nodepack = ExtResource("19_mnapb")
@@ -159,7 +159,7 @@ jump_to_scene = "res://stages/world_2/expert_map_2.tscn"
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1362802441]
 script = ExtResource("3_g10ld")
-music_var_2 = Array[Resource]([ExtResource("4_madm4"), ExtResource("5_mljo6")])
+music_var_2 = Array[Resource]([ExtResource("4_dths0"), ExtResource("5_mljo6")])
 music_var_3 = Array[Resource]([ExtResource("6_hu3h3"), ExtResource("5_mljo6")])
 var_2_volume_db = Array[float]([0.0, 4.0])
 var_3_volume_db = Array[float]([0.0, 4.0])
@@ -169,7 +169,6 @@ volume_db = Array[float]([1.7, 3.5])
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=1428742224 instance=ExtResource("3_xnnua")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("10_g10ld")]
-text = Array[String](["Apollo Justice: Ace Attorney - Psyche-Locks 2007", "Toal Nkor - Forest Dream"])
 
 [node name="SecretUnlocker" parent="." unique_id=1685948768 instance=ExtResource("9_uihe0")]
 secrets = Array[String](["all toad houses found"])
@@ -667,7 +666,7 @@ metadata/_edit_lock_ = true
 [node name="QuestionBlockFireFlower" parent="." unique_id=1287956312 instance=ExtResource("42_xee7k")]
 position = Vector2(464, 336)
 disable_mode = 0
-result = SubResource("Resource_madm4")
+result = SubResource("Resource_n7v1q")
 
 [node name="CheepBlue" parent="." unique_id=93165486 instance=ExtResource("7_5mgao")]
 position = Vector2(5200, 192)
@@ -956,7 +955,7 @@ script = ExtResource("14_7mnor")
 
 [node name="QuestionBlock" parent="." unique_id=928724188 instance=ExtResource("18_7mnor")]
 position = Vector2(1328, 240)
-result = SubResource("Resource_mljo6")
+result = SubResource("Resource_g10ld")
 initially_visible_and_solid = false
 
 [node name="Checkpoint" parent="." unique_id=1943319696 instance=ExtResource("58_4dsm3")]

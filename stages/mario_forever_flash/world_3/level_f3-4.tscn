@@ -29,10 +29,10 @@
 [ext_resource type="Script" uid="uid://c8yveggjqci4k" path="res://stages/world_1/scripts/bowser_fake_reveal.gd" id="27_smec1"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="28_rq6q6"]
 [ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="29_io2yg"]
+[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/bad_words.mod" id="29_keiwq"]
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="30_cx6rx"]
 [ext_resource type="Texture2D" uid="uid://du5b4o1tollys" path="res://engine/objects/enemies/spinies/textures/spiny_red.png" id="31_hhxxg"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="32_xl4co"]
-[ext_resource type="AudioStream" uid="uid://bjxgnmvy3r7cs" path="res://music/smas-bowser.ogg" id="33_ud056"]
 [ext_resource type="PackedScene" uid="uid://oja3uy1y4hpl" path="res://engine/objects/enemies/piranha_plants/piranha_pink.tscn" id="34_oqv4m"]
 [ext_resource type="Texture2D" uid="uid://br6ynj4qnveiu" path="res://stages/mario_forever_flash/gfx/castlebg.png" id="35_573lx"]
 [ext_resource type="PackedScene" uid="uid://da16joa30w76a" path="res://engine/objects/enemies/piranha_plants/piranha_green.tscn" id="35_keiwq"]
@@ -53,6 +53,7 @@
 [ext_resource type="PackedScene" uid="uid://bxbx27ax0ru2" path="res://engine/objects/platform/castle_platforms/2_tiles_castle_platform.tscn" id="48_wtq28"]
 [ext_resource type="PackedScene" uid="uid://ltoqkqmxpt65" path="res://engine/objects/powerups/life_mushroom/life_mushroom.tscn" id="49_r83jb"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="53_keiwq"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="54_r3fsc"]
 
 [sub_resource type="Gradient" id="Gradient_7ds2w"]
 colors = PackedColorArray(0.364706, 0.00392157, 0.00392157, 0, 0.364706, 0.00392157, 0.00392157, 1)
@@ -94,12 +95,6 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_keiwq"]
-resource_local_to_scene = true
-script = ExtResource("23_i668o")
-creation_nodepack = ExtResource("12_bmgxp")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_r3fsc"]
 resource_local_to_scene = true
 script = ExtResource("23_i668o")
@@ -119,6 +114,12 @@ creation_nodepack = ExtResource("12_bmgxp")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_0k742"]
+resource_local_to_scene = true
+script = ExtResource("23_i668o")
+creation_nodepack = ExtResource("12_bmgxp")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_d83l2"]
 resource_local_to_scene = true
 script = ExtResource("23_i668o")
 creation_nodepack = ExtResource("12_bmgxp")
@@ -756,7 +757,7 @@ position = Vector2(6048, 176)
 curve = SubResource("Curve2D_bgve7")
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("33_ud056")
+boss_music = ExtResource("29_keiwq")
 
 [node name="PiranhaPink" parent="." unique_id=1100286022 instance=ExtResource("34_oqv4m")]
 position = Vector2(1984, 384)
@@ -792,26 +793,26 @@ max_items = 5
 
 [node name="QuestionBlock" parent="." unique_id=1562933129 instance=ExtResource("20_kj3qr")]
 position = Vector2(1488, 112)
-result = SubResource("Resource_keiwq")
+result = SubResource("Resource_r3fsc")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="." unique_id=540180872 instance=ExtResource("20_kj3qr")]
 position = Vector2(2544, 144)
-result = SubResource("Resource_r3fsc")
+result = SubResource("Resource_c4yb2")
 
 [node name="QuestionBlock3" parent="." unique_id=1196872273 instance=ExtResource("20_kj3qr")]
 position = Vector2(4560, 176)
-result = SubResource("Resource_c4yb2")
+result = SubResource("Resource_r83jb")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="." unique_id=1377716353 instance=ExtResource("20_kj3qr")]
 position = Vector2(4592, 48)
-result = SubResource("Resource_r83jb")
+result = SubResource("Resource_0k742")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock5" parent="." unique_id=671667112 instance=ExtResource("20_kj3qr")]
 position = Vector2(4624, 48)
-result = SubResource("Resource_0k742")
+result = SubResource("Resource_d83l2")
 initially_visible_and_solid = false
 
 [node name="BulletLauncher3" parent="." unique_id=1344684594 instance=ExtResource("42_vo116")]
@@ -1062,3 +1063,5 @@ script = ExtResource("18_38hrl")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AudioAreaCave" unique_id=575323504]
 position = Vector2(0, -544)
 shape = SubResource("WorldBoundaryShape2D_oqbgn")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("54_r3fsc")]

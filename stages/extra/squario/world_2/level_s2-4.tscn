@@ -41,15 +41,16 @@
 [ext_resource type="PackedScene" uid="uid://b8q8ngpgfgjl5" path="res://engine/objects/bosses/bowser/bowser.tscn" id="36_ls53h"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="37_cstk4"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="38_emcuw"]
-[ext_resource type="AudioStream" uid="uid://bjxgnmvy3r7cs" path="res://music/smas-bowser.ogg" id="39_yufls"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="40_berog"]
 [ext_resource type="PackedScene" uid="uid://kc2ukyx68s2q" path="res://engine/objects/enemies/podoboo/podoboo_volcano_launcher.tscn" id="42_pc17p"]
+[ext_resource type="AudioStream" uid="uid://bfj4kr5yuv5am" path="res://music/sera/extremo.mod" id="43_da6ux"]
 [ext_resource type="PackedScene" uid="uid://isn2o2tyvkf8" path="res://engine/objects/platform/castle_platforms/4_tiles_castle_platform.tscn" id="44_fy265"]
 [ext_resource type="PackedScene" uid="uid://c4enqp3bwybyh" path="res://engine/objects/platform/castle_platforms/8-3_platform_path.tscn" id="45_53hmh"]
 [ext_resource type="PackedScene" uid="uid://oja3uy1y4hpl" path="res://engine/objects/enemies/piranha_plants/piranha_pink.tscn" id="46_da6ux"]
 [ext_resource type="PackedScene" uid="uid://cpf0e00tynf01" path="res://engine/objects/enemies/piranha_plants/piranha_head_gray.tscn" id="47_fy265"]
 [ext_resource type="PackedScene" uid="uid://e0fc35khrd18" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle.tscn" id="47_u36in"]
 [ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="48_53hmh"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="51_u36in"]
 
 [sub_resource type="Gradient" id="Gradient_u78k0"]
 colors = PackedColorArray(0.972549, 0.658824, 0.658824, 1, 0.972549, 0.658824, 0.658824, 0)
@@ -85,19 +86,19 @@ creation_fallback_node = ExtResource("22_vxqps")
 creation_nodepack = ExtResource("23_i4dru")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_53hmh"]
+[sub_resource type="Resource" id="Resource_100k6"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("25_oe5u5")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_da6ux"]
+[sub_resource type="Resource" id="Resource_vvqfs"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("13_w8muu")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_u36in"]
+[sub_resource type="Resource" id="Resource_s77pj"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("13_w8muu")
@@ -659,7 +660,7 @@ result = SubResource("Resource_cxhyf")
 
 [node name="QuestionBlock11" parent="." unique_id=178713687 instance=ExtResource("21_rypqc")]
 position = Vector2(688, 208)
-result = SubResource("Resource_53hmh")
+result = SubResource("Resource_100k6")
 
 [node name="Brick2" parent="." unique_id=583609233 instance=ExtResource("25_4sggl")]
 position = Vector2(592, 208)
@@ -678,11 +679,11 @@ position = Vector2(848, 208)
 
 [node name="QuestionBlock" parent="." unique_id=1914976383 instance=ExtResource("21_rypqc")]
 position = Vector2(624, 208)
-result = SubResource("Resource_da6ux")
+result = SubResource("Resource_vvqfs")
 
 [node name="QuestionBlock2" parent="." unique_id=1508100054 instance=ExtResource("21_rypqc")]
 position = Vector2(816, 208)
-result = SubResource("Resource_u36in")
+result = SubResource("Resource_s77pj")
 
 [node name="QuestionBlock23" parent="." unique_id=968080877 instance=ExtResource("21_rypqc")]
 position = Vector2(5488, 240)
@@ -821,7 +822,7 @@ position = Vector2(5856, 208)
 curve = SubResource("Curve2D_n44j3")
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("39_yufls")
+boss_music = ExtResource("43_da6ux")
 
 [node name="Checkpoint" parent="." unique_id=1517550438 instance=ExtResource("40_berog")]
 position = Vector2(4288, 256)
@@ -960,3 +961,5 @@ position = Vector2(4016, 400)
 
 [node name="SpinyRed2" parent="." unique_id=73206359 instance=ExtResource("48_53hmh")]
 position = Vector2(4144, 400)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("51_u36in")]

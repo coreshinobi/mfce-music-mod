@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_s0htn"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="4_74qdn"]
 [ext_resource type="AudioStream" uid="uid://cf4sdq4d0rsyf" path="res://music/newermod/ADSRe - Envious Eyes.ogg" id="4_ad4rk"]
+[ext_resource type="AudioStream" uid="uid://cw8h5bcun6aar" path="res://music/sera/quasian_-_retrospection.it" id="4_eph0d"]
 [ext_resource type="PackedScene" uid="uid://0ugpa0ybv34g" path="res://engine/objects/enemies/rotos/roto_center.tscn" id="4_uc7y0"]
 [ext_resource type="PackedScene" uid="uid://cforx4e0v73a7" path="res://engine/objects/enemies/rotos/roto_red.tscn" id="5_74qdn"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_lej77"]
@@ -177,6 +178,7 @@ jump_to_scene = "uid://bwo0bl46a73w8"
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1297967124]
 script = ExtResource("3_s0htn")
+music_var_2 = Array[Resource]([ExtResource("4_eph0d")])
 music = Array[Resource]([ExtResource("4_ad4rk")])
 play_globally = 1
 volume_db = Array[float]([0.2])
@@ -185,7 +187,6 @@ start_from_sec = Array[float]([0.0])
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=750352014 instance=ExtResource("6_i6lc5")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_eph0d")]
-text = Array[String](["ADSRe - Envious Eyes"])
 
 [node name="Mario" parent="." unique_id=558955591 instance=ExtResource("6_2x81d")]
 position = Vector2(144, 400)

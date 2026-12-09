@@ -7,6 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_gnbr6"]
 [ext_resource type="PackedScene" uid="uid://bodwa5aeyxbn3" path="res://stages/extra/climbing_minigame/objects/mario.tscn" id="6_1ddga"]
 [ext_resource type="AudioStream" uid="uid://csj1o452pk5ts" path="res://music/newermod/Denes Nagy @ Wendetta 2175 - Higher Dimension.mod" id="6_5kjie"]
+[ext_resource type="AudioStream" uid="uid://237h8lhqjwgq" path="res://music/sera/ndj-antirhythm.mod" id="6_lbpem"]
 [ext_resource type="Script" uid="uid://buee05cwxuqk" path="res://stages/extra/climbing_minigame/scripts/climbing_music_custom_script.gd" id="7_gy8dc"]
 [ext_resource type="Texture2D" uid="uid://c3lq87gv2rowf" path="res://stages/extra/climbing_minigame/textures/marioline.png" id="8_qtcu2"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="8_yut0y"]
@@ -136,7 +137,7 @@ script = ExtResource("3_jpj86")
 tweaked_completion_music = ExtResource("4_gnbr6")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([])
-music_var_2 = Array[Resource]([])
+music_var_2 = Array[Resource]([ExtResource("6_lbpem")])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
@@ -155,7 +156,6 @@ start_from_sec = Array[float]([0.0])
 custom_script = ExtResource("7_gy8dc")
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("8_yut0y")]
-text = Array[String](["Denes Nagy (Wendetta 2175) - Higher Dimension"])
 
 [node name="Mario2" parent="." unique_id=1506954756 instance=ExtResource("6_1ddga")]
 

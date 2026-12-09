@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_sklqv"]
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="3_iqfr0"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_xb6qv"]
+[ext_resource type="AudioStream" uid="uid://dsj5riukhh3ok" path="res://music/sera/dying_ten_thougts.mod" id="4_atoc5"]
 [ext_resource type="AudioStream" uid="uid://dhea0ki8meano" path="res://music/newermod/Koji Kondo, Veer Nales - Underwater Mario (Illadome Remix).ogg" id="4_ylvna"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_3vig6"]
 [ext_resource type="AudioStream" uid="uid://7hl3tiuynny" path="res://music/newermod/Jayze @ Berrywitched! - Rotten Fruit.ogg" id="5_atoc5"]
@@ -118,14 +119,14 @@ size = Vector2(7904, 412)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4x4c5"]
 size = Vector2(20, 58)
 
-[sub_resource type="Resource" id="Resource_xnqbs"]
+[sub_resource type="Resource" id="Resource_xxpxx"]
 resource_local_to_scene = true
 script = ExtResource("5_3vig6")
 creation_fallback_node = ExtResource("3_iqfr0")
 creation_nodepack = ExtResource("51_xb6qv")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_12k1s"]
+[sub_resource type="Resource" id="Resource_xnqbs"]
 resource_local_to_scene = true
 script = ExtResource("5_3vig6")
 creation_fallback_node = ExtResource("3_iqfr0")
@@ -140,6 +141,7 @@ jump_to_scene = "res://stages/world_2/expert_map_2.tscn"
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1922404925]
 script = ExtResource("3_xb6qv")
+music_var_2 = Array[Resource]([ExtResource("4_atoc5"), ExtResource("5_atoc5")])
 music = Array[Resource]([ExtResource("4_ylvna"), ExtResource("5_atoc5")])
 volume_db = Array[float]([0.8, 0.2])
 
@@ -158,7 +160,6 @@ progress_secret_mode_ids = Array[int]([1])
 progress_reset_on_complete = false
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("9_xxpxx")]
-text = Array[String](["Koji Kondo, Veer Nales - Underwater Mario (Illadome Remix)", "jayze @ Berrywitched - Rotten Fruit"])
 
 [node name="SecretUnlocker" parent="." unique_id=498275079 instance=ExtResource("9_ylvna")]
 secrets = Array[String](["all toad houses found"])
@@ -899,11 +900,11 @@ script = ExtResource("52_d8ap7")
 
 [node name="QuestionBlockBeetroot" parent="." unique_id=1927192353 instance=ExtResource("49_sklqv")]
 position = Vector2(464, 336)
-result = SubResource("Resource_xnqbs")
+result = SubResource("Resource_xxpxx")
 
 [node name="QuestionBlockBeetroot2" parent="." unique_id=1781509050 instance=ExtResource("49_sklqv")]
 position = Vector2(4080, 272)
-result = SubResource("Resource_12k1s")
+result = SubResource("Resource_xnqbs")
 
 [node name="GreenPipeEnteringAnother" type="Sprite2D" parent="." unique_id=52777218]
 position = Vector2(7104, -608)

@@ -4,6 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_mn1o2"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_f1m4i"]
 [ext_resource type="AudioStream" uid="uid://i2pldhxh0v2x" path="res://music/newermod/DELTARUMIX - Cute Mew Mew.ogg" id="4_mvolf"]
+[ext_resource type="AudioStream" uid="uid://ckakdg5w1waax" path="res://music/sera/call_me_up.mod" id="5_5w8iv"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_f6y5l"]
 [ext_resource type="AudioStream" uid="uid://i70i0p7pk60h" path="res://music/newermod/DELTARUMIX - Mad Mew Mew Magic.ogg" id="5_lahyu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_x5gs4"]
@@ -78,6 +79,7 @@ jump_to_scene = "uid://bwo0bl46a73w8"
 [node name="MusicLoader" type="Node" parent="." unique_id=1687657087]
 script = ExtResource("3_f1m4i")
 music_var_2 = Array[Resource]([ExtResource("4_mvolf")])
+music_var_3 = Array[Resource]([ExtResource("5_5w8iv")])
 music = Array[Resource]([ExtResource("5_lahyu")])
 volume_db = Array[float]([0.0])
 
@@ -85,7 +87,6 @@ volume_db = Array[float]([0.0])
 item_store_enabled = false
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_5w8iv")]
-text = Array[String](["DELTARUMIX - Mad Mew Mew Magic"])
 
 [node name="Mario" parent="." unique_id=1151908125 instance=ExtResource("5_x5gs4")]
 position = Vector2(80, 400)

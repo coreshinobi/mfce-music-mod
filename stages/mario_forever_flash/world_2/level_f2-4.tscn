@@ -28,13 +28,13 @@
 [ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="26_5ytm5"]
 [ext_resource type="PackedScene" uid="uid://b7poe536ajtmd" path="res://stages/mario_forever_flash/objects/paratroopa_red_vertical.tscn" id="26_kxjx1"]
 [ext_resource type="Script" uid="uid://c8yveggjqci4k" path="res://stages/world_1/scripts/bowser_fake_reveal.gd" id="28_emr0f"]
+[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/bad_words.mod" id="28_kxjx1"]
 [ext_resource type="PackedScene" uid="uid://lcb0ap6gcm8p" path="res://stages/mario_forever_flash/objects/bowser_lava.tscn" id="29_plico"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="29_sicr3"]
 [ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="30_wuong"]
 [ext_resource type="Texture2D" uid="uid://dfrouvuwj4hk0" path="res://engine/objects/enemies/koopas/textures/shell_green.png" id="31_plico"]
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="31_wb0q4"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="33_8jmql"]
-[ext_resource type="AudioStream" uid="uid://bjxgnmvy3r7cs" path="res://music/smas-bowser.ogg" id="34_cqgdw"]
 [ext_resource type="PackedScene" uid="uid://oja3uy1y4hpl" path="res://engine/objects/enemies/piranha_plants/piranha_pink.tscn" id="35_8samd"]
 [ext_resource type="Texture2D" uid="uid://br6ynj4qnveiu" path="res://stages/mario_forever_flash/gfx/castlebg.png" id="37_603wf"]
 [ext_resource type="PackedScene" uid="uid://72feht11cer2" path="res://engine/components/audio_area/audio_area_cave.tscn" id="39_f6xw2"]
@@ -42,6 +42,7 @@
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="40_plico"]
 [ext_resource type="PackedScene" uid="uid://bqjnaf8ggec04" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Gray.tscn" id="41_f5vcj"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="41_ju46r"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="43_8samd"]
 
 [sub_resource type="Gradient" id="Gradient_7ds2w"]
 colors = PackedColorArray(0.364706, 0.00392157, 0.00392157, 0, 0.364706, 0.00392157, 0.00392157, 1)
@@ -788,6 +789,7 @@ position = Vector2(1296, 144)
 
 [node name="KoopaParatroopaRedVertical" parent="." unique_id=979527310 instance=ExtResource("26_kxjx1")]
 position = Vector2(784, 215)
+phase = 243.50562900124754
 
 [node name="KoopaParatroopaRedVertical2" parent="." unique_id=169440305 instance=ExtResource("26_kxjx1")]
 position = Vector2(944, 279)
@@ -870,7 +872,7 @@ position = Vector2(6784, 240)
 curve = SubResource("Curve2D_bgve7")
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("34_cqgdw")
+boss_music = ExtResource("28_kxjx1")
 
 [node name="PiranhaPink" parent="." unique_id=615844393 instance=ExtResource("35_8samd")]
 position = Vector2(4704, 288)
@@ -1038,3 +1040,5 @@ position = Vector2(6544, 176)
 
 [node name="Goomba3" parent="." unique_id=765771710 instance=ExtResource("11_i5rj8")]
 position = Vector2(6000, 176)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("43_8samd")]

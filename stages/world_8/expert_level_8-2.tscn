@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_78qal"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_w5kfg"]
 [ext_resource type="AudioStream" uid="uid://bbrxwlug00d4o" path="res://music/newermod/dj mayhem - inesse.ogg" id="6_nbsca"]
+[ext_resource type="AudioStream" uid="uid://cmovqbv8ib07o" path="res://music/sera/vuohisoturit_-_noctwint.xm" id="6_qhehv"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="7_ha04j"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="7_m3xp8"]
 [ext_resource type="Script" uid="uid://dc824j5folagw" path="res://engine/objects/players/player_camera_autoscroll.gd" id="8_novg7"]
@@ -171,12 +172,12 @@ script = ExtResource("4_78qal")
 tweaked_completion_music = ExtResource("5_w5kfg")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([])
-music_var_2 = Array[Resource]([])
+music_var_2 = Array[Resource]([ExtResource("6_qhehv")])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])
-var_2_start_from_sec = Array[float]([0.0])
+var_2_start_from_sec = Array[float]([23.0])
 var_3_volume_db = Array[float]([0.0])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
@@ -184,13 +185,11 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("6_nbsca")])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=592785610 instance=ExtResource("7_m3xp8")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("8_qhehv")]
-text = Array[String](["DJ Mayhem - Inesse"])
 
 [node name="Mario" parent="." unique_id=418397514 instance=ExtResource("7_ha04j")]
 position = Vector2(80, 400)

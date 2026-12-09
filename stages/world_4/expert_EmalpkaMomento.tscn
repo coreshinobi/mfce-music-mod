@@ -1,124 +1,379 @@
-[gd_scene format=3 uid="uid://cwekv87b8lwi4"]
+[gd_scene format=4 uid="uid://cwekv87b8lwi4"]
 
-[ext_resource type="PackedScene" uid="uid://egtiqcof5fuw" path="res://stages/world_4/EmalpkaMomento.tscn" id="1_r7l8c"]
+[ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_j83t3"]
+[ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_5x6fj"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="3_6lwhh"]
+[ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_7uusq"]
+[ext_resource type="AudioStream" uid="uid://ckakdg5w1waax" path="res://music/sera/call_me_up.mod" id="4_dayoe"]
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="4_iukrb"]
 [ext_resource type="PackedScene" uid="uid://8a7nemgi0b6q" path="res://engine/objects/powerups/beetroot/beetroot.tscn" id="5_584ny"]
+[ext_resource type="AudioStream" uid="uid://llejanvs8aux" path="res://music/newermod/rufferto - cunfuzion.mod" id="5_r0gvv"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="6_2hgq7"]
 [ext_resource type="PackedScene" uid="uid://2yepdgrhpmj3" path="res://engine/objects/bumping_blocks/brick/brick.tscn" id="7_qyb17"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_s1q7s"]
+[ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_d0v7l"]
 [ext_resource type="PackedScene" uid="uid://b1aibpt7836h7" path="res://engine/objects/enemies/hammer_bros/hammer_bro.tscn" id="8_hvdwj"]
+[ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_gwtl7"]
 [ext_resource type="PackedScene" uid="uid://cem1tcrhqrauj" path="res://engine/objects/enemies/hammer_bros/hammer_bro_jump_marker.tscn" id="9_hiyei"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="10_oabl3"]
+[ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_qr534"]
+[ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="11_53lrv"]
 [ext_resource type="PackedScene" uid="uid://j4f2gd3x20bj" path="res://engine/objects/enemies/lakitus/lakitu.tscn" id="11_f0hlo"]
+[ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="12_q4oca"]
+[ext_resource type="PackedScene" uid="uid://d1owsfek6gp77" path="res://stages/world_4/scripts/emalpka_hud/emalpka_task_control.tscn" id="13_gmgmj"]
+[ext_resource type="Texture2D" uid="uid://b5qvo4xgdxnrv" path="res://engine/objects/effects/wide_clouds_moving/texture.png" id="14_0wprs"]
+[ext_resource type="Script" uid="uid://cg3pyfbjfcydc" path="res://engine/objects/effects/wide_clouds_moving/wide_clouds_moving.gd" id="15_x72g5"]
+[ext_resource type="Texture2D" uid="uid://dboyy56p5qal4" path="res://engine/objects/effects/wide_clouds_moving/texture_alpha.png" id="16_w464y"]
+[ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="17_b2ra4"]
+[ext_resource type="Texture2D" uid="uid://6bwpp568bmq0" path="res://gfx/fancy_graphics/giant_clouds.png" id="18_cfdft"]
+[ext_resource type="PackedScene" uid="uid://dbpihjuw0gc01" path="res://engine/objects/bumping_blocks/question_block/templates/Beetroot Question Block.tscn" id="19_ospoi"]
+[ext_resource type="Texture2D" uid="uid://b5477r418vvmg" path="res://engine/tilesets/rockland/gfx/big_clouds.png" id="27_1to2r"]
+[ext_resource type="Texture2D" uid="uid://c83yeno04gxim" path="res://engine/tilesets/rockland/gfx/cloud_face_anim.png" id="28_ypkrf"]
+[ext_resource type="Script" uid="uid://ci4e25oay5aac" path="res://engine/tilesets/rockland/cloud_face_anim.gd" id="29_whgtp"]
+[ext_resource type="Script" uid="uid://b3k3km6quqqa2" path="res://stages/world_4/scripts/emalpka_checker.gd" id="30_4og86"]
+[ext_resource type="Script" uid="uid://80j6k8i6dr13" path="res://stages/extra/secrets/scripts/goompa_party_killer.gd" id="32_ixrqu"]
 
-[sub_resource type="Resource" id="Resource_qbdm1"]
+[sub_resource type="Gradient" id="Gradient_yisdg"]
+colors = PackedColorArray(0.231373, 0.482353, 0.639216, 1, 0.94902, 0.992157, 0.988235, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_pm23x"]
+gradient = SubResource("Gradient_yisdg")
+width = 480
+
+[sub_resource type="Resource" id="Resource_x63f3"]
 resource_local_to_scene = true
 script = ExtResource("6_2hgq7")
 creation_fallback_node = ExtResource("4_iukrb")
 creation_nodepack = ExtResource("5_584ny")
 trans_inheritances = 7
 
-[node name="EmalpkaMomento" unique_id=1509917217 instance=ExtResource("1_r7l8c")]
+[sub_resource type="AtlasTexture" id="AtlasTexture_135r0"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(0, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qma3y"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(30, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7272j"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(60, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6d3sg"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(90, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnl2o"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(120, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1fsa"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(150, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7mec"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(180, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltyjo"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(210, 0, 30, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fbob"]
+atlas = ExtResource("28_ypkrf")
+region = Rect2(240, 0, 30, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o8ux1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_135r0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qma3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7272j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6d3sg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnl2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1fsa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7mec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ltyjo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fbob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ltyjo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7mec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnl2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6d3sg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7272j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qma3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_135r0")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 40.0
+}]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1dfai"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x50b1"]
+size = Vector2(32, 224)
+
+[node name="EmalpkaMomento" type="Node2D" unique_id=1509917217]
+script = ExtResource("1_j83t3")
+time = 150
+completion_music = ExtResource("2_5x6fj")
 jump_to_scene = "res://stages/world_4/expert_map_4.tscn"
 
-[node name="AntiafkExpertMode" parent="MusicLoader" parent_id_path=PackedInt32Array(1606417379) index="0" unique_id=973646791 instance=ExtResource("3_6lwhh")]
+[node name="MusicLoader" type="Node" parent="." unique_id=1606417379]
+script = ExtResource("3_7uusq")
+music_var_3 = Array[Resource]([ExtResource("4_dayoe")])
+music = Array[Resource]([ExtResource("5_r0gvv")])
+volume_db = Array[float]([1.0])
+
+[node name="AntiafkExpertMode" parent="MusicLoader" unique_id=973646791 instance=ExtResource("3_6lwhh")]
 item_store_enabled = false
 
-[node name="QuestionBlockBeetroot" parent="." index="10" unique_id=539518104]
-result = SubResource("Resource_qbdm1")
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_s1q7s")]
 
-[node name="Brick" parent="." index="11" unique_id=810446204]
+[node name="Mario" parent="." unique_id=948511678 instance=ExtResource("8_d0v7l")]
+position = Vector2(80, 400)
+
+[node name="PlayerCamera2D" type="Camera2D" parent="." unique_id=597859007]
+editor_draw_screen = false
+script = ExtResource("9_gwtl7")
+metadata/_edit_lock_ = true
+
+[node name="CameraArea" parent="." unique_id=237716920 instance=ExtResource("10_qr534")]
+offset_right = 640.0
+offset_bottom = 480.0
+metadata/_edit_lock_ = true
+
+[node name="Layer0" type="TileMapLayer" parent="." unique_id=1042464373]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAACAA0AAAABAAAAAAATAA8AAAABAAIAAAATAA4AAAABAAEAAAATAA0AAAABAAAAAAASAA8AAAABAAIAAAASAA4AAAABAAEAAAASAA0AAAABAAAAAAARAA8AAAABAAIAAAARAA4AAAABAAEAAAARAA0AAAABAAAAAAAQAA8AAAABAAIAAAAQAA4AAAABAAEAAAAQAA0AAAABAAAAAAAPAA8AAAABAAIAAAAPAA4AAAABAAEAAAAPAA0AAAABAAAAAAAOAA8AAAABAAIAAAAOAA4AAAABAAEAAAAOAA0AAAABAAAAAAANAA8AAAABAAIAAAANAA4AAAABAAEAAAANAA0AAAABAAAAAAAMAA8AAAABAAIAAAAMAA4AAAABAAEAAAAMAA0AAAABAAAAAAALAA8AAAABAAIAAAALAA4AAAABAAEAAAALAA0AAAABAAAAAAAKAA8AAAABAAIAAAAKAA4AAAABAAEAAAAKAA0AAAABAAAAAAAJAA8AAAABAAIAAAAJAA4AAAABAAEAAAAJAA0AAAABAAAAAAAIAA8AAAABAAIAAAAIAA4AAAABAAEAAAAIAA0AAAABAAAAAAAHAA8AAAABAAIAAAAHAA4AAAABAAEAAAAHAA0AAAABAAAAAAAGAA8AAAABAAIAAAAGAA4AAAABAAEAAAAGAA0AAAABAAAAAAAFAA8AAAABAAIAAAAFAA4AAAABAAEAAAAFAA0AAAABAAAAAAAEAA8AAAABAAIAAAAEAA4AAAABAAEAAAAEAA0AAAABAAAAAAADAA8AAAABAAIAAAADAA4AAAABAAEAAAADAA0AAAABAAAAAAACAA8AAAABAAIAAAACAA4AAAABAAEAAAABAA8AAAABAAIAAAABAA4AAAABAAEAAAABAA0AAAABAAAAAAAAAA8AAAAAAAIAAAAAAA4AAAAAAAEAAAAAAA0AAAAAAAAAAAD//w8AAQAAAAAAAAD//w4AAQAAAAAAAAD//w0AAQAAAAAAAAD//wwAAQAAAAAAAAD//wsAAQAAAAAAAAD//woAAQAAAAAAAAD//wkAAQAAAAAAAAD//wgAAQAAAAAAAAD//wcAAQAAAAAAAAD//wYAAQAAAAAAAAD//wUAAQAAAAAAAAD//wQAAQAAAAAAAAD//wMAAQAAAAAAAAD//wIAAQAAAAAAAAD//wEAAQAAAAAAAAD//wAAAQAAAAAAAAD/////AQAAAAAAAAD///7/AQAAAAAAAAD///3/AQAAAAAAAAD///z/AQAAAAAAAAD///v/AQAAAAAAAAD///r/AQAAAAAAAAAUAA8AAAACAAIAAAAUAA4AAAACAAEAAAAUAA0AAAACAAAAAAAUAAUAAQAAAAAAAAAUAAQAAQAAAAAAAAAUAAMAAQAAAAAAAAAUAAIAAQAAAAAAAAAUAAEAAQAAAAAAAAAUAAAAAQAAAAAAAAAUAP//AQAAAAAAAAAUAP7/AQAAAAAAAAAUAP3/AQAAAAAAAAAUAPz/AQAAAAAAAAAUAPv/AQAAAAAAAAAUAPr/AQAAAAAAAAAUAPn/AQAAAAAAAAD///n/AQAAAAAAAAD///j/AQAAAAAAAAD///f/AQAAAAAAAAD///b/AQAAAAAAAAAAAPb/AQAAAAAAAAABAPb/AQAAAAAAAAACAPb/AQAAAAAAAAADAPb/AQAAAAAAAAAEAPb/AQAAAAAAAAAFAPb/AQAAAAAAAAAGAPb/AQAAAAAAAAAHAPb/AQAAAAAAAAAIAPb/AQAAAAAAAAAJAPb/AQAAAAAAAAAKAPb/AQAAAAAAAAALAPb/AQAAAAAAAAAMAPb/AQAAAAAAAAANAPb/AQAAAAAAAAAOAPb/AQAAAAAAAAAPAPb/AQAAAAAAAAAQAPb/AQAAAAAAAAARAPb/AQAAAAAAAAASAPb/AQAAAAAAAAATAPb/AQAAAAAAAAAUAPb/AQAAAAAAAAAUAPf/AQAAAAAAAAAUAPj/AQAAAAAAAAABAAYAAgAAAAAAAgAFAAQAAgAAAAAAAgAMAAwAAgAAAAAAAwALAAIAAgAAAAAAAgASAAMAAgAAAAAAAgAVAAUAAQAAAAAAAAAWAAUAAQAAAAAAAAAWAA0AAQAAAAAAAAAVAA0AAQAAAAAAAAAXAAUAAQAAAAAAAAAYAAUAAQAAAAAAAAAZAAUAAQAAAAAAAAAZAAYAAQAAAAAAAAAZAAcAAQAAAAAAAAAZAAgAAQAAAAAAAAAZAAkAAQAAAAAAAAAZAAoAAQAAAAAAAAAZAAsAAQAAAAAAAAAZAAwAAQAAAAAAAAAZAA0AAQAAAAAAAAAYAA0AAQAAAAAAAAAXAA0AAQAAAAAAAAA=")
+tile_set = ExtResource("11_53lrv")
+
+[node name="Layer1" type="TileMapLayer" parent="." unique_id=1296889686]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAKAA0AAgAAAAAACAAQAA4AAgAAAAAACQA=")
+tile_set = ExtResource("11_53lrv")
+
+[node name="HUD" parent="." unique_id=2056703455 instance=ExtResource("12_q4oca")]
+
+[node name="TaskControl" parent="HUD" unique_id=1944708280 instance=ExtResource("13_gmgmj")]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1406817829]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground" unique_id=1315922112]
+position = Vector2(640, 0)
+rotation = 1.5708
+scale = Vector2(1, 640)
+texture = SubResource("GradientTexture1D_pm23x")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1173606970]
+z_index = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1084692729]
+texture_repeat = 2
+position = Vector2(320, 16)
+texture = ExtResource("14_0wprs")
+region_enabled = true
+region_rect = Rect2(0, 0, 784, 64)
+script = ExtResource("15_x72g5")
+
+[node name="TextureAlpha" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer/Sprite2D" unique_id=822760703]
+position = Vector2(0, 32)
+texture = ExtResource("16_w464y")
+region_enabled = true
+region_rect = Rect2(0, 0, 784, 32)
+script = ExtResource("17_b2ra4")
+
+[node name="Node2D" type="Node2D" parent="ParallaxBackground" unique_id=862035188]
+script = ExtResource("17_b2ra4")
+
+[node name="GiantClouds3" type="Sprite2D" parent="ParallaxBackground/Node2D" unique_id=1897580905]
+position = Vector2(384, 184)
+texture = ExtResource("18_cfdft")
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1335692414]
+z_index = 25
+texture_repeat = 2
+position = Vector2(320, 0)
+texture = ExtResource("14_0wprs")
+region_enabled = true
+region_rect = Rect2(0, 0, 784, 64)
+script = ExtResource("15_x72g5")
+speed = 100.0
+
+[node name="Objects" type="Node2D" parent="." unique_id=1807898968]
+
+[node name="QuestionBlockBeetroot" parent="." unique_id=539518104 instance=ExtResource("19_ospoi")]
+position = Vector2(48, 240)
+result = SubResource("Resource_x63f3")
+initially_visible_and_solid = false
+
+[node name="Brick" parent="." unique_id=810446204 instance=ExtResource("7_qyb17")]
 position = Vector2(432, 304)
 
-[node name="Brick8" parent="." index="12" unique_id=988880751]
+[node name="Brick8" parent="." unique_id=988880751 instance=ExtResource("7_qyb17")]
 position = Vector2(400, 304)
 
-[node name="Brick9" parent="." index="13" unique_id=787520898]
+[node name="Brick9" parent="." unique_id=787520898 instance=ExtResource("7_qyb17")]
 position = Vector2(368, 304)
 
-[node name="Brick2" parent="." index="14" unique_id=1293671297]
+[node name="Brick2" parent="." unique_id=1293671297 instance=ExtResource("7_qyb17")]
 position = Vector2(464, 304)
 
-[node name="Brick3" parent="." index="15" unique_id=1297930777]
+[node name="Brick3" parent="." unique_id=1297930777 instance=ExtResource("7_qyb17")]
 position = Vector2(496, 304)
 
-[node name="Brick4" parent="." index="16" unique_id=21985136]
-position = Vector2(528, 304)
-
-[node name="Brick6" parent="." index="17" unique_id=115874016 instance=ExtResource("7_qyb17")]
+[node name="Brick6" parent="." unique_id=115874016 instance=ExtResource("7_qyb17")]
 position = Vector2(432, 176)
 
-[node name="Brick10" parent="." index="18" unique_id=1370849280 instance=ExtResource("7_qyb17")]
+[node name="Brick10" parent="." unique_id=1370849280 instance=ExtResource("7_qyb17")]
 position = Vector2(400, 176)
 
-[node name="Brick11" parent="." index="19" unique_id=52750100 instance=ExtResource("7_qyb17")]
+[node name="Brick11" parent="." unique_id=52750100 instance=ExtResource("7_qyb17")]
 position = Vector2(368, 176)
 
-[node name="Brick7" parent="." index="20" unique_id=673084074 instance=ExtResource("7_qyb17")]
+[node name="Brick7" parent="." unique_id=673084074 instance=ExtResource("7_qyb17")]
 position = Vector2(464, 176)
 
-[node name="Brick12" parent="." index="21" unique_id=832036306 instance=ExtResource("7_qyb17")]
+[node name="Brick12" parent="." unique_id=832036306 instance=ExtResource("7_qyb17")]
 position = Vector2(496, 176)
 
-[node name="Brick13" parent="." index="22" unique_id=1151762956 instance=ExtResource("7_qyb17")]
+[node name="Brick13" parent="." unique_id=1151762956 instance=ExtResource("7_qyb17")]
 position = Vector2(528, 176)
 
-[node name="Brick14" parent="." index="23" unique_id=1079067445 instance=ExtResource("7_qyb17")]
+[node name="Brick14" parent="." unique_id=1079067445 instance=ExtResource("7_qyb17")]
 position = Vector2(560, 176)
 
-[node name="Brick5" parent="." index="24" unique_id=1794573775]
-position = Vector2(560, 304)
+[node name="Brick4" parent="." unique_id=21985136 instance=ExtResource("7_qyb17")]
+position = Vector2(528, 304)
 
-[node name="HammerBro3" parent="." index="25" unique_id=1526283680 instance=ExtResource("8_hvdwj")]
+[node name="HammerBro3" parent="." unique_id=1526283680 instance=ExtResource("8_hvdwj")]
 position = Vector2(464, 144)
 
-[node name="HammerBro" parent="." index="26" unique_id=1425015]
+[node name="Brick5" parent="." unique_id=1794573775 instance=ExtResource("7_qyb17")]
+position = Vector2(560, 304)
+
+[node name="HammerBro" parent="." unique_id=1425015 instance=ExtResource("8_hvdwj")]
 position = Vector2(496, 272)
-attacking_delay = 0.6
 
-[node name="HammerBro2" parent="." index="27" unique_id=1491441632]
-attacking_delay = 0.6
-
-[node name="HammerBroJumpMarker3" parent="." index="28" unique_id=67108188 instance=ExtResource("9_hiyei")]
+[node name="HammerBroJumpMarker3" parent="." unique_id=67108188 instance=ExtResource("9_hiyei")]
 position = Vector2(352, 128)
 hammer_bros_jumping_type = 2
 
-[node name="HammerBroJumpMarker" parent="." index="29" unique_id=1926894383]
+[node name="HammerBro2" parent="." unique_id=1491441632 instance=ExtResource("8_hvdwj")]
+position = Vector2(448, 400)
+
+[node name="HammerBroJumpMarker" parent="." unique_id=1926894383 instance=ExtResource("9_hiyei")]
 position = Vector2(352, 256)
 hammer_bros_jumping_type = 2
 
-[node name="Coin6" parent="." index="35" unique_id=1037366020 instance=ExtResource("10_oabl3")]
+[node name="HammerBroJumpMarker2" parent="." unique_id=137188976 instance=ExtResource("9_hiyei")]
+position = Vector2(352, 384)
+
+[node name="Coin" parent="." unique_id=863264374 instance=ExtResource("10_oabl3")]
+position = Vector2(208, 240)
+
+[node name="Coin2" parent="." unique_id=76736878 instance=ExtResource("10_oabl3")]
+position = Vector2(208, 208)
+
+[node name="Coin4" parent="." unique_id=576946938 instance=ExtResource("10_oabl3")]
+position = Vector2(208, 304)
+
+[node name="Coin6" parent="." unique_id=1037366020 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 240)
 
-[node name="Coin7" parent="." index="36" unique_id=1739033581 instance=ExtResource("10_oabl3")]
+[node name="Coin7" parent="." unique_id=1739033581 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 208)
 
-[node name="Coin8" parent="." index="37" unique_id=1692639967 instance=ExtResource("10_oabl3")]
+[node name="Coin8" parent="." unique_id=1692639967 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 304)
 
-[node name="Coin11" parent="." index="38" unique_id=1340632268 instance=ExtResource("10_oabl3")]
+[node name="Coin11" parent="." unique_id=1340632268 instance=ExtResource("10_oabl3")]
 position = Vector2(208, 336)
 
-[node name="Coin12" parent="." index="39" unique_id=1495559486 instance=ExtResource("10_oabl3")]
+[node name="Coin12" parent="." unique_id=1495559486 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 336)
 
-[node name="Coin9" parent="." index="40" unique_id=1240322535 instance=ExtResource("10_oabl3")]
+[node name="Coin9" parent="." unique_id=1240322535 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 272)
 
-[node name="Coin10" parent="." index="41" unique_id=1259295202 instance=ExtResource("10_oabl3")]
+[node name="Coin10" parent="." unique_id=1259295202 instance=ExtResource("10_oabl3")]
 position = Vector2(176, 176)
 
-[node name="BigClouds" parent="." index="43" unique_id=1761966396]
+[node name="Coin5" parent="." unique_id=1507960068 instance=ExtResource("10_oabl3")]
+position = Vector2(208, 272)
+
+[node name="Coin3" parent="." unique_id=1744737411 instance=ExtResource("10_oabl3")]
+position = Vector2(208, 176)
+
+[node name="BigClouds" type="Sprite2D" parent="." unique_id=1761966396]
+z_index = -50
+position = Vector2(640, 320)
+texture = ExtResource("27_1to2r")
 metadata/_edit_lock_ = true
 
-[node name="GiantClouds3" parent="Node2D" parent_id_path=PackedInt32Array(862035188) index="0" unique_id=1897580905]
-metadata/_edit_lock_ = true
+[node name="BigCloudsFace" type="AnimatedSprite2D" parent="BigClouds" unique_id=1501700511]
+position = Vector2(-144, 0)
+sprite_frames = SubResource("SpriteFrames_o8ux1")
+script = ExtResource("29_whgtp")
 
-[node name="Node" parent="." index="45" unique_id=344269156]
+[node name="Node" type="Node" parent="." unique_id=344269156]
+script = ExtResource("30_4og86")
 enemies = Array[NodePath]([NodePath("../HammerBro"), NodePath("../HammerBro2"), NodePath("../HammerBro3"), NodePath("../Lakitu")])
 
-[node name="Lakitu" parent="." index="46" unique_id=2044175050 instance=ExtResource("11_f0hlo")]
+[node name="Lakitu" parent="." unique_id=2044175050 instance=ExtResource("11_f0hlo")]
 position = Vector2(688, 64)
 movement_area = Rect2(0, -320, 640, 880)
 draw_area_rect = true
 does_respawn = false
+
+[node name="Area2D" type="Area2D" parent="." unique_id=521908335]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("32_ixrqu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=46441286]
+position = Vector2(0, 592)
+shape = SubResource("WorldBoundaryShape2D_1dfai")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2104253384]
+collision_layer = 16
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=181142779]
+position = Vector2(656, 304)
+shape = SubResource("RectangleShape2D_x50b1")

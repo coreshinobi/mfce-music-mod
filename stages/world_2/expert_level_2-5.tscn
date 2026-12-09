@@ -9,9 +9,12 @@
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="3_bbgpc"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="3_inatc"]
 [ext_resource type="Script" uid="uid://bvmuncyek1tsx" path="res://stages/extra/expert_mode/scripts/bowser_advance_checker.gd" id="3_ltjmr"]
+[ext_resource type="AudioStream" uid="uid://dm1ej20aykh3p" path="res://music/sera/goackery_.mod" id="4_3yrav"]
+[ext_resource type="AudioStream" uid="uid://d313yqys5yxof" path="res://music/sera/deathjester_-_entity.mod" id="4_71n1w"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="4_jeef1"]
 [ext_resource type="AudioStream" uid="uid://wt5v0eqxjvbm" path="res://music/newermod/Danganronpa V3 - V3 Argument -Panic-.ogg" id="5_1epgr"]
 [ext_resource type="TileSet" uid="uid://co4kwf1fb2y5i" path="res://tilesets/castle/castle_tileset.tres" id="5_34pn1"]
+[ext_resource type="AudioStream" uid="uid://0mq6vuf8h6t1" path="res://music/sera/masp.mod" id="5_jgdip"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="5_jxdww"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="6_4oddl"]
 [ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="6_83w51"]
@@ -74,13 +77,13 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_3yrav"]
+[sub_resource type="Resource" id="Resource_jgdip"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_jgdip"]
+[sub_resource type="Resource" id="Resource_71n1w"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
@@ -98,13 +101,13 @@ creation_fallback_node = ExtResource("2_3fdkw")
 creation_nodepack = ExtResource("3_bbgpc")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_71n1w"]
+[sub_resource type="Resource" id="Resource_7i2ly"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_7i2ly"]
+[sub_resource type="Resource" id="Resource_gqhaf"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("10_34pn1")
@@ -521,12 +524,14 @@ completion_center_on_player_after_transition = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=670252914]
 script = ExtResource("3_1epgr")
+music_var_2 = Array[Resource]([ExtResource("4_71n1w")])
+boss_music_var_2 = ExtResource("4_3yrav")
+boss_music_var_3 = ExtResource("5_jgdip")
 music = Array[Resource]([ExtResource("5_1epgr")])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=1598836614 instance=ExtResource("2_tj7dm")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_rfm4i")]
-text = Array[String](["Danganronpa V3 - Argument -Panic-"])
 
 [node name="SecretUnlocker2" parent="." unique_id=1822734934 instance=ExtResource("3_inatc")]
 secrets = Array[String](["expert mode easter eggs"])
@@ -718,11 +723,11 @@ position = Vector2(5200, 304)
 
 [node name="QuestionBlock14" parent="." unique_id=2127377926 instance=ExtResource("9_a3v0t")]
 position = Vector2(3280, 176)
-result = SubResource("Resource_3yrav")
+result = SubResource("Resource_jgdip")
 
 [node name="QuestionBlock15" parent="." unique_id=1683432457 instance=ExtResource("9_a3v0t")]
 position = Vector2(3248, 176)
-result = SubResource("Resource_jgdip")
+result = SubResource("Resource_71n1w")
 
 [node name="QuestionBlock16" parent="." unique_id=400085170 instance=ExtResource("9_a3v0t")]
 position = Vector2(7888, 144)
@@ -736,12 +741,12 @@ initially_visible_and_solid = false
 
 [node name="QuestionBlock17" parent="." unique_id=766742025 instance=ExtResource("9_a3v0t")]
 position = Vector2(496, 176)
-result = SubResource("Resource_71n1w")
+result = SubResource("Resource_7i2ly")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="." unique_id=757671819 instance=ExtResource("9_a3v0t")]
 position = Vector2(272, 176)
-result = SubResource("Resource_7i2ly")
+result = SubResource("Resource_gqhaf")
 initially_visible_and_solid = false
 
 [node name="Bowser2" parent="." unique_id=622524411 instance=ExtResource("7_n6wm8")]

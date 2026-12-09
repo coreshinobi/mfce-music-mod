@@ -12,6 +12,7 @@
 [ext_resource type="TileSet" uid="uid://b64c2na1dguy6" path="res://stages/extra/new_year_world/objects/tileset_ny.tres" id="8_dadqq"]
 [ext_resource type="AudioStream" uid="uid://mwuntio6bqu4" path="res://music/newermod/pete h - always on my mind.it" id="8_u53lq"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_yfjf1"]
+[ext_resource type="AudioStream" uid="uid://bl4i7uvn5bvya" path="res://music/sera/assorted_themes.mod" id="8_yoey5"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="9_yoey5"]
 [ext_resource type="Texture2D" uid="uid://bs57b16ok6fv5" path="res://tilesets/icy_ground/snow_night_forest.png" id="10_egixx"]
 [ext_resource type="PackedScene" uid="uid://bemct5fknr7f8" path="res://tilesets/tanks/scenes/cloud.tscn" id="10_j0sh2"]
@@ -190,7 +191,7 @@ tweaked_completion_music = ExtResource("5_vl4hm")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([])
 music_var_2 = Array[Resource]([])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("8_yoey5")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])

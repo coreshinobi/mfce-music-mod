@@ -3,10 +3,13 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_lj4vi"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_258fi"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_nv6uj"]
+[ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_dtpe3"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="4_ntwva"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_vtwoh"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="5_tlkm3"]
+[ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_vnxm0"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="5_xlnfs"]
+[ext_resource type="AudioStream" uid="uid://cg2ntwbocoslu" path="res://music/sera/malopied.xm" id="6_eiyxr"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="6_ioejj"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_v8c33"]
 [ext_resource type="TileSet" uid="uid://co4kwf1fb2y5i" path="res://tilesets/castle/castle_tileset.tres" id="9_3jv3i"]
@@ -28,6 +31,7 @@
 [ext_resource type="Script" uid="uid://cwueb01l430hj" path="res://stages/extra/world_u/objects/boss/bowser_attack_shoot_poison.gd" id="24_yc68f"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="25_ptrjg"]
 [ext_resource type="PackedScene" uid="uid://72feht11cer2" path="res://engine/components/audio_area/audio_area_cave.tscn" id="26_ydg3r"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="32_vnxm0"]
 
 [sub_resource type="Curve2D" id="Curve2D_41u8e"]
 _data = {
@@ -130,14 +134,14 @@ colors = PackedColorArray(0, 0, 0, 0.792157, 0, 0, 0, 0)
 gradient = SubResource("Gradient_rft62")
 width = 112
 
-[sub_resource type="Resource" id="Resource_xlnfs"]
+[sub_resource type="Resource" id="Resource_w5a68"]
 resource_local_to_scene = true
 script = ExtResource("22_hejco")
 creation_fallback_node = ExtResource("20_uoiu7")
 creation_nodepack = ExtResource("21_qv3w3")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_d415q"]
+[sub_resource type="Resource" id="Resource_m5ndr"]
 resource_local_to_scene = true
 script = ExtResource("22_hejco")
 creation_fallback_node = ExtResource("20_uoiu7")
@@ -166,6 +170,23 @@ metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 metadata/_edit_vertical_guides_ = [2000.0]
 
 [node name="MusicLoader" parent="." unique_id=442993611 instance=ExtResource("3_nv6uj")]
+script = ExtResource("4_dtpe3")
+tweaked_completion_music = ExtResource("5_vnxm0")
+ignore_fade_in_tweak = false
+music_var_1 = Array[Resource]([])
+music_var_2 = Array[Resource]([])
+music_var_3 = Array[Resource]([])
+var_1_volume_db = Array[float]([0.0])
+var_1_start_from_sec = Array[float]([0.0])
+var_2_volume_db = Array[float]([0.0])
+var_2_start_from_sec = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.0])
+var_3_start_from_sec = Array[float]([0.0])
+boss_music_var_1 = null
+boss_music_var_2 = ExtResource("6_eiyxr")
+boss_music_var_3 = null
+boss_music_volume_db = Array[float]([0.0])
+boss_music_start_from_sec = Array[float]([0.0])
 
 [node name="SecretUnlocker" parent="." unique_id=596987888 instance=ExtResource("4_ntwva")]
 secrets = Array[String](["world u good ending", "world u good ending in kevin mode", "world u normal completed", "world u normal in kevin mode"])
@@ -314,11 +335,11 @@ centered = false
 
 [node name="QuestionBlock" parent="." unique_id=2087986001 instance=ExtResource("19_uondc")]
 position = Vector2(144, 240)
-result = SubResource("Resource_xlnfs")
+result = SubResource("Resource_w5a68")
 
 [node name="QuestionBlock2" parent="." unique_id=1463688284 instance=ExtResource("19_uondc")]
 position = Vector2(272, 240)
-result = SubResource("Resource_d415q")
+result = SubResource("Resource_m5ndr")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=163849078]
 collision_layer = 112
@@ -359,6 +380,8 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AudioAreaCave" unique_id=671620656]
 shape = SubResource("WorldBoundaryShape2D_xlnfs")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("32_vnxm0")]
 
 [connection signal="level_completed" from="." to="SecretUnlocker/UnlockMultiple" method="perform_checks_and_unlock"]
 [connection signal="bowser_triggered" from="BowserTrigger" to="BowserPoison" method="activate"]

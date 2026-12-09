@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b2miajjwaop0p" path="res://engine/scenes/map/scripts/map.gd" id="1_k1t4f"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="2_g6pib"]
 [ext_resource type="AudioStream" uid="uid://211i34872hpj" path="res://music/newermod/Lizard - It's So Cool!!!.mod" id="3_dgvor"]
+[ext_resource type="AudioStream" uid="uid://bru07ce2j2gwo" path="res://music/sera/emerald.xm" id="3_ljud1"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="4_buv3v"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="4_hmp2b"]
 [ext_resource type="Texture2D" uid="uid://cgrpgm46it7j4" path="res://gfx/map/maps/map10.png" id="5_ffoy6"]
@@ -65,13 +66,13 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1657340064]
 script = ExtResource("2_g6pib")
+music_var_1 = Array[Resource]([ExtResource("3_ljud1")])
 music = Array[Resource]([ExtResource("3_dgvor")])
 volume_db = Array[float]([2.2])
 start_from_sec = Array[float]([0.0])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("4_hmp2b")]
 displaying_mode = 1
-text = Array[String](["Lizard - It's So Cool!!!"])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=249296828]
 texture = ExtResource("4_buv3v")

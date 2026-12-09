@@ -1,0 +1,11 @@
+[gd_resource type="AudioStreamSynchronized" format=3 uid="uid://bos7x4s7qm6xu"]
+
+[ext_resource type="AudioStream" uid="uid://1u711kfxetb7" path="res://music/newermod/CoreSHINOBI - The Fall of Apoplexy.mod" id="1_8irb1"]
+[ext_resource type="AudioStream" uid="uid://cnu7278tdh0r1" path="res://music/newermod/the fall of apoplexy - lyrics.ogg" id="2_53p8l"]
+
+[resource]
+stream_count = 2
+stream_0/stream = ExtResource("1_8irb1")
+stream_0/volume = 2.3
+stream_1/stream = ExtResource("2_53p8l")
+stream_1/volume = -2.2
