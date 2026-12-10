@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_yt364"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_oy8o2"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_jxou4"]
-[ext_resource type="AudioStream" uid="uid://bvg5ywyxlxakn" path="res://music/extra/squario/TorbyTorrents - Pixel Boy and The Ever-expanding Dungeon intro.xm" id="5_loh0q"]
+[ext_resource type="AudioStream" uid="uid://i17gblbnk5nj" path="res://music/sera/World 1.it" id="5_8ucfr"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="6_e22st"]
 [ext_resource type="Texture2D" uid="uid://cynpobat3gefg" path="res://stages/extra/squario/gfx/SquarioW1.png" id="7_loh0q"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="8_cpl0g"]
@@ -32,6 +32,7 @@
 [ext_resource type="Script" uid="uid://n5h4u52s50vi" path="res://gfx/fancy_graphics/scripts/map_bowser.gd" id="30_rwmye"]
 [ext_resource type="PackedScene" uid="uid://b3qcjy1uyf7t0" path="res://gfx/fancy_graphics/map_cloud.tscn" id="31_6k0ef"]
 [ext_resource type="Texture2D" uid="uid://kcqdqc5x0fji" path="res://stages/extra/squario/gfx/squario_cloud.png" id="32_8ucfr"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="33_8ucfr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1bsp7"]
 atlas = ExtResource("16_htob7")
@@ -90,7 +91,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_loh0q")])
+music = Array[Resource]([ExtResource("5_8ucfr")])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=1591524897]
 texture = ExtResource("6_e22st")
@@ -361,3 +362,6 @@ sprite_frames = SubResource("SpriteFrames_oddjp")
 [node name="MapCloud10" parent="Node2D" unique_id=1104786298 instance=ExtResource("31_6k0ef")]
 position = Vector2(1200, 80)
 sprite_frames = SubResource("SpriteFrames_oddjp")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("33_8ucfr")]
+displaying_mode = 1

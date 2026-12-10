@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://i17gblbnk5nj"
+path="res://.godot/imported/World 1.it-fad50ab0523db8ed97fc2f554ebf8b5b.res"
+
+[deps]
+
+source_file="res://music/sera/World 1.it"
+dest_files=["res://.godot/imported/World 1.it-fad50ab0523db8ed97fc2f554ebf8b5b.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

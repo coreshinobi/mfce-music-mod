@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_218m0"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_fh1sj"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_4lnd1"]
-[ext_resource type="AudioStream" uid="uid://dw8cjsn5ky1c4" path="res://music/extra/mf_flash/smb-overworld.ogg" id="5_y3rpn"]
+[ext_resource type="AudioStream" uid="uid://bb2blbe1k3rhh" path="res://music/sera/FFF - MetaX 2.0 kg.xm" id="5_gt7u4"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_c75s8"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="7_0bq04"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_gt7u4"]
@@ -32,6 +32,7 @@
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="31_oxitd"]
 [ext_resource type="PackedScene" uid="uid://da16joa30w76a" path="res://engine/objects/enemies/piranha_plants/piranha_green.tscn" id="32_vi18e"]
 [ext_resource type="PackedScene" uid="uid://cexk2yxt5uemn" path="res://engine/objects/bumping_blocks/question_block/templates/Star Question Block.tscn" id="33_ow85o"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="34_debbl"]
 [ext_resource type="PackedScene" uid="uid://capmpij0bjip4" path="res://stages/mario_forever_flash/objects/smb_super_star.tscn" id="34_qv8nk"]
 
 [sub_resource type="Gradient" id="Gradient_webwm"]
@@ -71,13 +72,13 @@ animations = [{
 "speed": 6.0
 }]
 
-[sub_resource type="Resource" id="Resource_sa3k1"]
+[sub_resource type="Resource" id="Resource_egjlp"]
 resource_local_to_scene = true
 script = ExtResource("19_gu3ll")
 creation_nodepack = ExtResource("34_qv8nk")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_gt7u4"]
+[sub_resource type="Resource" id="Resource_w52lw"]
 resource_local_to_scene = true
 script = ExtResource("19_gu3ll")
 creation_nodepack = ExtResource("30_debbl")
@@ -148,7 +149,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_y3rpn")])
+music = Array[Resource]([ExtResource("5_gt7u4")])
 volume_db = Array[float]([4.0])
 
 [node name="Mario" parent="." unique_id=460952664 instance=ExtResource("6_c75s8")]
@@ -498,7 +499,7 @@ position = Vector2(2656, 352)
 
 [node name="QuestionBlockStar" parent="." unique_id=921312969 instance=ExtResource("33_ow85o")]
 position = Vector2(4304, 272)
-result = SubResource("Resource_sa3k1")
+result = SubResource("Resource_egjlp")
 initially_visible_and_solid = false
 
 [node name="LakituFlash" parent="." unique_id=781176999 instance=ExtResource("23_oxitd")]
@@ -605,7 +606,7 @@ region_rect = Rect2(0, 4, 32, 14)
 
 [node name="QuestionBlockPoisonous3" parent="." unique_id=571718207 instance=ExtResource("29_gt7u4")]
 position = Vector2(4336, 272)
-result = SubResource("Resource_gt7u4")
+result = SubResource("Resource_w52lw")
 
 [node name="BuzzleBettle" parent="." unique_id=925463641 instance=ExtResource("31_egjlp")]
 position = Vector2(6512, 432)
@@ -635,6 +636,8 @@ visibility_rect = Rect2(0, 0, 10800, 480)
 trail_lifetime = 2.72
 process_material = SubResource("ParticleProcessMaterial_ma2md")
 
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("34_debbl")]
+
 [connection signal="collided_wall" from="TileMapLayer/Goomba" to="TileMapLayer/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@179698" to="TileMapLayer/@CharacterBody2D@179698" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@179699" to="TileMapLayer/@CharacterBody2D@179699" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@81547" to="TileMapLayer/@CharacterBody2D@81547" method="turn_x"]
+[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@81548" to="TileMapLayer/@CharacterBody2D@81548" method="turn_x"]

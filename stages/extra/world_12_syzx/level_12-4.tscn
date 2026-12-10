@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="10_fuq7q"]
 [ext_resource type="AudioStream" uid="uid://cnyajhnwk2wr1" path="res://music/newermod/Last Legacy - Desert Castle.ogg" id="10_t637t"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_jb6vd"]
+[ext_resource type="AudioStream" uid="uid://ch1unknmssi3f" path="res://music/sera/too_late.mod" id="11_l4ae1"]
 [ext_resource type="Shader" uid="uid://dkem0tfr4d5tf" path="res://shaders/mirage_effect.gdshader" id="11_mbdls"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="12_kx8xr"]
 [ext_resource type="AudioStream" uid="uid://bmanesl6neh42" path="res://music/side_b/virgill - 1000-grad.mod" id="12_l4ae1"]
@@ -290,7 +291,7 @@ tweaked_completion_music = ExtResource("5_f7gpl")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([null, ExtResource("8_g6w6c"), ExtResource("9_fuq7q")])
 music_var_2 = Array[Resource]([null, ExtResource("8_g6w6c"), ExtResource("10_t637t")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([null, ExtResource("11_l4ae1"), ExtResource("10_t637t")])
 var_1_volume_db = Array[float]([0.0, 1.6, 0.7])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0, 1.6, 0.9])

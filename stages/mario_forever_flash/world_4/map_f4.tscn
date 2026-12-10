@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_lklbx"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_d0dkl"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_d26jn"]
-[ext_resource type="AudioStream" uid="uid://kcoyuhhetxlp" path="res://music/extra/mf_flash/Under SEH - DU Meter 4.16 b3102 crk.xm" id="5_jtlu4"]
+[ext_resource type="AudioStream" uid="uid://daqjjp2pu2qgr" path="res://music/sera/quasian_-_elusive_images.it" id="5_d0dkl"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="6_pjtnc"]
 [ext_resource type="Texture2D" uid="uid://bquhepyvwi8fc" path="res://stages/mario_forever_flash/gfx/map4.png" id="7_jtlu4"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="8_sl5j0"]
@@ -33,6 +33,7 @@
 [ext_resource type="Texture2D" uid="uid://o7g45tfg2ic8" path="res://gfx/fancy_graphics/Bowsert.png" id="30_tltnc"]
 [ext_resource type="Script" uid="uid://n5h4u52s50vi" path="res://gfx/fancy_graphics/scripts/map_bowser.gd" id="31_jwmlf"]
 [ext_resource type="PackedScene" uid="uid://b3qcjy1uyf7t0" path="res://gfx/fancy_graphics/map_cloud.tscn" id="32_ijes7"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="34_d0dkl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_en6vd"]
 atlas = ExtResource("17_rnhdf")
@@ -62,7 +63,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_jtlu4")])
+music = Array[Resource]([ExtResource("5_d0dkl")])
 volume_db = Array[float]([-2.0])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=1344449643]
@@ -259,3 +260,5 @@ position = Vector2(384, 80)
 
 [node name="MapCloud3" parent="Node2D" unique_id=458793175 instance=ExtResource("32_ijes7")]
 position = Vector2(848, 144)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("34_d0dkl")]

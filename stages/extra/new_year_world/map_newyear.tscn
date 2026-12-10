@@ -27,6 +27,7 @@
 [ext_resource type="Script" uid="uid://bgq4yksu7kl5m" path="res://gfx/fancy_graphics/scripts/map_star_bg.gd" id="19_7oyet"]
 [ext_resource type="Texture2D" uid="uid://bs2o17gts83u2" path="res://gfx/fancy_graphics/gwiazdkowy_mapowy.png" id="20_ux3kc"]
 [ext_resource type="PackedScene" uid="uid://dgyfu1v14ewiu" path="res://engine/scenes/map/quality_dots.tscn" id="21_ms8c7"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="28_ht46c"]
 
 [node name="Map" type="Node2D" unique_id=419569194]
 script = ExtResource("1_yn7eq")
@@ -304,3 +305,6 @@ script = ExtResource("18_gc6bd")
 
 [node name="QualityDots" parent="Node2D" unique_id=791310495 instance=ExtResource("21_ms8c7")]
 dot_offset = Vector2(5, 4)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("28_ht46c")]
+displaying_mode = 1

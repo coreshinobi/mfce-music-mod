@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_ifhm4"]
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_5kduk"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="4_jkrhd"]
+[ext_resource type="AudioStream" uid="uid://bb2blbe1k3rhh" path="res://music/sera/FFF - MetaX 2.0 kg.xm" id="5_am5pp"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="5_q63kv"]
-[ext_resource type="AudioStream" uid="uid://dw8cjsn5ky1c4" path="res://music/extra/mf_flash/smb-overworld.ogg" id="6_am5pp"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="7_300an"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_am5pp"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_8st1y"]
@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://ltoqkqmxpt65" path="res://engine/objects/powerups/life_mushroom/life_mushroom.tscn" id="29_d7mtg"]
 [ext_resource type="PackedScene" uid="uid://b6e661f0ry38p" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick.tscn" id="30_5iqxa"]
 [ext_resource type="Texture2D" uid="uid://bs57b16ok6fv5" path="res://tilesets/icy_ground/snow_night_forest.png" id="30_5kduk"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="34_300an"]
 
 [sub_resource type="Gradient" id="Gradient_webwm"]
 offsets = PackedFloat32Array(0.240602, 0.443609)
@@ -71,14 +72,14 @@ animations = [{
 "speed": 6.0
 }]
 
-[sub_resource type="Resource" id="Resource_q63kv"]
+[sub_resource type="Resource" id="Resource_8st1y"]
 resource_local_to_scene = true
 script = ExtResource("23_d5n7v")
 creation_fallback_node = ExtResource("22_q63kv")
 creation_nodepack = ExtResource("23_am5pp")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_am5pp"]
+[sub_resource type="Resource" id="Resource_dr4bq"]
 resource_local_to_scene = true
 script = ExtResource("23_d5n7v")
 creation_nodepack = ExtResource("29_d7mtg")
@@ -155,7 +156,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("6_am5pp")])
+music = Array[Resource]([ExtResource("5_am5pp")])
 volume_db = Array[float]([4.0])
 
 [node name="Mario" parent="." unique_id=72320332 instance=ExtResource("7_300an")]
@@ -471,7 +472,7 @@ phase = 90.14200752618154
 
 [node name="QuestionBlockFireFlower" parent="." unique_id=335264888 instance=ExtResource("21_jkrhd")]
 position = Vector2(6256, 336)
-result = SubResource("Resource_q63kv")
+result = SubResource("Resource_8st1y")
 initially_visible_and_solid = false
 
 [node name="PipeSnow" type="Sprite2D" parent="." unique_id=1211398844]
@@ -495,7 +496,7 @@ position = Vector2(6480, 432)
 
 [node name="QuestionBlockLife" parent="." unique_id=1865575697 instance=ExtResource("28_dr4bq")]
 position = Vector2(6256, 176)
-result = SubResource("Resource_am5pp")
+result = SubResource("Resource_dr4bq")
 initially_visible_and_solid = false
 exists_once = true
 
@@ -560,23 +561,4 @@ occluder = SubResource("OccluderPolygon2D_am5pp")
 position = Vector2(2736, 304)
 occluder = SubResource("OccluderPolygon2D_am5pp")
 
-[connection signal="collided_wall" from="TileMapLayer/SpinyRed" to="TileMapLayer/SpinyRed" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181034" to="TileMapLayer/@CharacterBody2D@181034" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181035" to="TileMapLayer/@CharacterBody2D@181035" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181036" to="TileMapLayer/@CharacterBody2D@181036" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181037" to="TileMapLayer/@CharacterBody2D@181037" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181038" to="TileMapLayer/@CharacterBody2D@181038" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181039" to="TileMapLayer/@CharacterBody2D@181039" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181040" to="TileMapLayer/@CharacterBody2D@181040" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181041" to="TileMapLayer/@CharacterBody2D@181041" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181042" to="TileMapLayer/@CharacterBody2D@181042" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181043" to="TileMapLayer/@CharacterBody2D@181043" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181044" to="TileMapLayer/@CharacterBody2D@181044" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181045" to="TileMapLayer/@CharacterBody2D@181045" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181046" to="TileMapLayer/@CharacterBody2D@181046" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181059" to="TileMapLayer/@CharacterBody2D@181059" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181060" to="TileMapLayer/@CharacterBody2D@181060" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181061" to="TileMapLayer/@CharacterBody2D@181061" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/Goomba" to="TileMapLayer/Goomba" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181077" to="TileMapLayer/@CharacterBody2D@181077" method="turn_x"]
-[connection signal="collided_wall" from="TileMapLayer/@CharacterBody2D@181078" to="TileMapLayer/@CharacterBody2D@181078" method="turn_x"]
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("34_300an")]

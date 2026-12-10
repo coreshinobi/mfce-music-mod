@@ -7,6 +7,7 @@
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="3_28qmf"]
 [ext_resource type="PackedScene" uid="uid://ltoqkqmxpt65" path="res://engine/objects/powerups/life_mushroom/life_mushroom.tscn" id="3_66g74"]
 [ext_resource type="AudioStream" uid="uid://blg4ybtxdf4kr" path="res://music/newermod/Danganronpa V3 - Class Trial Dawn Edition.ogg" id="4_6lpkr"]
+[ext_resource type="AudioStream" uid="uid://lbheqa5ht1go" path="res://music/sera/forest-816.mod" id="4_lchqx"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="4_r8lrh"]
 [ext_resource type="PackedScene" uid="uid://bcfuvl6xnny7k" path="res://engine/objects/items/stopwatch/clock.tscn" id="5_1kmyd"]
 [ext_resource type="AudioStream" uid="uid://dn1d1c2541j6c" path="res://music/newermod/Mice - Ocean.mod" id="5_3ddc0"]
@@ -59,7 +60,7 @@ colors = PackedColorArray(0.231373, 0.482353, 0.639216, 1, 0.94902, 0.992157, 0.
 gradient = SubResource("Gradient_7f3e4")
 width = 480
 
-[sub_resource type="Resource" id="Resource_c5ek3"]
+[sub_resource type="Resource" id="Resource_16ybn"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("3_66g74")
@@ -70,31 +71,31 @@ script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("5_1kmyd")
 metadata/_custom_type_script = "uid://chvjy6okoognf"
 
-[sub_resource type="Resource" id="Resource_3ddc0"]
+[sub_resource type="Resource" id="Resource_s1gnp"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("5_dd0u8")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_lchqx"]
+[sub_resource type="Resource" id="Resource_7wwtm"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("5_dd0u8")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_16ybn"]
+[sub_resource type="Resource" id="Resource_cxg52"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("8_712x1")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_s1gnp"]
+[sub_resource type="Resource" id="Resource_yj1m7"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_nodepack = ExtResource("3_66g74")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_7wwtm"]
+[sub_resource type="Resource" id="Resource_nxoqb"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
 creation_fallback_node = ExtResource("5_fqmnd")
@@ -106,24 +107,6 @@ _data = {
 "points": PackedVector2Array(0, 0, 0, 0, 4016, -16, 0, 0, 0, 0, 4016, 512)
 }
 point_count = 2
-
-[sub_resource type="Resource" id="Resource_cxg52"]
-resource_local_to_scene = true
-script = ExtResource("4_r8lrh")
-creation_nodepack = ExtResource("7_ru4mp")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_yj1m7"]
-resource_local_to_scene = true
-script = ExtResource("4_r8lrh")
-creation_nodepack = ExtResource("7_ru4mp")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_nxoqb"]
-resource_local_to_scene = true
-script = ExtResource("4_r8lrh")
-creation_nodepack = ExtResource("7_ru4mp")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_5brls"]
 resource_local_to_scene = true
@@ -152,6 +135,24 @@ trans_inheritances = 7
 [sub_resource type="Resource" id="Resource_emmc1"]
 resource_local_to_scene = true
 script = ExtResource("4_r8lrh")
+creation_nodepack = ExtResource("7_ru4mp")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_quwbe"]
+resource_local_to_scene = true
+script = ExtResource("4_r8lrh")
+creation_nodepack = ExtResource("7_ru4mp")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_vjcil"]
+resource_local_to_scene = true
+script = ExtResource("4_r8lrh")
+creation_nodepack = ExtResource("7_ru4mp")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_h7vh5"]
+resource_local_to_scene = true
+script = ExtResource("4_r8lrh")
 creation_fallback_node = ExtResource("5_fqmnd")
 creation_nodepack = ExtResource("8_83fs3")
 trans_inheritances = 7
@@ -164,6 +165,7 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=241639320]
 script = ExtResource("3_16ybn")
+music_var_2 = Array[Resource]([ExtResource("4_lchqx"), ExtResource("5_3ddc0")])
 music = Array[Resource]([ExtResource("4_6lpkr"), ExtResource("5_3ddc0")])
 volume_db = Array[float]([0.0, 2.0])
 
@@ -175,7 +177,6 @@ progress_by_id = "2-4"
 progress_to = 7
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_c5ek3")]
-text = Array[String](["Danganronpa V3 - Class Trial: Dawn Edition", "Mice - Ocean"])
 
 [node name="Mario" parent="." unique_id=662561417 instance=ExtResource("7_cxg52")]
 position = Vector2(240, 400)
@@ -348,7 +349,7 @@ position = Vector2(5520, 272)
 [node name="Brick17" parent="." unique_id=588351202 instance=ExtResource("14_dg8lv")]
 position = Vector2(5552, 272)
 max_items = 1
-result = SubResource("Resource_c5ek3")
+result = SubResource("Resource_16ybn")
 
 [node name="Brick21" parent="." unique_id=1387279292 instance=ExtResource("14_dg8lv")]
 position = Vector2(4848, 1008)
@@ -456,29 +457,29 @@ position = Vector2(1136, 400)
 
 [node name="QuestionBlockLife" parent="." unique_id=1879155625 instance=ExtResource("6_mtvbe")]
 position = Vector2(4688, 304)
-result = SubResource("Resource_3ddc0")
+result = SubResource("Resource_s1gnp")
 
 [node name="QuestionBlockLife4" parent="." unique_id=740702280 instance=ExtResource("6_mtvbe")]
 position = Vector2(5136, 752)
-result = SubResource("Resource_lchqx")
+result = SubResource("Resource_7wwtm")
 initially_visible_and_solid = false
 exists_once = true
 
 [node name="QuestionBlockLife2" parent="." unique_id=1758696445 instance=ExtResource("6_mtvbe")]
 position = Vector2(4656, 752)
-result = SubResource("Resource_16ybn")
+result = SubResource("Resource_cxg52")
 initially_visible_and_solid = false
 exists_once = true
 
 [node name="QuestionBlockLife3" parent="." unique_id=192003821 instance=ExtResource("6_mtvbe")]
 position = Vector2(5136, 912)
-result = SubResource("Resource_s1gnp")
+result = SubResource("Resource_yj1m7")
 initially_visible_and_solid = false
 exists_once = true
 
 [node name="QuestionBlockBeetroot" parent="." unique_id=1867690914 instance=ExtResource("22_emmc1")]
 position = Vector2(4656, 304)
-result = SubResource("Resource_7wwtm")
+result = SubResource("Resource_nxoqb")
 
 [node name="PlatformPath2" parent="." unique_id=1439494601 instance=ExtResource("7_5iwul")]
 position = Vector2(2896, 336)
@@ -631,35 +632,35 @@ metadata/_edit_lock_ = true
 
 [node name="QuestionBlock" parent="." unique_id=1192672980 instance=ExtResource("34_ld0bf")]
 position = Vector2(4592, 912)
-result = SubResource("Resource_cxg52")
+result = SubResource("Resource_5brls")
 
 [node name="QuestionBlock2" parent="." unique_id=867127208 instance=ExtResource("34_ld0bf")]
 position = Vector2(4656, 912)
-result = SubResource("Resource_yj1m7")
+result = SubResource("Resource_qnw74")
 
 [node name="QuestionBlock3" parent="." unique_id=2076626276 instance=ExtResource("34_ld0bf")]
 position = Vector2(4688, 912)
-result = SubResource("Resource_nxoqb")
+result = SubResource("Resource_dg8lv")
 
 [node name="QuestionBlock5" parent="." unique_id=760749538 instance=ExtResource("34_ld0bf")]
 position = Vector2(7600, 304)
-result = SubResource("Resource_5brls")
+result = SubResource("Resource_li5ag")
 
 [node name="QuestionBlock6" parent="." unique_id=1978743288 instance=ExtResource("34_ld0bf")]
 position = Vector2(7632, 304)
-result = SubResource("Resource_qnw74")
+result = SubResource("Resource_emmc1")
 
 [node name="QuestionBlock7" parent="." unique_id=1378597411 instance=ExtResource("34_ld0bf")]
 position = Vector2(7664, 304)
-result = SubResource("Resource_dg8lv")
+result = SubResource("Resource_quwbe")
 
 [node name="QuestionBlock4" parent="." unique_id=71956684 instance=ExtResource("34_ld0bf")]
 position = Vector2(4720, 912)
-result = SubResource("Resource_li5ag")
+result = SubResource("Resource_vjcil")
 
 [node name="QuestionBlockFireFlower" parent="." unique_id=763908014 instance=ExtResource("35_jfswk")]
 position = Vector2(4624, 912)
-result = SubResource("Resource_emmc1")
+result = SubResource("Resource_h7vh5")
 
 [node name="FinishLine" parent="." unique_id=179712550 instance=ExtResource("37_7r7uo")]
 position = Vector2(8528, 416)

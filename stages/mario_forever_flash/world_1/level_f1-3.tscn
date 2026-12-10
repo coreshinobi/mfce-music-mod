@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_62bic"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_ee1fn"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_lg1nj"]
-[ext_resource type="AudioStream" uid="uid://dw8cjsn5ky1c4" path="res://music/extra/mf_flash/smb-overworld.ogg" id="5_l1ic0"]
+[ext_resource type="AudioStream" uid="uid://bh1fulgc0pyl5" path="res://music/sera/soda7_-_coffee_at_morning.mod" id="5_2pom4"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_11tmj"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="7_d3ahr"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_h8bo3"]
@@ -49,6 +49,7 @@
 [ext_resource type="Texture2D" uid="uid://dii887xxrfhqi" path="res://gfx/fancy_graphics/cloud_light_effect.png" id="40_r0wqa"]
 [ext_resource type="PackedScene" uid="uid://u383towqhd0i" path="res://engine/objects/warps/pipe_out.tscn" id="41_2pom4"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="41_11tmj"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="50_snyce"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74ca1"]
 texture = ExtResource("10_jr7mu")
@@ -308,36 +309,18 @@ sources/2 = SubResource("TileSetScenesCollectionSource_iea0j")
 sources/3 = SubResource("TileSetAtlasSource_4s1i1")
 sources/4 = SubResource("TileSetAtlasSource_xqidf")
 
-[sub_resource type="Resource" id="Resource_11tmj"]
-resource_local_to_scene = true
-script = ExtResource("27_lxw4d")
-creation_fallback_node = ExtResource("25_bq2ca")
-creation_nodepack = ExtResource("26_k4xie")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_2pom4"]
-resource_local_to_scene = true
-script = ExtResource("27_lxw4d")
-creation_fallback_node = ExtResource("25_bq2ca")
-creation_nodepack = ExtResource("26_k4xie")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_snyce"]
-resource_local_to_scene = true
-script = ExtResource("27_lxw4d")
-creation_nodepack = ExtResource("29_l1ic0")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_7vxib"]
 resource_local_to_scene = true
 script = ExtResource("27_lxw4d")
-creation_nodepack = ExtResource("29_l1ic0")
+creation_fallback_node = ExtResource("25_bq2ca")
+creation_nodepack = ExtResource("26_k4xie")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_n056m"]
 resource_local_to_scene = true
 script = ExtResource("27_lxw4d")
-creation_nodepack = ExtResource("29_l1ic0")
+creation_fallback_node = ExtResource("25_bq2ca")
+creation_nodepack = ExtResource("26_k4xie")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_4agjl"]
@@ -397,6 +380,24 @@ trans_inheritances = 7
 [sub_resource type="Resource" id="Resource_mvr0w"]
 resource_local_to_scene = true
 script = ExtResource("27_lxw4d")
+creation_nodepack = ExtResource("29_l1ic0")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_qam4x"]
+resource_local_to_scene = true
+script = ExtResource("27_lxw4d")
+creation_nodepack = ExtResource("29_l1ic0")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_m3514"]
+resource_local_to_scene = true
+script = ExtResource("27_lxw4d")
+creation_nodepack = ExtResource("29_l1ic0")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_et813"]
+resource_local_to_scene = true
+script = ExtResource("27_lxw4d")
 creation_nodepack = ExtResource("34_d3ahr")
 trans_inheritances = 7
 
@@ -440,7 +441,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_l1ic0")])
+music = Array[Resource]([ExtResource("5_2pom4")])
 volume_db = Array[float]([4.0])
 
 [node name="Player" parent="." unique_id=2048025524 instance=ExtResource("8_h8bo3")]
@@ -674,11 +675,11 @@ max_items = 5
 
 [node name="QuestionBlockFireFlower" parent="." unique_id=213102621 instance=ExtResource("24_lg1nj")]
 position = Vector2(4784, 176)
-result = SubResource("Resource_11tmj")
+result = SubResource("Resource_7vxib")
 
 [node name="QuestionBlockFireFlower2" parent="." unique_id=1302744929 instance=ExtResource("24_lg1nj")]
 position = Vector2(176, 1584)
-result = SubResource("Resource_2pom4")
+result = SubResource("Resource_n056m")
 initially_visible_and_solid = false
 
 [node name="Goomba" parent="." unique_id=1466652405 instance=ExtResource("28_7yn2n")]
@@ -920,61 +921,61 @@ position = Vector2(2544, 144)
 
 [node name="QuestionBlock" parent="." unique_id=1096062898 instance=ExtResource("30_nq0qt")]
 position = Vector2(5200, 304)
-result = SubResource("Resource_snyce")
+result = SubResource("Resource_4agjl")
 
 [node name="QuestionBlock2" parent="." unique_id=1383701206 instance=ExtResource("30_nq0qt")]
 position = Vector2(4432, 304)
-result = SubResource("Resource_7vxib")
+result = SubResource("Resource_1kmbi")
 
 [node name="QuestionBlock3" parent="." unique_id=1624669734 instance=ExtResource("30_nq0qt")]
 position = Vector2(3728, 304)
-result = SubResource("Resource_n056m")
+result = SubResource("Resource_2grpc")
 
 [node name="QuestionBlock4" parent="." unique_id=1430006644 instance=ExtResource("30_nq0qt")]
 position = Vector2(3216, 144)
-result = SubResource("Resource_4agjl")
+result = SubResource("Resource_ven2v")
 
 [node name="QuestionBlock5" parent="." unique_id=337040266 instance=ExtResource("30_nq0qt")]
 position = Vector2(1296, 304)
-result = SubResource("Resource_1kmbi")
+result = SubResource("Resource_5cnjj")
 
 [node name="QuestionBlock6" parent="." unique_id=1730901908 instance=ExtResource("30_nq0qt")]
 position = Vector2(880, 304)
-result = SubResource("Resource_2grpc")
+result = SubResource("Resource_4suxc")
 
 [node name="QuestionBlock7" parent="." unique_id=1896830414 instance=ExtResource("30_nq0qt")]
 position = Vector2(208, 1584)
-result = SubResource("Resource_ven2v")
+result = SubResource("Resource_74xu0")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock8" parent="." unique_id=350209074 instance=ExtResource("30_nq0qt")]
 position = Vector2(240, 1584)
-result = SubResource("Resource_5cnjj")
+result = SubResource("Resource_lx22d")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock9" parent="." unique_id=2009230676 instance=ExtResource("30_nq0qt")]
 position = Vector2(144, 1584)
-result = SubResource("Resource_4suxc")
+result = SubResource("Resource_bq80j")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock10" parent="." unique_id=1158387412 instance=ExtResource("30_nq0qt")]
 position = Vector2(400, 1584)
-result = SubResource("Resource_74xu0")
+result = SubResource("Resource_mvr0w")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock11" parent="." unique_id=839243651 instance=ExtResource("30_nq0qt")]
 position = Vector2(464, 1584)
-result = SubResource("Resource_lx22d")
+result = SubResource("Resource_qam4x")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock12" parent="." unique_id=8974948 instance=ExtResource("30_nq0qt")]
 position = Vector2(496, 1584)
-result = SubResource("Resource_bq80j")
+result = SubResource("Resource_m3514")
 initially_visible_and_solid = false
 
 [node name="QuestionBlockStar" parent="." unique_id=373027894 instance=ExtResource("22_xjm03")]
 position = Vector2(432, 1584)
-result = SubResource("Resource_mvr0w")
+result = SubResource("Resource_et813")
 initially_visible_and_solid = false
 
 [node name="KoopaRed" parent="." unique_id=973666153 instance=ExtResource("31_8jw0k")]
@@ -1100,3 +1101,5 @@ texture = ExtResource("40_7cbkk")
 [node name="GoombaPillar5" type="Sprite2D" parent="ParallaxBackground2/ParallaxLayer2" unique_id=1835191767]
 position = Vector2(5456, 272)
 texture = ExtResource("37_l1ic0")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("50_snyce")]

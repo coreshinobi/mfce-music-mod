@@ -38,6 +38,7 @@
 [ext_resource type="PackedScene" uid="uid://b6e661f0ry38p" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick.tscn" id="36_5mx4m"]
 [ext_resource type="PackedScene" uid="uid://oja3uy1y4hpl" path="res://engine/objects/enemies/piranha_plants/piranha_pink.tscn" id="36_b6w1k"]
 [ext_resource type="Texture2D" uid="uid://bullhcct0hurt" path="res://engine/objects/bumping_blocks/question_block/textures/empty.png" id="37_kmgrs"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="39_nj76m"]
 
 [sub_resource type="Gradient" id="Gradient_webwm"]
 offsets = PackedFloat32Array(0.240602, 0.443609)
@@ -47,7 +48,7 @@ colors = PackedColorArray(0, 0.6, 0.8, 1, 0.0666667, 1, 0.988235, 1)
 gradient = SubResource("Gradient_webwm")
 width = 480
 
-[sub_resource type="Resource" id="Resource_54kch"]
+[sub_resource type="Resource" id="Resource_06etk"]
 resource_local_to_scene = true
 script = ExtResource("19_cwb8p")
 creation_nodepack = ExtResource("34_nj76m")
@@ -839,7 +840,7 @@ position = Vector2(1248, 320)
 
 [node name="QuestionBlockPoisonous3" parent="." unique_id=1153274045 instance=ExtResource("33_54kch")]
 position = Vector2(3344, 176)
-result = SubResource("Resource_54kch")
+result = SubResource("Resource_06etk")
 
 [node name="Empty" type="Sprite2D" parent="." unique_id=1029202775]
 position = Vector2(2832, 176)
@@ -852,3 +853,5 @@ texture = ExtResource("37_kmgrs")
 [node name="Brick" parent="." unique_id=2039871953 instance=ExtResource("36_5mx4m")]
 position = Vector2(4528, 176)
 max_items = 5
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("39_nj76m")]

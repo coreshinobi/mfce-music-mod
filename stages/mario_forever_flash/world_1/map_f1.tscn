@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_okmhv"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_88crg"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_rdis6"]
-[ext_resource type="AudioStream" uid="uid://dq1yxkbawxhnr" path="res://music/extra/mf_flash/dippy_-_lottery.it" id="5_w4m4t"]
+[ext_resource type="AudioStream" uid="uid://cq4cs3pyxujsu" path="res://music/sera/we_just_love_nectarines.xm" id="5_0kpwk"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="6_mhq8i"]
 [ext_resource type="Texture2D" uid="uid://nmpq3ebqmgwk" path="res://stages/mario_forever_flash/gfx/map1.png" id="7_w4m4t"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="8_g50ui"]
@@ -30,6 +30,7 @@
 [ext_resource type="PackedScene" uid="uid://dgyfu1v14ewiu" path="res://engine/scenes/map/quality_dots.tscn" id="28_482gb"]
 [ext_resource type="Texture2D" uid="uid://o7g45tfg2ic8" path="res://gfx/fancy_graphics/Bowsert.png" id="29_hfpy3"]
 [ext_resource type="Script" uid="uid://n5h4u52s50vi" path="res://gfx/fancy_graphics/scripts/map_bowser.gd" id="30_n8d08"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="32_0kpwk"]
 [ext_resource type="PackedScene" uid="uid://b3qcjy1uyf7t0" path="res://gfx/fancy_graphics/map_cloud.tscn" id="33_ga5kf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1bsp7"]
@@ -60,7 +61,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_w4m4t")])
+music = Array[Resource]([ExtResource("5_0kpwk")])
 volume_db = Array[float]([2.0])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=1197950621]
@@ -285,3 +286,6 @@ position = Vector2(896, 96)
 
 [node name="MapCloud2" parent="Node2D" unique_id=916632756 instance=ExtResource("33_ga5kf")]
 position = Vector2(384, 96)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("32_0kpwk")]
+displaying_mode = 1

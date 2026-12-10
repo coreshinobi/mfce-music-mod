@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_sp3ix"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_2mvpy"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_c7es5"]
-[ext_resource type="AudioStream" uid="uid://dw8cjsn5ky1c4" path="res://music/extra/mf_flash/smb-overworld.ogg" id="5_xjx5m"]
+[ext_resource type="AudioStream" uid="uid://bh1fulgc0pyl5" path="res://music/sera/soda7_-_coffee_at_morning.mod" id="5_74vmr"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_74vmr"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="7_sp3ix"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_xjx5m"]
@@ -50,6 +50,7 @@
 [ext_resource type="Texture2D" uid="uid://b4l401ne4wx7y" path="res://stages/mario_forever_flash/gfx/bg_hills.png" id="45_74vmr"]
 [ext_resource type="Texture2D" uid="uid://bnb5am431a3u8" path="res://engine/tilesets/overworld/gfx/woods.png" id="47_c7es5"]
 [ext_resource type="PackedScene" uid="uid://capmpij0bjip4" path="res://stages/mario_forever_flash/objects/smb_super_star.tscn" id="47_sp3ix"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="51_di6kj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74ca1"]
 texture = ExtResource("9_gjpfh")
@@ -205,26 +206,26 @@ sources/3 = SubResource("TileSetAtlasSource_3bgea")
 sources/4 = SubResource("TileSetAtlasSource_xi11i")
 sources/5 = SubResource("TileSetAtlasSource_di6kj")
 
-[sub_resource type="Resource" id="Resource_xjx5m"]
+[sub_resource type="Resource" id="Resource_x4yau"]
 resource_local_to_scene = true
 script = ExtResource("29_ppsc6")
 creation_fallback_node = ExtResource("27_m237l")
 creation_nodepack = ExtResource("28_ybfn2")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_74vmr"]
+[sub_resource type="Resource" id="Resource_gjpfh"]
 resource_local_to_scene = true
 script = ExtResource("29_ppsc6")
 creation_nodepack = ExtResource("31_gtcvf")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_di6kj"]
+[sub_resource type="Resource" id="Resource_o8ucr"]
 resource_local_to_scene = true
 script = ExtResource("29_ppsc6")
 creation_nodepack = ExtResource("31_gtcvf")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_x4yau"]
+[sub_resource type="Resource" id="Resource_gk850"]
 resource_local_to_scene = true
 script = ExtResource("29_ppsc6")
 creation_nodepack = ExtResource("47_sp3ix")
@@ -264,7 +265,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_xjx5m")])
+music = Array[Resource]([ExtResource("5_74vmr")])
 
 [node name="Player" parent="." unique_id=411529461 instance=ExtResource("6_74vmr")]
 position = Vector2(144, 400)
@@ -440,7 +441,7 @@ max_items = 5
 
 [node name="QuestionBlockFireFlower" parent="." unique_id=1905940123 instance=ExtResource("26_n22p6")]
 position = Vector2(1264, 208)
-result = SubResource("Resource_xjx5m")
+result = SubResource("Resource_x4yau")
 
 [node name="Goomba" parent="." unique_id=193005307 instance=ExtResource("30_xojtm")]
 position = Vector2(1744, 240)
@@ -546,15 +547,15 @@ position = Vector2(3152, 208)
 
 [node name="QuestionBlock5" parent="." unique_id=1893420718 instance=ExtResource("32_lsgti")]
 position = Vector2(1040, 208)
-result = SubResource("Resource_74vmr")
+result = SubResource("Resource_gjpfh")
 
 [node name="QuestionBlock6" parent="." unique_id=1346855360 instance=ExtResource("32_lsgti")]
 position = Vector2(816, 208)
-result = SubResource("Resource_di6kj")
+result = SubResource("Resource_o8ucr")
 
 [node name="QuestionBlockStar" parent="." unique_id=1317124780 instance=ExtResource("33_w7jtl")]
 position = Vector2(48, 304)
-result = SubResource("Resource_x4yau")
+result = SubResource("Resource_gk850")
 initially_visible_and_solid = false
 
 [node name="KoopaRed" parent="." unique_id=910129303 instance=ExtResource("35_kv5sj")]
@@ -690,3 +691,5 @@ scale = Vector2(1, 0.5)
 texture = ExtResource("19_te626")
 region_enabled = true
 region_rect = Rect2(0, 32, 64, 32)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("51_di6kj")]

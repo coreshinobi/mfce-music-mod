@@ -4,8 +4,8 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_ajlsu"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_lu5bc"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_5qeb4"]
-[ext_resource type="AudioStream" uid="uid://dw8cjsn5ky1c4" path="res://music/extra/mf_flash/smb-overworld.ogg" id="5_1epxd"]
 [ext_resource type="AudioStream" uid="uid://b375ls82enkw3" path="res://music/extra/squario/nightrip.mod" id="5_ftdme"]
+[ext_resource type="AudioStream" uid="uid://dgmfj8qrqjr3g" path="res://music/sera/mrgplick.xm" id="6_0cxjn"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_t6iw6"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_e1y8a"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_hm4us"]
@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://cv7p8xyw12pbx" path="res://engine/objects/bumping_blocks/question_block/templates/Life Mushroom Question Block.tscn" id="32_ykm7f"]
 [ext_resource type="PackedScene" uid="uid://e0fc35khrd18" path="res://engine/objects/enemies/buzzle_bettle/buzzle_beetle.tscn" id="33_ejbrt"]
 [ext_resource type="PackedScene" uid="uid://ltoqkqmxpt65" path="res://engine/objects/powerups/life_mushroom/life_mushroom.tscn" id="33_qejnr"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="34_dorcw"]
 
 [sub_resource type="Gradient" id="Gradient_wou6p"]
 offsets = PackedFloat32Array(0.240602, 0.443609)
@@ -42,14 +43,14 @@ colors = PackedColorArray(0, 0.552941, 0.796078, 1, 0.0666667, 0.909804, 0.99607
 gradient = SubResource("Gradient_wou6p")
 width = 480
 
-[sub_resource type="Resource" id="Resource_ftdme"]
+[sub_resource type="Resource" id="Resource_hqp5e"]
 resource_local_to_scene = true
 script = ExtResource("21_2j22a")
 creation_fallback_node = ExtResource("27_7pqp1")
 creation_nodepack = ExtResource("28_di5d8")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_0cxjn"]
+[sub_resource type="Resource" id="Resource_a2f7d"]
 resource_local_to_scene = true
 script = ExtResource("21_2j22a")
 creation_nodepack = ExtResource("33_qejnr")
@@ -82,7 +83,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_1epxd")])
+music = Array[Resource]([ExtResource("6_0cxjn")])
 volume_db = Array[float]([4.0])
 
 [node name="Mario" parent="." unique_id=1330049888 instance=ExtResource("6_t6iw6")]
@@ -202,12 +203,12 @@ metadata/_edit_pinned_properties_ = [&"medium", &"minimum", &"maximum"]
 
 [node name="QuestionBlockFireFlower4" parent="." unique_id=1030823834 instance=ExtResource("26_anq2v")]
 position = Vector2(48, 336)
-result = SubResource("Resource_ftdme")
+result = SubResource("Resource_hqp5e")
 initially_visible_and_solid = false
 
 [node name="QuestionBlockLife" parent="." unique_id=1263525938 instance=ExtResource("32_ykm7f")]
 position = Vector2(848, 336)
-result = SubResource("Resource_0cxjn")
+result = SubResource("Resource_a2f7d")
 initially_visible_and_solid = false
 exists_once = true
 
@@ -429,3 +430,5 @@ position = Vector2(4208, 400)
 
 [node name="BuzzleBettle2" parent="." unique_id=764569334 instance=ExtResource("33_ejbrt")]
 position = Vector2(4272, 400)
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("34_dorcw")]
