@@ -22,6 +22,7 @@
 [ext_resource type="Script" uid="uid://clm1anrf3fw3j" path="res://engine/scripts/nodes/general_movement/circle_movement.gd" id="10_cgryk"]
 [ext_resource type="Texture2D" uid="uid://6bwpp568bmq0" path="res://gfx/fancy_graphics/giant_clouds.png" id="10_g7r8l"]
 [ext_resource type="Texture2D" uid="uid://dgvxy6qwwrxi7" path="res://gfx/fancy_graphics/saveroom_giant_sunray.png" id="10_j0xnu"]
+[ext_resource type="AudioStream" uid="uid://crk2hqljvly0i" path="res://music/side_c/ronny - funky!.mod" id="10_ywkxl"]
 [ext_resource type="SpriteFrames" uid="uid://cp03ve7ed68js" path="res://engine/objects/players/prefabs/animations/mario/animation_mario_small.tres" id="11_lxbw5"]
 [ext_resource type="Script" uid="uid://162k44nrujdv" path="res://stages/save_game_room/scripts/easing_texture.gd" id="11_obqea"]
 [ext_resource type="Script" uid="uid://bntpe7ouucn1o" path="res://stages/save_game_room/scripts/custom_prcon_selection.gd" id="11_t2ent"]
@@ -1178,14 +1179,14 @@ load_path = "res://.godot/imported/cp_star.png-8aad299551c69fcc1fb6b6d3d28cbf85.
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4vmn"]
 size = Vector2(32, 32)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_nhn85"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_n7ayv"]
 resource_local_to_scene = true
 shader = ExtResource("142_a6k2i")
 shader_parameter/hue = 0.12
 shader_parameter/saturation = 0.0
 shader_parameter/value = 0.0
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ywkxl"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0nct"]
 resource_local_to_scene = true
 shader = ExtResource("142_a6k2i")
 shader_parameter/hue = 0.12
@@ -1343,12 +1344,12 @@ tweaked_completion_music = ExtResource("5_5w725")
 ignore_fade_in_tweak = true
 music_var_1 = Array[Resource]([ExtResource("5_q1lqq"), ExtResource("6_q1lqq")])
 music_var_2 = Array[Resource]([ExtResource("8_nhn85"), ExtResource("9_ywkxl")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("10_ywkxl")])
 var_1_volume_db = Array[float]([0.0, 0.3])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([8.3, 0.0])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([1.6])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null
@@ -3586,7 +3587,7 @@ profile_name = "debug"
 level_count = {
 1: 4
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/new_year_world/map_newyear.tscn"
 level_scene_template = "res://stages/extra/new_year_world/level_ny_{1}.tscn"
 reset_node_path = NodePath("../../CanvasLayer/Reset2")
@@ -3660,7 +3661,7 @@ profile_name = "debug"
 level_count = {
 1: 6
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/human_lab_2/human_lab2_map.tscn"
 level_scene_template = "res://stages/extra/human_lab_2/human_lab2-{1}.tscn"
 reset_node_path = NodePath("../../CanvasLayer/Reset2")
@@ -3956,7 +3957,7 @@ profile_name = "debug"
 level_count = {
 1: 4
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/hardcore_1/hardcore_1.tscn"
 level_scene_template = "res://stages/extra/hardcore_1/hardcore_1-{1}.tscn"
 reset_node_path = NodePath("../../../CanvasLayer/Reset2")
@@ -4081,7 +4082,7 @@ profile_name = "debug"
 level_count = {
 1: 4
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/hardcore_2/hardcore_2.tscn"
 level_scene_template = "res://stages/extra/hardcore_2/hardcore_2-{1}.tscn"
 reset_node_path = NodePath("../../../CanvasLayer/Reset2")
@@ -4604,7 +4605,7 @@ profile_name = "debug"
 level_count = {
 1: 6
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/lost_map/lost_map_map.tscn"
 level_scene_template = "res://stages/extra/lost_map/lost_map_{1}.tscn"
 reset_node_path = NodePath("../../CanvasLayer/Reset2")
@@ -4830,7 +4831,7 @@ profile_name = "debug"
 level_count = {
 1: 5
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/human_lab/human_lab_map.tscn"
 level_scene_template = "res://stages/extra/human_lab/human_lab-{1}.tscn"
 reset_node_path = NodePath("../../CanvasLayer/Reset2")
@@ -4878,7 +4879,7 @@ profile_name = "debug"
 level_count = {
 1: 5
 }
-secret_level_values = Array[Resource]([])
+secret_level_values = []
 map_scene_template = "res://stages/extra/world_9/map_9.tscn"
 level_scene_template = "res://stages/extra/world_9/level_9-{1}.tscn"
 reset_node_path = NodePath("../../CanvasLayer/Reset2")
@@ -5872,7 +5873,7 @@ font_size = 16
 box_size = Vector2(0, 0)
 
 [node name="AnimatedSprite2D" parent="MessageBlockPlaceholder/Sprites" parent_id_path=PackedInt32Array(716242457, 294550689) index="1" unique_id=1604913855]
-material = SubResource("ShaderMaterial_nhn85")
+material = SubResource("ShaderMaterial_n7ayv")
 
 [node name="Texture" parent="MessageBlockPlaceholder/CanvasLayer/Box" parent_id_path=PackedInt32Array(716242457, 1618357154) index="0" unique_id=1552683647]
 offset_left = -160.0
@@ -5892,7 +5893,7 @@ font_size = 16
 box_size = Vector2(0, 0)
 
 [node name="AnimatedSprite2D" parent="MessageBlock2/Sprites" parent_id_path=PackedInt32Array(851353606, 294550689) index="1" unique_id=1604913855]
-material = SubResource("ShaderMaterial_ywkxl")
+material = SubResource("ShaderMaterial_k0nct")
 
 [node name="Texture" parent="MessageBlock2/CanvasLayer/Box" parent_id_path=PackedInt32Array(851353606, 1618357154) index="0" unique_id=1552683647]
 offset_left = -232.0

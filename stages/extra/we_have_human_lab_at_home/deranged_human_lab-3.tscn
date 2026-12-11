@@ -7,8 +7,10 @@
 [ext_resource type="AudioStream" uid="uid://c3i5o4pdsvf4s" path="res://music/newermod/Andreas Viklund - Exquisite [TSEC].xm" id="4_hglsh"]
 [ext_resource type="AudioStream" uid="uid://dbrkjgqtc17ln" path="res://music/newermod/Toby Fox - Inukuma.ogg" id="5_nquir"]
 [ext_resource type="AudioStream" uid="uid://7gmmnwlf41xh" path="res://music/newermod/maf 464 - super moutons v1.2.xm" id="5_uyq1v"]
+[ext_resource type="AudioStream" uid="uid://cwxipil456vkb" path="res://music/side_a/Jean-Michel Panunzio - U Campanile Di San Ghjuvan.ogg" id="6_ho0sk"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="6_ne3i7"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="7_ugop1"]
+[ext_resource type="AudioStream" uid="uid://b068cwgc0rc1b" path="res://music/side_a/Pou - Find Pou.ogg" id="7_uu1q6"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_2pour"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_ib77y"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_bq4jd"]
@@ -696,26 +698,26 @@ fill_from = Vector2(1, 0)
 fill_to = Vector2(1, 1)
 metadata/_snap_enabled = true
 
-[sub_resource type="Resource" id="Resource_nquir"]
+[sub_resource type="Resource" id="Resource_yps87"]
 resource_local_to_scene = true
 script = ExtResource("26_pxemf")
 creation_nodepack = ExtResource("25_pa0gk")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_pb7v3"]
+[sub_resource type="Resource" id="Resource_3bltv"]
 resource_local_to_scene = true
 script = ExtResource("26_pxemf")
 creation_nodepack = ExtResource("25_pa0gk")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_ho0sk"]
+[sub_resource type="Resource" id="Resource_ux24i"]
 resource_local_to_scene = true
 script = ExtResource("26_pxemf")
 creation_fallback_node = ExtResource("22_w2lkt")
 creation_nodepack = ExtResource("30_fjydl")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_uu1q6"]
+[sub_resource type="Resource" id="Resource_nkn6p"]
 resource_local_to_scene = true
 script = ExtResource("26_pxemf")
 creation_fallback_node = ExtResource("22_w2lkt")
@@ -734,6 +736,7 @@ lighting_force_hide_on_start = false
 script = ExtResource("3_bos4p")
 tweaked_completion_music = ExtResource("2_ne3i7")
 music_var_2 = Array[Resource]([ExtResource("4_hglsh"), ExtResource("5_nquir")])
+music_var_3 = Array[Resource]([ExtResource("6_ho0sk"), ExtResource("7_uu1q6")])
 var_2_volume_db = Array[float]([0.5, 0.0])
 music = Array[Resource]([ExtResource("4_as2hk"), ExtResource("5_uyq1v")])
 volume_db = Array[float]([0.6, 1.2])
@@ -779,23 +782,26 @@ tile_set = SubResource("TileSet_3igu0")
 [node name="HUD" parent="." unique_id=1785342706 instance=ExtResource("12_u7q5k")]
 
 [node name="Label" type="Label" parent="HUD" unique_id=1872985902]
-offset_left = 128.0
-offset_top = -22.0
-offset_right = 512.0
-offset_bottom = -7.0
+offset_left = 89.0
+offset_top = -69.0
+offset_right = 550.0
+offset_bottom = -6.0
 pivot_offset = Vector2(103, 16)
 theme_override_colors/font_outline_color = Color(0, 0, 0.435294, 1)
 theme_override_constants/line_spacing = 1
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("13_1a1d4")
 theme_override_font_sizes/font_size = 12
-text = "welcome to jeansowaty's human lab tower!"
+text = "what do you mean this isn't mario forever remake v1.5 anymore?
+oh, we're in mario forever community edition days???
+
+oh i'm sorry, i gotta wake up now."
 horizontal_alignment = 1
 uppercase = true
 script = ExtResource("14_1nyx5")
-tween_to = 224
-action_after_sec = 3.0
-change_scene = "res://stages/extra/human_lab/human_lab-jeansowaty.tscn"
+tween_to = 230
+action_after_sec = 5.7
+change_scene = "res://stages/extra/human_lab/human_lab_map.tscn"
 circle_transition_center_on_player = true
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1908196934]
@@ -1144,11 +1150,11 @@ position = Vector2(2000, 336)
 
 [node name="QuestionBlockLife" parent="Objects/Bonus" unique_id=92277504 instance=ExtResource("24_spxip")]
 position = Vector2(1200, 272)
-result = SubResource("Resource_nquir")
+result = SubResource("Resource_yps87")
 
 [node name="QuestionBlockLife2" parent="Objects/Bonus" unique_id=949373382 instance=ExtResource("24_spxip")]
 position = Vector2(1232, 272)
-result = SubResource("Resource_pb7v3")
+result = SubResource("Resource_3bltv")
 
 [node name="Coin" parent="Objects/Bonus" unique_id=2045478213 instance=ExtResource("27_8walt")]
 position = Vector2(1424, 16)
@@ -1368,11 +1374,11 @@ position = Vector2(4400, 80)
 
 [node name="QuestionBlockBeetroot" parent="Objects/Bonus" unique_id=534152066 instance=ExtResource("29_2bjwj")]
 position = Vector2(4368, 80)
-result = SubResource("Resource_ho0sk")
+result = SubResource("Resource_ux24i")
 
 [node name="QuestionBlockBeetroot2" parent="Objects/Bonus" unique_id=830722801 instance=ExtResource("29_2bjwj")]
 position = Vector2(5072, 80)
-result = SubResource("Resource_uu1q6")
+result = SubResource("Resource_nkn6p")
 
 [node name="Enemies" type="Node2D" parent="Objects" unique_id=1161233027]
 

@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://cd2244a0fmxls" path="res://music/newermod/Azumanga Daioh Eye Catch 1.ogg" id="2_k3cjp"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_q2pv0"]
 [ext_resource type="AudioStream" uid="uid://dhy3xjpqxdjr6" path="res://music/side_b/blockhead - go jungle!.mod" id="4_654cj"]
-[ext_resource type="AudioStream" uid="uid://dwcak56md3who" path="res://music/smw-underground.ogg" id="4_lv8e6"]
+[ext_resource type="AudioStream" uid="uid://ca50saqj7rprf" path="res://music/side_a/Mr Pibb Interactive 3d Game - School.ogg" id="5_654cj"]
 [ext_resource type="AudioStream" uid="uid://cvbsr2tctu2pw" path="res://music/newermod/CoreSHINOBI - Coverin' Island.ogg" id="5_vfdwm"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="6_654cj"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_ype1l"]
@@ -149,8 +149,9 @@ completion_music_delay_sec = 4.18
 [node name="MusicLoader" type="Node" parent="." unique_id=781423516]
 script = ExtResource("3_q2pv0")
 music_var_2 = Array[Resource]([ExtResource("4_654cj")])
-music_var_3 = Array[Resource]([ExtResource("4_lv8e6")])
+music_var_3 = Array[Resource]([ExtResource("5_654cj")])
 var_2_volume_db = Array[float]([5.6])
+var_3_volume_db = Array[float]([1.1])
 music = Array[Resource]([ExtResource("5_vfdwm")])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_654cj")]

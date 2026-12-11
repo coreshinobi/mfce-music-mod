@@ -13,6 +13,8 @@ var exceptions: Array[String] = [
 	'res://music/lostmap/lostmap_completed.ogg',
 	"res://music/newermod/Hi Hi Puffy AmiYumi Kaznapped - Stage Clear.ogg",
 	"res://music/extra/expert_mode/short-die.ogg",
+	"res://music/extra/mf_flash/smb1_player_down.ogg",
+	"res://music/extra/mf_flash/smb1_course_clear.ogg",
 	"res://music/newermod/Azumanga Daioh Eye Catch 1.ogg",
 	"res://music/newermod/Azumanga Daioh Eye Catch 2.ogg"
 ]

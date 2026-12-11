@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_ltl1v"]
 [ext_resource type="AudioStream" uid="uid://b375ls82enkw3" path="res://music/extra/squario/nightrip.mod" id="5_d7jfu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_0lv6v"]
-[ext_resource type="AudioStream" uid="uid://dtq6xk57o8rno" path="res://music/sera/alphaville.mod" id="6_d7jfu"]
+[ext_resource type="AudioStream" uid="uid://dtq6xk57o8rno" path="res://music/sera/estrayk - alphaville.mod" id="6_d7jfu"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_eybxq"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_hqakq"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="9_q1v3a"]
@@ -87,6 +87,18 @@ collision_friction = 1.0
 collision_bounce = 0.0
 collision_use_scale = true
 
+[sub_resource type="Resource" id="Resource_d7jfu"]
+resource_local_to_scene = true
+script = ExtResource("25_pgads")
+creation_nodepack = ExtResource("34_4hx2c")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_f3x32"]
+resource_local_to_scene = true
+script = ExtResource("25_pgads")
+creation_nodepack = ExtResource("34_4hx2c")
+trans_inheritances = 7
+
 [sub_resource type="Resource" id="Resource_jxnic"]
 resource_local_to_scene = true
 script = ExtResource("25_pgads")
@@ -102,30 +114,18 @@ trans_inheritances = 7
 [sub_resource type="Resource" id="Resource_fuvos"]
 resource_local_to_scene = true
 script = ExtResource("25_pgads")
-creation_nodepack = ExtResource("34_4hx2c")
+creation_fallback_node = ExtResource("43_i5t4u")
+creation_nodepack = ExtResource("44_6jqyb")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_0ich1"]
 resource_local_to_scene = true
 script = ExtResource("25_pgads")
-creation_nodepack = ExtResource("34_4hx2c")
+creation_fallback_node = ExtResource("43_i5t4u")
+creation_nodepack = ExtResource("44_6jqyb")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_dyt0n"]
-resource_local_to_scene = true
-script = ExtResource("25_pgads")
-creation_fallback_node = ExtResource("43_i5t4u")
-creation_nodepack = ExtResource("44_6jqyb")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_a13ff"]
-resource_local_to_scene = true
-script = ExtResource("25_pgads")
-creation_fallback_node = ExtResource("43_i5t4u")
-creation_nodepack = ExtResource("44_6jqyb")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_wk1fq"]
 resource_local_to_scene = true
 script = ExtResource("25_pgads")
 creation_nodepack = ExtResource("38_jxnic")
@@ -488,22 +488,22 @@ texture = ExtResource("32_wk1fq")
 
 [node name="QuestionBlock17" parent="." unique_id=876858841 instance=ExtResource("33_wuy04")]
 position = Vector2(400, 304)
-result = SubResource("Resource_jxnic")
+result = SubResource("Resource_d7jfu")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="." unique_id=792873411 instance=ExtResource("33_wuy04")]
 position = Vector2(304, 304)
-result = SubResource("Resource_ttp8c")
+result = SubResource("Resource_f3x32")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock19" parent="." unique_id=413878976 instance=ExtResource("33_wuy04")]
 position = Vector2(208, 304)
-result = SubResource("Resource_fuvos")
+result = SubResource("Resource_jxnic")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock20" parent="." unique_id=603476558 instance=ExtResource("33_wuy04")]
 position = Vector2(304, 176)
-result = SubResource("Resource_0ich1")
+result = SubResource("Resource_ttp8c")
 initially_visible_and_solid = false
 
 [node name="SquarioSnowTreetopTall" type="Sprite2D" parent="." unique_id=1532409755]
@@ -1123,12 +1123,12 @@ phase = 85.79941655716787
 
 [node name="QuestionBlockFireFlower" parent="." unique_id=1292541599 instance=ExtResource("42_o7k3b")]
 position = Vector2(1968, 368)
-result = SubResource("Resource_dyt0n")
+result = SubResource("Resource_fuvos")
 initially_visible_and_solid = false
 
 [node name="QuestionBlockFireFlower2" parent="." unique_id=245732730 instance=ExtResource("42_o7k3b")]
 position = Vector2(4368, 304)
-result = SubResource("Resource_a13ff")
+result = SubResource("Resource_0ich1")
 initially_visible_and_solid = false
 
 [node name="PipeSnow" type="Sprite2D" parent="." unique_id=740797775]
@@ -1157,7 +1157,7 @@ region_rect = Rect2(0, 32, 64, 32)
 
 [node name="QuestionBlockLife" parent="." unique_id=891801476 instance=ExtResource("37_f3x32")]
 position = Vector2(8112, 336)
-result = SubResource("Resource_wk1fq")
+result = SubResource("Resource_dyt0n")
 initially_visible_and_solid = false
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("38_f3x32")]

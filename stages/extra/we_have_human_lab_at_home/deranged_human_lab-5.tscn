@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://cff7kj0shxnar" path="res://music/side_b/dizzy - just for blues.mod" id="4_kvett"]
 [ext_resource type="AudioStream" uid="uid://cb2et7vnfpqcr" path="res://music/newermod/Super Mario Bros 3 Editable - Splash.ogg" id="4_qiabs"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="5_6ju1d"]
+[ext_resource type="AudioStream" uid="uid://dqv5eus0o715x" path="res://music/side_a/Mike Shepstone & Steve Ennever - Sunblitz.ogg" id="5_8l6ys"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_kvett"]
 [ext_resource type="Script" uid="uid://c6b531vw33sbg" path="res://stages/extra/lost_map/scripts/delete_suspended_progress.gd" id="6_002d7"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="7_frpe6"]
@@ -986,6 +987,7 @@ completion_center_on_player_after_transition = true
 [node name="MusicLoader" type="Node" parent="." unique_id=725875465]
 script = ExtResource("3_55h41")
 music_var_2 = Array[Resource]([ExtResource("4_kvett")])
+music_var_3 = Array[Resource]([ExtResource("5_8l6ys")])
 var_2_volume_db = Array[float]([6.4])
 music = Array[Resource]([ExtResource("4_qiabs")])
 volume_db = Array[float]([1.2])

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://bl4i7uvn5bvya"
+path="res://.godot/imported/svolkraq - assorted themes.mod-215cdce73de32d60e17b666289039763.res"
+
+[deps]
+
+source_file="res://music/side_c/svolkraq - assorted themes.mod"
+dest_files=["res://.godot/imported/svolkraq - assorted themes.mod-215cdce73de32d60e17b666289039763.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

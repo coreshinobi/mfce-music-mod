@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dahm3stxhlbgw"
+path="res://.godot/imported/corrosion - alarm in the mind.mod-102f23210f6c98859b20c9dd7ab5b1f5.res"
+
+[deps]
+
+source_file="res://music/side_b/corrosion - alarm in the mind.mod"
+dest_files=["res://.godot/imported/corrosion - alarm in the mind.mod-102f23210f6c98859b20c9dd7ab5b1f5.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

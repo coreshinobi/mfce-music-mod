@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://dtq6xk57o8rno"
-path="res://.godot/imported/alphaville.mod-fdb425b928387faee98eca228828182e.res"
+path="res://.godot/imported/estrayk - alphaville.mod-f4b13d6563761d95ac240fc64e4254d8.res"
 
 [deps]
 
-source_file="res://music/sera/alphaville.mod"
-dest_files=["res://.godot/imported/alphaville.mod-fdb425b928387faee98eca228828182e.res"]
+source_file="res://music/sera/estrayk - alphaville.mod"
+dest_files=["res://.godot/imported/estrayk - alphaville.mod-f4b13d6563761d95ac240fc64e4254d8.res"]
 
 [params]
 

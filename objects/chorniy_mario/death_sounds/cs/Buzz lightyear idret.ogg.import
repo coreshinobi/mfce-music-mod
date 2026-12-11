@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cesx23d8perec"
+path="res://.godot/imported/Buzz lightyear idret.ogg-c9085e6fefbed9a852e0a3e7edb95e87.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/Buzz lightyear idret.ogg"
+dest_files=["res://.godot/imported/Buzz lightyear idret.ogg-c9085e6fefbed9a852e0a3e7edb95e87.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

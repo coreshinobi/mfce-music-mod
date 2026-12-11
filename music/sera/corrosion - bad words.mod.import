@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://iel82iou0m38"
-path="res://.godot/imported/bad_words.mod-61d0373d8fbeadf10ea8b15a36e39b1a.res"
+path="res://.godot/imported/corrosion - bad words.mod-ed9510698eb73b3267c3251f62c73f5a.res"
 
 [deps]
 
-source_file="res://music/sera/bad_words.mod"
-dest_files=["res://.godot/imported/bad_words.mod-61d0373d8fbeadf10ea8b15a36e39b1a.res"]
+source_file="res://music/sera/corrosion - bad words.mod"
+dest_files=["res://.godot/imported/corrosion - bad words.mod-ed9510698eb73b3267c3251f62c73f5a.res"]
 
 [params]
 

@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_2alqd"]
 [ext_resource type="AudioStream" uid="uid://diior6lp1sfuq" path="res://music/side_b/mosez - superunknown.mod" id="7_57s0f"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_jvful"]
+[ext_resource type="AudioStream" uid="uid://day41fctvlqwt" path="res://music/newermod/Jester's Challenge - Boss.ogg" id="8_v3pjh"]
 [ext_resource type="AudioStream" uid="uid://cusrgc7jqf7qy" path="res://music/extra/expert_mode/short-die.ogg" id="9_0s3s3"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_f7rj8"]
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="11_v7303"]
@@ -57,18 +58,6 @@ colors = PackedColorArray(0.490196, 0.619608, 0.752941, 1, 0.94902, 0.992157, 0.
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_2ncfm"]
 gradient = SubResource("Gradient_33x6y")
 fill_to = Vector2(0, 1)
-
-[sub_resource type="Resource" id="Resource_mxyfi"]
-resource_local_to_scene = true
-script = ExtResource("33_7qhns")
-creation_nodepack = ExtResource("32_6jv06")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_v3pjh"]
-resource_local_to_scene = true
-script = ExtResource("33_7qhns")
-creation_nodepack = ExtResource("32_6jv06")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_l0mlq"]
 resource_local_to_scene = true
@@ -124,6 +113,18 @@ script = ExtResource("33_7qhns")
 creation_nodepack = ExtResource("32_6jv06")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_j3dw6"]
+resource_local_to_scene = true
+script = ExtResource("33_7qhns")
+creation_nodepack = ExtResource("32_6jv06")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_nihbu"]
+resource_local_to_scene = true
+script = ExtResource("33_7qhns")
+creation_nodepack = ExtResource("32_6jv06")
+trans_inheritances = 7
+
 [node name="Level" type="Node2D" unique_id=2083640226]
 script = ExtResource("1_x5g7s")
 time = -1
@@ -136,12 +137,12 @@ tweaked_completion_music = ExtResource("5_maqcs")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_po6oc")])
 music_var_2 = Array[Resource]([ExtResource("7_57s0f")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("8_v3pjh")])
 var_1_volume_db = Array[float]([5.5])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([-0.8])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null
@@ -544,49 +545,49 @@ position = Vector2(2160, 400)
 
 [node name="QuestionBlockPoisonous" parent="." unique_id=1077108751 instance=ExtResource("31_672el")]
 position = Vector2(2256, 272)
-result = SubResource("Resource_mxyfi")
+result = SubResource("Resource_l0mlq")
 initially_visible_and_solid = false
 
 [node name="QuestionBlockPoisonous2" parent="." unique_id=1716704158 instance=ExtResource("31_672el")]
 position = Vector2(2608, 272)
-result = SubResource("Resource_v3pjh")
+result = SubResource("Resource_806ny")
 initially_visible_and_solid = false
 
 [node name="QuestionBlockPoisonous3" parent="." unique_id=1660288025 instance=ExtResource("31_672el")]
 position = Vector2(2800, 272)
-result = SubResource("Resource_l0mlq")
+result = SubResource("Resource_dvylo")
 
 [node name="QuestionBlockPoisonous4" parent="." unique_id=2052252208 instance=ExtResource("31_672el")]
 position = Vector2(2864, 272)
-result = SubResource("Resource_806ny")
+result = SubResource("Resource_lc8n4")
 
 [node name="QuestionBlockPoisonous5" parent="." unique_id=499109460 instance=ExtResource("31_672el")]
 position = Vector2(2832, 144)
-result = SubResource("Resource_dvylo")
+result = SubResource("Resource_02hij")
 
 [node name="QuestionBlockPoisonous6" parent="." unique_id=985926559 instance=ExtResource("31_672el")]
 position = Vector2(2864, 144)
-result = SubResource("Resource_lc8n4")
+result = SubResource("Resource_qrfnp")
 
 [node name="QuestionBlockPoisonous7" parent="." unique_id=1595343013 instance=ExtResource("31_672el")]
 position = Vector2(2896, 144)
-result = SubResource("Resource_02hij")
+result = SubResource("Resource_pwoqo")
 
 [node name="QuestionBlockPoisonous8" parent="." unique_id=537171677 instance=ExtResource("31_672el")]
 position = Vector2(2960, 48)
-result = SubResource("Resource_qrfnp")
+result = SubResource("Resource_gpcn0")
 
 [node name="QuestionBlockPoisonous9" parent="." unique_id=109312049 instance=ExtResource("31_672el")]
 position = Vector2(2992, 16)
-result = SubResource("Resource_pwoqo")
+result = SubResource("Resource_hxg37")
 
 [node name="QuestionBlockPoisonous10" parent="." unique_id=385579805 instance=ExtResource("31_672el")]
 position = Vector2(2960, 112)
-result = SubResource("Resource_gpcn0")
+result = SubResource("Resource_j3dw6")
 
 [node name="QuestionBlockPoisonous11" parent="." unique_id=1217560959 instance=ExtResource("31_672el")]
 position = Vector2(2992, 176)
-result = SubResource("Resource_hxg37")
+result = SubResource("Resource_nihbu")
 
 [node name="FallingQBlock14" parent="." unique_id=1012752737 instance=ExtResource("28_maqcs")]
 position = Vector2(2352, -16)

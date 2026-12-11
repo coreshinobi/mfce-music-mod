@@ -33,7 +33,19 @@ const DEATH_SOUNDS = [
 	preload("res://objects/chorniy_mario/death_sounds/cs/c mamut.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/its not that deep bro.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/vale perfecto.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/ahhh hahahaha.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_fuckyoumakoto.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_bankaccount.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_noqueen.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_nofollowrules.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_noattend.ogg"),
-	preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_fishies.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/blud thought he ronaldo.ogg")
+	preload("res://objects/chorniy_mario/death_sounds/cs/amatsuki_fishies.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/blud thought he ronaldo.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/SHUT THE FUCK UP SANS.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/christengliafera_OHMYGOD.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/THANKSM.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/THANKSF.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/FRTVBRN1.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/FRTVBRN4.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/no!! conchetumadre.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/atama waru waru.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/jesus fucking christ jesse.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/DRFTSIT.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/EVRYWIN3.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/TDVGRAPH.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/FUMOSND.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/CRNOBAKA.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/ROMBOS.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/rear ended.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/what the.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/mr beast dame plata aaaaa.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/genshin impact.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/like a boss.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/waze police.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/policia mas adelante.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/avast amenaza.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/fatal error.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/the dick killer.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/old spice.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/bad to the bone.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/helicopter.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/norton furniture.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/dicks.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/that's all mine.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/narrator_death.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/GladOSMisc48.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/what what what.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/Buzz lightyear idret.ogg")
 ]
 
 const EXPLOSION = preload("res://engine/objects/effects/explosion/explosion.tscn")

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ccwkn1ocyxgco" path="res://stages/extra/expert_mode/otherworld/scripts/84level_boss.gd" id="1_lcqti"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="2_07lss"]
-[ext_resource type="AudioStream" uid="uid://cxoi6hku8y8gv" path="res://music/sera/underworld_boss.it" id="3_2m2ya"]
+[ext_resource type="AudioStream" uid="uid://cxoi6hku8y8gv" path="res://music/side_b/blue orian - underworld boss.it" id="3_2m2ya"]
 [ext_resource type="AudioStream" uid="uid://cnn040q2lodum" path="res://music/smrpg-bowser.ogg" id="3_hdg5b"]
 [ext_resource type="AudioStream" uid="uid://dcu4v4iojueal" path="res://music/extra/expert_mode/ohdaisydaisy.ogg" id="4_fpkx2"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_iqunu"]

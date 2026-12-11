@@ -4,8 +4,8 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_dc2i5"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_8h0i6"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_gnwrw"]
+[ext_resource type="AudioStream" uid="uid://c2jnlefg806by" path="res://music/newermod/Hidden Track - Aladdin (SMD).ogg" id="5_8samd"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_wvcnk"]
-[ext_resource type="AudioStream" uid="uid://c8gbceeyp84i" path="res://music/extra/mf_flash/smb_castle.ogg" id="5_y1e36"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_62j1v"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_kxjx1"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="7_y1e36"]
@@ -28,7 +28,7 @@
 [ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="26_5ytm5"]
 [ext_resource type="PackedScene" uid="uid://b7poe536ajtmd" path="res://stages/mario_forever_flash/objects/paratroopa_red_vertical.tscn" id="26_kxjx1"]
 [ext_resource type="Script" uid="uid://c8yveggjqci4k" path="res://stages/world_1/scripts/bowser_fake_reveal.gd" id="28_emr0f"]
-[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/bad_words.mod" id="28_kxjx1"]
+[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/corrosion - bad words.mod" id="28_kxjx1"]
 [ext_resource type="PackedScene" uid="uid://lcb0ap6gcm8p" path="res://stages/mario_forever_flash/objects/bowser_lava.tscn" id="29_plico"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="29_sicr3"]
 [ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="30_wuong"]
@@ -158,7 +158,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_y1e36")])
+music = Array[Resource]([ExtResource("5_8samd")])
 
 [node name="Player" parent="." unique_id=182045478 instance=ExtResource("5_wvcnk")]
 position = Vector2(48, 304)
@@ -789,7 +789,7 @@ position = Vector2(1296, 144)
 
 [node name="KoopaParatroopaRedVertical" parent="." unique_id=979527310 instance=ExtResource("26_kxjx1")]
 position = Vector2(784, 215)
-phase = 243.50562900124754
+phase = 243.5056290012475
 
 [node name="KoopaParatroopaRedVertical2" parent="." unique_id=169440305 instance=ExtResource("26_kxjx1")]
 position = Vector2(944, 279)
