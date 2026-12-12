@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://maajtuphm1dq"
+path="res://.godot/imported/Scott Lloyd Shelly - Empress of Light.mp3-ad31687896b85ea4d0a5c9f7e2c815c4.mp3str"
+
+[deps]
+
+source_file="res://music/sera/Scott Lloyd Shelly - Empress of Light.mp3"
+dest_files=["res://.godot/imported/Scott Lloyd Shelly - Empress of Light.mp3-ad31687896b85ea4d0a5c9f7e2c815c4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

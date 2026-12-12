@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://calpkuxqjl0su"
-path="res://.godot/imported/mortimer twang - astral.mod-ffb808828980c4226a212289900b2daf.res"
+path="res://.godot/imported/mortimer twang - astral.mod-1e81009e07bcd8d5f090eb94060c82a3.res"
 
 [deps]
 
-source_file="res://music/sera/mortimer twang - astral.mod"
-dest_files=["res://.godot/imported/mortimer twang - astral.mod-ffb808828980c4226a212289900b2daf.res"]
+source_file="res://music/side_b/mortimer twang - astral.mod"
+dest_files=["res://.godot/imported/mortimer twang - astral.mod-1e81009e07bcd8d5f090eb94060c82a3.res"]
 
 [params]
 

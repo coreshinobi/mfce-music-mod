@@ -4,6 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_6uhfe"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_csfh4"]
 [ext_resource type="AudioStream" uid="uid://dahm3stxhlbgw" path="res://music/side_b/corrosion - alarm in the mind.mod" id="4_djipu"]
+[ext_resource type="AudioStream" uid="uid://yr2xf0a7twog" path="res://music/sera/Prosthetic Orchestra - The Torch God (Instrumental).mp3" id="4_i5rdm"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_0opou"]
 [ext_resource type="AudioStream" uid="uid://bos7x4s7qm6xu" path="res://music/newermod/CoreSHINOBI - The Fall of Apoplexy.tres" id="5_djipu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_k2qwk"]
@@ -90,18 +91,6 @@ trans_inheritances = 7
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ycrm"]
 size = Vector2(26, 352)
 
-[sub_resource type="Resource" id="Resource_djipu"]
-resource_local_to_scene = true
-script = ExtResource("20_y3043")
-creation_nodepack = ExtResource("46_1r7q0")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_i5rdm"]
-resource_local_to_scene = true
-script = ExtResource("20_y3043")
-creation_nodepack = ExtResource("46_1r7q0")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_l0v3a"]
 resource_local_to_scene = true
 script = ExtResource("20_y3043")
@@ -109,6 +98,18 @@ creation_nodepack = ExtResource("46_1r7q0")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_yj0ng"]
+resource_local_to_scene = true
+script = ExtResource("20_y3043")
+creation_nodepack = ExtResource("46_1r7q0")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_kyrvk"]
+resource_local_to_scene = true
+script = ExtResource("20_y3043")
+creation_nodepack = ExtResource("46_1r7q0")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_kw2ep"]
 resource_local_to_scene = true
 script = ExtResource("20_y3043")
 creation_nodepack = ExtResource("46_1r7q0")
@@ -123,6 +124,7 @@ metadata/_edit_lock_ = true
 
 [node name="MusicLoader" type="Node" parent="." unique_id=622492729]
 script = ExtResource("3_csfh4")
+music_var_1 = Array[Resource]([ExtResource("4_i5rdm")])
 music_var_2 = Array[Resource]([ExtResource("4_djipu")])
 music = Array[Resource]([ExtResource("5_djipu")])
 
@@ -932,21 +934,21 @@ position = Vector2(4688, 304)
 
 [node name="QuestionBlock" parent="." unique_id=447306649 instance=ExtResource("17_ax5ta")]
 position = Vector2(1776, 208)
-result = SubResource("Resource_djipu")
+result = SubResource("Resource_l0v3a")
 
 [node name="QuestionBlock3" parent="." unique_id=1062191143 instance=ExtResource("17_ax5ta")]
 position = Vector2(1712, 208)
-result = SubResource("Resource_i5rdm")
+result = SubResource("Resource_yj0ng")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="." unique_id=1663540196 instance=ExtResource("17_ax5ta")]
 position = Vector2(1648, 208)
-result = SubResource("Resource_l0v3a")
+result = SubResource("Resource_kyrvk")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="." unique_id=1818283557 instance=ExtResource("17_ax5ta")]
 position = Vector2(912, 304)
-result = SubResource("Resource_yj0ng")
+result = SubResource("Resource_kw2ep")
 
 [node name="Coin" parent="." unique_id=502595507 instance=ExtResource("50_n5aq1")]
 position = Vector2(1680, 128)

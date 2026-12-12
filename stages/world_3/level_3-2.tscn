@@ -6,7 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://ioulhpop8dsj" path="res://music/side_a/Grounseed - Groundlife (A-Mix) [Spirit].ogg" id="4_3xj0p"]
 [ext_resource type="AudioStream" uid="uid://cvou21564lp55" path="res://music/newermod/Chuki Beats - Real Chill Old School Hip Hop Instrumentals Rap Beat #3.ogg" id="4_5crvc"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_3xj0p"]
-[ext_resource type="AudioStream" uid="uid://calpkuxqjl0su" path="res://music/sera/mortimer twang - astral.mod" id="5_31xo2"]
+[ext_resource type="AudioStream" uid="uid://calpkuxqjl0su" path="res://music/side_b/mortimer twang - astral.mod" id="5_31xo2"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_vp4bj"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_8knoe"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_k0yry"]

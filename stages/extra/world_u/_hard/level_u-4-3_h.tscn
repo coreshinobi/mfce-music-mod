@@ -5,9 +5,13 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_lc3sm"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="4_6j354"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="4_ek6m7"]
+[ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_ieccf"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="5_6j354"]
+[ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_pp6io"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_t0qih"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="5_wgb7l"]
+[ext_resource type="AudioStream" uid="uid://maajtuphm1dq" path="res://music/sera/Scott Lloyd Shelly - Empress of Light.mp3" id="6_6orp5"]
+[ext_resource type="AudioStream" uid="uid://cao6pl54iqq3g" path="res://music/sera/Selina - Bowser (1994 Ver.) - Yoshi's Island (Fantrack).it" id="7_jnvq5"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="7_mtcol"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_wgb7l"]
 [ext_resource type="AudioStream" uid="uid://dyvaibfrm5k4h" path="res://music/newermod/denes nagy @ wendetta 2175 - bomb the bass (execution edit).mod" id="10_aci7x"]
@@ -172,14 +176,14 @@ colors = PackedColorArray(0, 0, 0, 0.792157, 0, 0, 0, 0)
 gradient = SubResource("Gradient_rft62")
 width = 112
 
-[sub_resource type="Resource" id="Resource_02v46"]
+[sub_resource type="Resource" id="Resource_x53s1"]
 resource_local_to_scene = true
 script = ExtResource("19_q5s8f")
 creation_fallback_node = ExtResource("17_ogd63")
 creation_nodepack = ExtResource("18_qup62")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_oebck"]
+[sub_resource type="Resource" id="Resource_utb0k"]
 resource_local_to_scene = true
 script = ExtResource("19_q5s8f")
 creation_fallback_node = ExtResource("17_ogd63")
@@ -208,6 +212,23 @@ metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 metadata/_edit_vertical_guides_ = [2000.0]
 
 [node name="MusicLoader" parent="." unique_id=940501788 instance=ExtResource("3_lc3sm")]
+script = ExtResource("4_ieccf")
+tweaked_completion_music = ExtResource("5_pp6io")
+ignore_fade_in_tweak = false
+music_var_1 = Array[Resource]([])
+music_var_2 = Array[Resource]([])
+music_var_3 = Array[Resource]([])
+var_1_volume_db = Array[float]([0.0])
+var_1_start_from_sec = Array[float]([0.0])
+var_2_volume_db = Array[float]([0.0])
+var_2_start_from_sec = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.0])
+var_3_start_from_sec = Array[float]([0.0])
+boss_music_var_1 = ExtResource("6_6orp5")
+boss_music_var_2 = ExtResource("7_jnvq5")
+boss_music_var_3 = null
+boss_music_volume_db = Array[float]([0.0])
+boss_music_start_from_sec = Array[float]([0.0])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("4_6j354")]
 
@@ -358,11 +379,11 @@ centered = false
 
 [node name="QuestionBlock" parent="." unique_id=1873083122 instance=ExtResource("16_h6f8f")]
 position = Vector2(144, 240)
-result = SubResource("Resource_02v46")
+result = SubResource("Resource_x53s1")
 
 [node name="QuestionBlock2" parent="." unique_id=852640197 instance=ExtResource("16_h6f8f")]
 position = Vector2(272, 240)
-result = SubResource("Resource_oebck")
+result = SubResource("Resource_utb0k")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=785673637]
 collision_layer = 112

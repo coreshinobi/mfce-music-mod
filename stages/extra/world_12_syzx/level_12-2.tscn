@@ -11,7 +11,7 @@
 [ext_resource type="AudioStream" uid="uid://c2ibr6x8k6y5a" path="res://music/side_a/merge - checknobankh.mod" id="8_ccwie"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_q6aii"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_1xdvy"]
-[ext_resource type="AudioStream" uid="uid://by41g1oqircc" path="res://music/sera/Decibelter - Eating Hot Ears.xm" id="9_d347j"]
+[ext_resource type="AudioStream" uid="uid://by41g1oqircc" path="res://music/side_b/Decibelter - Eating Hot Ears.xm" id="9_d347j"]
 [ext_resource type="AudioStream" uid="uid://coudf3dkedx4o" path="res://music/newermod/Jacx - keftales.mod" id="9_okx3s"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="9_tn2yp"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_unwl6"]

@@ -29,7 +29,7 @@
 [ext_resource type="Script" uid="uid://c8yveggjqci4k" path="res://stages/world_1/scripts/bowser_fake_reveal.gd" id="27_smec1"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="28_rq6q6"]
 [ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="29_io2yg"]
-[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/sera/corrosion - bad words.mod" id="29_keiwq"]
+[ext_resource type="AudioStream" uid="uid://iel82iou0m38" path="res://music/newermod/corrosion - bad words.mod" id="29_keiwq"]
 [ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="30_cx6rx"]
 [ext_resource type="Texture2D" uid="uid://du5b4o1tollys" path="res://engine/objects/enemies/spinies/textures/spiny_red.png" id="31_hhxxg"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="32_xl4co"]
