@@ -45,7 +45,10 @@ const DEATH_SOUNDS = [
 	preload("res://objects/chorniy_mario/death_sounds/cs/old spice.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/bad to the bone.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/helicopter.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/norton furniture.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/dicks.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/that's all mine.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/narrator_death.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/GladOSMisc48.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/what what what.wav"),
-	preload("res://objects/chorniy_mario/death_sounds/cs/Buzz lightyear idret.ogg")
+	preload("res://objects/chorniy_mario/death_sounds/cs/Buzz lightyear idret.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/the easiest.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/ron damon.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/MAMAAAAAAAAAAAAAAAAAAA.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/WEE WEE WE WE WEEEEEEEEE.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/Se aprovechan de mi nobleza.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/When the El Chavo episode cuts to commercials in 1974.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/son reebok o son nike.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/esa misma!.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/AAAAAAAAAAHAHAHAHAHA.ogg")
 ]
 
 const EXPLOSION = preload("res://engine/objects/effects/explosion/explosion.tscn")

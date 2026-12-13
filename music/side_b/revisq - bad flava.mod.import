@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://c7dt2xbr2acd0"
+path="res://.godot/imported/revisq - bad flava.mod-17b17b73173b12268f2a2b57a9f4fed7.res"
+
+[deps]
+
+source_file="res://music/side_b/revisq - bad flava.mod"
+dest_files=["res://.godot/imported/revisq - bad flava.mod-17b17b73173b12268f2a2b57a9f4fed7.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

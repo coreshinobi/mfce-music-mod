@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c6ksbunkwrv1e"
+path="res://.godot/imported/When the El Chavo episode cuts to commercials in 1974.ogg-8f1b5a729cbd1df05908546e03b64bdb.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/When the El Chavo episode cuts to commercials in 1974.ogg"
+dest_files=["res://.godot/imported/When the El Chavo episode cuts to commercials in 1974.ogg-8f1b5a729cbd1df05908546e03b64bdb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

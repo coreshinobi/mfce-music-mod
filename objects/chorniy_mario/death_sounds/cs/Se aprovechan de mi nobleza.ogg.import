@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://o2vm8rj3p4m4"
+path="res://.godot/imported/Se aprovechan de mi nobleza.ogg-3bb4e76b29214c778bd19b8456ff7bcc.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/Se aprovechan de mi nobleza.ogg"
+dest_files=["res://.godot/imported/Se aprovechan de mi nobleza.ogg-3bb4e76b29214c778bd19b8456ff7bcc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bib8e242n23ub"
+path="res://.godot/imported/Danganronpa - Climactic Re-enactment.ogg-87f7fbe62fc754f4d03c283160c7ef72.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/Danganronpa - Climactic Re-enactment.ogg"
+dest_files=["res://.godot/imported/Danganronpa - Climactic Re-enactment.ogg-87f7fbe62fc754f4d03c283160c7ef72.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

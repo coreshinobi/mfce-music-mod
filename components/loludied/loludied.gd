@@ -8,7 +8,7 @@ var active: bool = false
 const LOLUDIED_SONG = preload("res://objects/chorniy_mario/death_sounds/iwbtgdeath.ogg")
 # WARNING: This uses LOAD method because when compiling in headless mode, plugins are loaded late
 # due to Godot bug, so this is a workaround.
-var LOLUDIED_EASTER = load("res://objects/chorniy_mario/pop'n'drop - game over.s3m")
+var LOLUDIED_EASTER = load("res://objects/chorniy_mario/death_sounds/cs/ch bah puta la guea.ogg")
 
 var target_scale = 2
 var _current_timer: SceneTreeTimer

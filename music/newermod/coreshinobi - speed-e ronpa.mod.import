@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://beld73s02xxcp"
+path="res://.godot/imported/coreshinobi - speed-e ronpa.mod-945c1dba631cf725e753891eaeeb735e.res"
+
+[deps]
+
+source_file="res://music/newermod/coreshinobi - speed-e ronpa.mod"
+dest_files=["res://.godot/imported/coreshinobi - speed-e ronpa.mod-945c1dba631cf725e753891eaeeb735e.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

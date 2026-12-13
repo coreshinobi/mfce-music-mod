@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://np0evi0mt1p2"
+path="res://.godot/imported/ron damon.ogg-b633a75ceb4d1eb9af5bef9f738a5bfb.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/ron damon.ogg"
+dest_files=["res://.godot/imported/ron damon.ogg-b633a75ceb4d1eb9af5bef9f738a5bfb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
