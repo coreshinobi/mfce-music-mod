@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://0s1sj8ke5lyv" path="res://engine/objects/platform/platform_path_tank_floor.tscn" id="8_g4oa6"]
 [ext_resource type="AudioStream" uid="uid://bryelv3g1l6l3" path="res://music/newermod/johan brodd - sharp's theme.ogg" id="8_i1nn3"]
 [ext_resource type="AudioStream" uid="uid://bujbkq35bova3" path="res://music/newermod/Ridiculon - Dream Meater (Rapture Dark).ogg" id="8_ler52"]
+[ext_resource type="AudioStream" uid="uid://bp0avvk1j0pw2" path="res://music/sera/responsibility.mod" id="9_ler52"]
 [ext_resource type="Script" uid="uid://pnegwh5bhy7i" path="res://objects/music_loader_custom/music_pitch_changer.gd" id="10_j52a0"]
 [ext_resource type="AudioStream" uid="uid://dat2ltlk3fgom" path="res://music/newermod/Danganronpa V3 - V3 Argument -Break-.ogg" id="10_ler52"]
 [ext_resource type="TileSet" uid="uid://c40wyx3trs5d2" path="res://tilesets/tanks/tank_tileset.tres" id="10_mwhbg"]
@@ -142,7 +143,7 @@ script = ExtResource("3_c011h")
 tweaked_completion_music = ExtResource("4_tnbv6")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("8_ler52")])
-music_var_2 = Array[Resource]([ExtResource("8_i1nn3")])
+music_var_2 = Array[Resource]([ExtResource("9_ler52")])
 music_var_3 = Array[Resource]([ExtResource("10_ler52")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
@@ -155,7 +156,6 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("8_i1nn3"), ExtResource("10_ler52")])
 play_immediately = false
 start_from_sec = Array[float]([0.0, 0.0])
@@ -173,7 +173,6 @@ only_for_soundtrack_var = Array[bool]([true, false, false, false])
 script = ExtResource("8_e7sdu")
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("13_71h40")]
-text = Array[String](["Danganronpa V3 - Argument -BREAK-"])
 
 [node name="Player" parent="." unique_id=1994126063 instance=ExtResource("4_mueup")]
 position = Vector2(176, 400)
