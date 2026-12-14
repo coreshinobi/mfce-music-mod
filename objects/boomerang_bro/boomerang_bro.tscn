@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://byiowncc14mtb"]
+
+[ext_resource type="Script" uid="uid://dmcn56u26b38a" path="res://engine/objects/enemies/hammer_bros/hammer_bro_base.gd" id="1_iqn6c"]
+[ext_resource type="Script" uid="uid://1n3p7ctv1snn" path="res://engine/scripts/nodes/enemies/enemy_attacked.gd" id="2_kftl8"]
+[ext_resource type="PackedScene" uid="uid://cun8jv47pjvmt" path="res://engine/objects/projectiles/boomerang/boomerang.tscn" id="2_mpneg"]
+[ext_resource type="Script" uid="uid://fdxatwkqrg77" path="res://engine/objects/enemies/hammer_bros/hammer_bro_throwing.gd" id="3_i5uci"]
+[ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="3_ti4wd"]
+[ext_resource type="Script" uid="uid://bm81fg3h4j8sj" path="res://engine/scripts/resources/instance_node2d/instance_node2d.gd" id="3_wqa12"]
+[ext_resource type="Script" uid="uid://du32vchaulqj6" path="res://engine/objects/enemies/_dead/prefabs/do_killed.gd" id="4_5lxra"]
+[ext_resource type="AudioStream" uid="uid://46ern2rknx3i" path="res://engine/objects/enemies/_sounds/stomp.wav" id="4_p7yp2"]
+[ext_resource type="AudioStream" uid="uid://bt73pdsgeuqgy" path="res://engine/objects/projectiles/sounds/throw.wav" id="5_w4xx5"]
+[ext_resource type="AudioStream" uid="uid://be3uvqev2c1p6" path="res://engine/objects/players/prefabs/sounds/kick.wav" id="7_bhg7k"]
+[ext_resource type="Texture2D" uid="uid://c6vccfrooupb7" path="res://engine/objects/projectiles/boomerang/textures/boomerang_player.png" id="11_8ytaf"]
+[ext_resource type="Script" uid="uid://doq0qyrr5ihr6" path="res://engine/scripts/nodes/vision/vision.gd" id="12_nviwx"]
+[ext_resource type="SpriteFrames" uid="uid://cssk0rr1ik4rx" path="res://objects/boomerang_bro/gfx/frames.tres" id="ir_frames"]
+
+[sub_resource type="Resource" id="Resource_naguj"]
+script = ExtResource("3_wqa12")
+creation_nodepack = ExtResource("2_mpneg")
+trans_inheritances = 6
+custom_vars = {
+"speed_max": Vector2(500, -325),
+"speed_min": Vector2(500, -325)
+}
+custom_script = ExtResource("3_i5uci")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n0iv4"]
+size = Vector2(28, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pbcir"]
+size = Vector2(26, 40)
+
+[sub_resource type="Resource" id="Resource_wnhwf"]
+resource_local_to_scene = true
+script = ExtResource("3_wqa12")
+creation_nodepack = ExtResource("3_ti4wd")
+trans_inheritances = 7
+visi_z_index = 1
+custom_vars = {
+"death": NodePath("../../Sprite"),
+"death_speed": Vector2(0, 0),
+"min_quality_offset": Vector2(0, -16)
+}
+custom_script = ExtResource("4_5lxra")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1wgod"]
+size = Vector2(32, 32)
+
+[node name="BoomerangBro" type="CharacterBody2D" unique_id=1981228816 groups=["koopa_bro"]]
+collision_layer = 2
+collision_mask = 32
+platform_on_leave = 2
+script = ExtResource("1_iqn6c")
+projectile = SubResource("Resource_naguj")
+sound = ExtResource("5_w4xx5")
+sprite_projectile_animation_transform = Array[Transform2D]([Transform2D(1, 0, 0, 1, 0, 0), Transform2D(0, 1, 1, 0, -30, 4)])
+speed = Vector2(100, 0)
+gravity_scale = 0.2
+metadata/_edit_pinned_properties_ = [&"speed", &"gravity_scale", &"projectile", &"sound", &"sprite_projectile_animation_transform"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1119046032]
+visible = false
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_n0iv4")
+
+[node name="Body" type="Area2D" parent="." unique_id=1159876274]
+process_mode = 3
+visible = false
+collision_layer = 2
+collision_mask = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=928213968]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_pbcir")
+
+[node name="EnemyAttacked" type="Node" parent="Body" unique_id=1496104007]
+script = ExtResource("2_kftl8")
+stomping_creation = SubResource("Resource_wnhwf")
+stomping_scores = 200
+stomping_sound = ExtResource("4_p7yp2")
+killing_creation = SubResource("Resource_wnhwf")
+killing_scores = 200
+killing_sound_succeeded = ExtResource("7_bhg7k")
+ice_sprite = NodePath("../../Sprite")
+metadata/_edit_pinned_properties_ = [&"stomping_sound", &"stomping_scores", &"stomping_creation", &"killing_creation", &"killing_scores", &"killing_sound_succeeded"]
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=159755398]
+position = Vector2(0, -16)
+sprite_frames = ExtResource("ir_frames")
+autoplay = "default"
+
+[node name="SpriteProjectile" type="Sprite2D" parent="." unique_id=1523532171]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(14, -4)
+texture = ExtResource("11_8ytaf")
+
+[node name="PosAttack" type="Marker2D" parent="." unique_id=332386012]
+visible = false
+position = Vector2(8, -8)
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1525729965]
+self_modulate = Color(1, 1, 1, 0.0196078)
+rect = Rect2(-16, -16, 32, 32)
+script = ExtResource("12_nviwx")
+metadata/_edit_lock_ = true
+
+[node name="Walk" type="Timer" parent="." unique_id=787062857]
+process_callback = 0
+one_shot = true
+
+[node name="Attack" type="Timer" parent="." unique_id=457143906]
+process_callback = 0
+wait_time = 0.06
+autostart = true
+
+[node name="Jump" type="Timer" parent="." unique_id=1734413939]
+process_callback = 0
+wait_time = 0.24
+autostart = true
+
+[node name="ShapeCast2D" type="ShapeCast2D" parent="." unique_id=1396026831]
+visible = false
+position = Vector2(0, -8)
+enabled = false
+shape = SubResource("RectangleShape2D_1wgod")
+target_position = Vector2(0, 0)
+max_results = 2
+collision_mask = 32
+
+[connection signal="killed_succeeded" from="Body/EnemyAttacked" to="." method="queue_free"]
+[connection signal="killed_succeeded" from="Body/EnemyAttacked" to="Sprite" method="set_speed_scale" binds= [0.0]]
+[connection signal="stomped_succeeded" from="Body/EnemyAttacked" to="." method="queue_free"]
+[connection signal="stomped_succeeded" from="Body/EnemyAttacked" to="Sprite" method="set_speed_scale" binds= [0.0]]
+[connection signal="timeout" from="Walk" to="." method="_on_walk_timeout"]
+[connection signal="timeout" from="Attack" to="." method="_on_attack_timeout"]
+[connection signal="timeout" from="Jump" to="." method="_on_jump"]

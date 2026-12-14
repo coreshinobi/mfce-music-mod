@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://bb05yxesqjex3" path="res://objects/human_lab_2/ramireys/hat_clone/hat_clone.tscn" id="17_gk1yl"]
 [ext_resource type="PackedScene" uid="uid://dqvkmp7gpatb4" path="res://stages/extra/expert_mode/objects/bowserflame_generator.tscn" id="18_e70ps"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="19_c1lmp"]
+[ext_resource type="PackedScene" uid="uid://byiowncc14mtb" path="res://objects/boomerang_bro/boomerang_bro.tscn" id="21_c1lmp"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o5l2d"]
 texture = ExtResource("9_kut5j")
@@ -77,7 +78,7 @@ position = Vector2(496, 568)
 position = Vector2(1424, 384)
 
 [node name="WerewolfClone" parent="." unique_id=120818019 instance=ExtResource("11_fpjos")]
-position = Vector2(384, 352)
+position = Vector2(828, 673)
 
 [node name="Brick" parent="." unique_id=425678846 instance=ExtResource("13_maawt")]
 position = Vector2(400, 400)
@@ -116,10 +117,10 @@ position = Vector2(1424, 48)
 position = Vector2(1328, 48)
 
 [node name="HatClone" parent="." unique_id=2054790556 instance=ExtResource("17_gk1yl")]
-position = Vector2(944, 384)
+position = Vector2(821, 611)
 
 [node name="HatClone2" parent="." unique_id=1046561827 instance=ExtResource("17_gk1yl")]
-position = Vector2(1008, 352)
+position = Vector2(915, 601)
 
 [node name="Marker2D" parent="." unique_id=1259708575 instance=ExtResource("18_e70ps")]
 position = Vector2(1001, 168)
@@ -130,5 +131,8 @@ curve = SubResource("Curve2D_lrbrd")
 trigger_area = Rect2(0, 0, 32, 960)
 boss_music = null
 boss_music_fading = false
+
+[node name="SpikedBoomerangBro" parent="." unique_id=1981228816 instance=ExtResource("21_c1lmp")]
+position = Vector2(1097, 384)
 
 [connection signal="bowser_triggered" from="BowserTrigger" to="Marker2D" method="_on_bowser_trigger_bowser_triggered"]
