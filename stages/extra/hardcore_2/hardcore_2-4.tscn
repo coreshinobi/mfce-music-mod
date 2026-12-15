@@ -7,7 +7,9 @@
 [ext_resource type="AudioStream" uid="uid://b7o8l8oy3qbhj" path="res://music/newermod/toby fox - petal dance.ogg" id="4_mupoc"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_o3fis"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_a7f7s"]
+[ext_resource type="AudioStream" uid="uid://lav2ppxo2mm7" path="res://music/side_c/The Prodigy - Voodoo People (Danganronpa Samples Edit).ogg" id="5_d7cwx"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="5_vupbl"]
+[ext_resource type="AudioStream" uid="uid://7hm6rd6jk325" path="res://music/side_c/Pistolman - The Nutty Professor Boss but it's a Danganronpa OST.ogg" id="6_h80v0"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_l2g1y"]
 [ext_resource type="Script" uid="uid://c6b531vw33sbg" path="res://stages/extra/lost_map/scripts/delete_suspended_progress.gd" id="6_y4vo8"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_8l0d0"]
@@ -51,6 +53,14 @@
 [ext_resource type="TileSet" uid="uid://b5c17g3cwebar" path="res://tilesets/underground/underground.tres" id="42_p7e4a"]
 [ext_resource type="PackedScene" uid="uid://72feht11cer2" path="res://engine/components/audio_area/audio_area_cave.tscn" id="43_sgnuv"]
 [ext_resource type="Material" uid="uid://bqbnhvliq3s32" path="res://engine/shaders/add_unshaded_effect.tres" id="47_ipyby"]
+[ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="54_hdxil"]
+[ext_resource type="AudioStream" uid="uid://c30i7t55v5m4a" path="res://sfx/HS_SE_110.wav" id="55_diq58"]
+[ext_resource type="AudioStream" uid="uid://cvaatcl412cdf" path="res://sfx/dr1_voice_hca_us.awb.05088.ogg" id="56_a7qcn"]
+[ext_resource type="AudioStream" uid="uid://bn21mlagy3xgt" path="res://sfx/dr1_voice_hca_us.awb.05100.ogg" id="57_tukpa"]
+[ext_resource type="AudioStream" uid="uid://bma7o5bk4fy02" path="res://sfx/dr1_voice_hca_us.awb.05115.ogg" id="58_a5lui"]
+[ext_resource type="AudioStream" uid="uid://dgijxmejq20w8" path="res://sfx/dr1_voice_hca_us.awb.05114.ogg" id="59_cn4ne"]
+[ext_resource type="AudioStream" uid="uid://db1po7qs16q2a" path="res://sfx/dr1_voice_hca_us.awb.05113.ogg" id="60_wnxmj"]
+[ext_resource type="Texture2D" uid="uid://cibua3r8id0ca" path="res://gfx/mukuro_checkpoint (by Drakidor and XxGoldMadnessXx).png" id="61_8dpy1"]
 
 [sub_resource type="Curve2D" id="Curve2D_0x2h0"]
 _data = {
@@ -58,52 +68,52 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_mupoc"]
+[sub_resource type="Resource" id="Resource_hdxil"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_nodepack = ExtResource("17_0fptf")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_a7f7s"]
+[sub_resource type="Resource" id="Resource_diq58"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_fallback_node = ExtResource("19_viuba")
 creation_nodepack = ExtResource("20_r78lw")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_d7cwx"]
+[sub_resource type="Resource" id="Resource_a7qcn"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_fallback_node = ExtResource("19_viuba")
 creation_nodepack = ExtResource("20_r78lw")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_h80v0"]
+[sub_resource type="Resource" id="Resource_tukpa"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_nodepack = ExtResource("17_0fptf")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_lgdnu"]
+[sub_resource type="Resource" id="Resource_a5lui"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_fallback_node = ExtResource("19_viuba")
 creation_nodepack = ExtResource("20_r78lw")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_dmgsa"]
+[sub_resource type="Resource" id="Resource_cn4ne"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_nodepack = ExtResource("27_slmbe")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_oskje"]
+[sub_resource type="Resource" id="Resource_wnxmj"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_nodepack = ExtResource("17_0fptf")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_ey3bm"]
+[sub_resource type="Resource" id="Resource_8dpy1"]
 resource_local_to_scene = true
 script = ExtResource("18_luttc")
 creation_fallback_node = ExtResource("19_viuba")
@@ -178,6 +188,9 @@ jump_to_scene = "res://stages/extra/hardcore_2/end_cutscene.tscn"
 [node name="MusicLoader" type="Node" parent="." unique_id=301616833]
 script = ExtResource("3_03qkn")
 music_var_2 = Array[Resource]([ExtResource("4_a7f7s")])
+music_var_3 = Array[Resource]([ExtResource("5_d7cwx")])
+boss_music_var_3 = ExtResource("6_h80v0")
+boss_music_start_from_sec = Array[float]([0.0, 0.0, 0.0])
 music = Array[Resource]([ExtResource("4_mupoc")])
 volume_db = Array[float]([1.1])
 
@@ -287,15 +300,15 @@ position = Vector2(240, 208)
 
 [node name="QuestionBlock" parent="." unique_id=693448262 instance=ExtResource("16_h4v6p")]
 position = Vector2(336, 208)
-result = SubResource("Resource_mupoc")
+result = SubResource("Resource_hdxil")
 
 [node name="QuestionBlock2" parent="." unique_id=1913570086 instance=ExtResource("16_h4v6p")]
 position = Vector2(304, 208)
-result = SubResource("Resource_a7f7s")
+result = SubResource("Resource_diq58")
 
 [node name="QuestionBlock7" parent="." unique_id=973690273 instance=ExtResource("16_h4v6p")]
 position = Vector2(7616, 224)
-result = SubResource("Resource_d7cwx")
+result = SubResource("Resource_a7qcn")
 
 [node name="Lavafall" parent="." unique_id=569620920 instance=ExtResource("21_qxvpb")]
 position = Vector2(1408, 0)
@@ -361,15 +374,15 @@ position = Vector2(1136, 240)
 
 [node name="QuestionBlock3" parent="." unique_id=1435313479 instance=ExtResource("16_h4v6p")]
 position = Vector2(1232, 240)
-result = SubResource("Resource_h80v0")
+result = SubResource("Resource_tukpa")
 
 [node name="QuestionBlock4" parent="." unique_id=642080407 instance=ExtResource("16_h4v6p")]
 position = Vector2(1200, 240)
-result = SubResource("Resource_lgdnu")
+result = SubResource("Resource_a5lui")
 
 [node name="QuestionBlock8" parent="." unique_id=1709847041 instance=ExtResource("16_h4v6p")]
 position = Vector2(1840, 208)
-result = SubResource("Resource_dmgsa")
+result = SubResource("Resource_cn4ne")
 initially_visible_and_solid = false
 exists_once = true
 
@@ -384,11 +397,11 @@ position = Vector2(1136, 112)
 
 [node name="QuestionBlock5" parent="." unique_id=855689726 instance=ExtResource("16_h4v6p")]
 position = Vector2(1232, 112)
-result = SubResource("Resource_oskje")
+result = SubResource("Resource_wnxmj")
 
 [node name="QuestionBlock6" parent="." unique_id=1958707145 instance=ExtResource("16_h4v6p")]
 position = Vector2(1200, 112)
-result = SubResource("Resource_ey3bm")
+result = SubResource("Resource_8dpy1")
 
 [node name="KoopaRed" parent="." unique_id=1274737675 instance=ExtResource("25_1tiyb")]
 position = Vector2(5552, 368)
@@ -1127,7 +1140,18 @@ texture = SubResource("GradientTexture2D_mupoc")
 flip_h = true
 region_rect = Rect2(0, 0, 32, 32)
 
+[node name="Checkpoint" parent="." unique_id=1170161289 instance=ExtResource("54_hdxil")]
+position = Vector2(3792, 255)
+sound = ExtResource("55_diq58")
+voice_lines = Array[AudioStream]([ExtResource("56_a7qcn"), ExtResource("57_tukpa"), ExtResource("58_a5lui"), ExtResource("59_cn4ne"), ExtResource("60_wnxmj")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("61_8dpy1")
+script = null
+
 [connection signal="level_completed" from="." to="SecretUnlocker" method="unlock_secret"]
 [connection signal="level_completed" from="." to="SecretUnlocker/Node3" method="delete_suspended"]
 [connection signal="level_completed" from="." to="HUD/Label2" method="activate"]
 [connection signal="level_completed" from="." to="SecretUnlocker" method="unlock_with_kevin" binds= [1]]
+
+[editable path="Checkpoint"]

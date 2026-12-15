@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_2hdwd"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_m20kq"]
 [ext_resource type="AudioStream" uid="uid://ree58wlw6tye" path="res://music/newermod/cyborg jeff - bilsch14.it" id="6_14uhv"]
+[ext_resource type="AudioStream" uid="uid://ctljkkuiu8wtv" path="res://music/side_a/Guilty Gear Isuka - Home Sweet Grave.ogg" id="6_oxw76"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_ue3ne"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_01bvx"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_oxw76"]
@@ -39,6 +40,12 @@
 [ext_resource type="PackedScene" uid="uid://5ssr5jwpsldi" path="res://engine/objects/bumping_blocks/question_block/templates/Coin Question Block.tscn" id="32_m748w"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="33_x38ap"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="34_75367"]
+[ext_resource type="AudioStream" uid="uid://c30i7t55v5m4a" path="res://sfx/HS_SE_110.wav" id="35_wxnrm"]
+[ext_resource type="AudioStream" uid="uid://2inlggpx2p8f" path="res://objects/chorniy_mario/death_sounds/cs/miu iruma - fucking virgin.ogg" id="36_donhv"]
+[ext_resource type="AudioStream" uid="uid://qaat44qp3all" path="res://sfx/vic_Iruma_21_014.wav" id="37_ki00k"]
+[ext_resource type="AudioStream" uid="uid://8sqrwc186eij" path="res://sfx/vic_Iruma_31_008.wav" id="38_hplpi"]
+[ext_resource type="AudioStream" uid="uid://jkaecgyk34w8" path="res://sfx/vic_Iruma_11_003.wav" id="39_8mjyp"]
+[ext_resource type="Texture2D" uid="uid://ds5wdvxjijx20" path="res://gfx/miu_iruma_checkpoint.png" id="40_yex43"]
 
 [sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_d6pl4"]
 stream_count = 2
@@ -58,12 +65,6 @@ fill_to = Vector2(0, 1)
 script = ExtResource("20_1rrba")
 creation_nodepack = ExtResource("19_ikgse")
 trans_inheritances = 6
-
-[sub_resource type="Resource" id="Resource_oxw76"]
-resource_local_to_scene = true
-script = ExtResource("34_75367")
-creation_nodepack = ExtResource("33_x38ap")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_gsbwt"]
 resource_local_to_scene = true
@@ -89,6 +90,12 @@ script = ExtResource("34_75367")
 creation_nodepack = ExtResource("33_x38ap")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_el1y2"]
+resource_local_to_scene = true
+script = ExtResource("34_75367")
+creation_nodepack = ExtResource("33_x38ap")
+trans_inheritances = 7
+
 [node name="Stupidity-1" type="Node2D" unique_id=1079505821]
 script = ExtResource("1_miqhr")
 completion_music = ExtResource("2_w77ea")
@@ -97,7 +104,7 @@ completion_music = ExtResource("2_w77ea")
 script = ExtResource("3_4j2pb")
 tweaked_completion_music = ExtResource("4_m20kq")
 ignore_fade_in_tweak = false
-music_var_1 = Array[Resource]([])
+music_var_1 = Array[Resource]([ExtResource("6_oxw76")])
 music_var_2 = Array[Resource]([])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
@@ -111,13 +118,11 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("6_14uhv")])
 play_globally = 1
 volume_db = Array[float]([6.0])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_oxw76")]
-text = Array[String](["Cyborg Jeff - bilsch14"])
 
 [node name="Mario" parent="." unique_id=1067433712 instance=ExtResource("4_2hdwd")]
 position = Vector2(192, 400)
@@ -820,6 +825,12 @@ offset_bottom = 384.0
 [node name="Checkpoint" parent="." unique_id=114912350 instance=ExtResource("27_bx2tl")]
 position = Vector2(4016, 384)
 id = 1
+sound = ExtResource("35_wxnrm")
+voice_lines = Array[AudioStream]([ExtResource("36_donhv"), ExtResource("37_ki00k"), ExtResource("38_hplpi"), ExtResource("39_8mjyp")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("40_yex43")
+script = null
 
 [node name="PipeIn" parent="." unique_id=1258195955 instance=ExtResource("28_qjf45")]
 position = Vector2(10688, 336)
@@ -863,25 +874,31 @@ frequency = -50.0
 
 [node name="QuestionBlock" parent="." unique_id=177263053 instance=ExtResource("32_m748w")]
 position = Vector2(7696, 304)
-result = SubResource("Resource_oxw76")
+result = SubResource("Resource_gsbwt")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="." unique_id=1927347681 instance=ExtResource("32_m748w")]
 position = Vector2(7728, 304)
-result = SubResource("Resource_gsbwt")
+result = SubResource("Resource_3xh74")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock3" parent="." unique_id=1913970695 instance=ExtResource("32_m748w")]
 position = Vector2(8144, 304)
-result = SubResource("Resource_3xh74")
+result = SubResource("Resource_b15xk")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="." unique_id=712120168 instance=ExtResource("32_m748w")]
 position = Vector2(8176, 304)
-result = SubResource("Resource_b15xk")
+result = SubResource("Resource_7qqxb")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock5" parent="." unique_id=2117968261 instance=ExtResource("32_m748w")]
 position = Vector2(8208, 304)
-result = SubResource("Resource_7qqxb")
+result = SubResource("Resource_el1y2")
 initially_visible_and_solid = false
+
+[connection signal="collided_wall" from="Layer0/KoopaRed" to="Layer0/KoopaRed" method="turn_x"]
+[connection signal="collided_wall" from="Layer0/Goomba" to="Layer0/Goomba" method="turn_x"]
+[connection signal="collided_wall" from="Layer0/KoopaGreen" to="Layer0/KoopaGreen" method="turn_x"]
+
+[editable path="Checkpoint"]

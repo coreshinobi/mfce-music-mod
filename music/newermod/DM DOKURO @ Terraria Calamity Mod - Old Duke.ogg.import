@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ckya226ak17ks"
+path="res://.godot/imported/DM DOKURO @ Terraria Calamity Mod - Old Duke.ogg-530e49a644171eec126b8a6a403fe501.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/DM DOKURO @ Terraria Calamity Mod - Old Duke.ogg"
+dest_files=["res://.godot/imported/DM DOKURO @ Terraria Calamity Mod - Old Duke.ogg-530e49a644171eec126b8a6a403fe501.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=23.67
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dcxqaf2k6mcad"
+path="res://.godot/imported/iteachvader - Objection Funk.ogg-4877b2637f8bab507e0435993bab0ec5.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/iteachvader - Objection Funk.ogg"
+dest_files=["res://.godot/imported/iteachvader - Objection Funk.ogg-4877b2637f8bab507e0435993bab0ec5.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

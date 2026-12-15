@@ -7,11 +7,12 @@
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_xln5m"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_ypccd"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_nloet"]
-[ext_resource type="AudioStream" uid="uid://vsiuftbtmu28" path="res://music/newermod/iteachvader - Objection Funk (Instrumental).ogg" id="6_roepk"]
 [ext_resource type="AudioStream" uid="uid://b0qm10fkarh4t" path="res://music/side_a/Ghost Trick - Changing Fate (8 Hours Slight Edit).ogg" id="6_wwy81"]
-[ext_resource type="AudioStream" uid="uid://c7dt2xbr2acd0" path="res://music/side_b/revisq - bad flava.mod" id="7_irnp4"]
+[ext_resource type="AudioStream" uid="uid://vsiuftbtmu28" path="res://music/side_b/iteachvader - Objection Funk (Instrumental).ogg" id="7_irnp4"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_wjw7s"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_wwy81"]
+[ext_resource type="AudioStream" uid="uid://b2aywdcfc1jjp" path="res://music/side_c/J.D. Vitoz - Prodigy.mod" id="8_irnp4"]
+[ext_resource type="AudioStream" uid="uid://dcxqaf2k6mcad" path="res://music/newermod/iteachvader - Objection Funk.ogg" id="8_wwy81"]
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="9_cfor1"]
 [ext_resource type="AudioStream" uid="uid://ck2fqvlts4j2s" path="res://music/extra/new_audio_stream_synchronized.tres" id="9_vkvdb"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="10_thjwp"]
@@ -66,19 +67,19 @@ tweaked_completion_music = ExtResource("4_xln5m")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_wwy81")])
 music_var_2 = Array[Resource]([ExtResource("7_irnp4")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("8_irnp4")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
-var_2_volume_db = Array[float]([4.5])
+var_2_volume_db = Array[float]([2.5])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.8])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("6_roepk")])
+music = Array[Resource]([ExtResource("8_wwy81")])
 volume_db = Array[float]([2.5])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_wwy81")]

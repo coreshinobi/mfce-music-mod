@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://ch1cn7qn7vn2w"
+path="res://.godot/imported/spin - prodigy mix (cut).mod-4dd37184b6c86f5492e3833b9181d4be.res"
+
+[deps]
+
+source_file="res://music/side_c/spin - prodigy mix (cut).mod"
+dest_files=["res://.godot/imported/spin - prodigy mix (cut).mod-4dd37184b6c86f5492e3833b9181d4be.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

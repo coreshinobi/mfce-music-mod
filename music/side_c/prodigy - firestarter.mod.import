@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cr51liu6e6k7g"
+path="res://.godot/imported/prodigy - firestarter.mod-2d70924c076be1b295a4c2f6db92ee3f.res"
+
+[deps]
+
+source_file="res://music/side_c/prodigy - firestarter.mod"
+dest_files=["res://.godot/imported/prodigy - firestarter.mod-2d70924c076be1b295a4c2f6db92ee3f.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cg7d21lop3dt6"
+path="res://.godot/imported/Danganronpa - Extra Lessons for the Unlucky & Mysterious.ogg-d5f771dc225df1ceb01d2acd4b53bced.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Danganronpa - Extra Lessons for the Unlucky & Mysterious.ogg"
+dest_files=["res://.godot/imported/Danganronpa - Extra Lessons for the Unlucky & Mysterious.ogg-d5f771dc225df1ceb01d2acd4b53bced.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=6.76
+bpm=0.0
+beat_count=0
+bar_beats=4
