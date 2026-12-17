@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggopusstr"
+type="AudioStreamOpus"
+uid="uid://mgwmdmsoubf3"
+path="res://.godot/imported/AquaticAlloy - FREEYOURSELF (Edit).opus-cd6309cf5be7a4541b6a3cdfe87afc57.oggopusstr"
+
+[deps]
+
+source_file="res://music/sera/AquaticAlloy - FREEYOURSELF (Edit).opus"
+dest_files=["res://.godot/imported/AquaticAlloy - FREEYOURSELF (Edit).opus-cd6309cf5be7a4541b6a3cdfe87afc57.oggopusstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

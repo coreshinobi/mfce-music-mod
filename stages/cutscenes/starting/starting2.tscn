@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://cxmve6ifys6u" path="res://stages/cutscenes/gfx/sceneria-flaga.png" id="22_yk55p"]
 [ext_resource type="Texture2D" uid="uid://bxtxremt1t6ju" path="res://stages/cutscenes/gfx/house-2.png" id="23_wfhot"]
 [ext_resource type="Script" uid="uid://y7kp0intfnf5" path="res://objects/chorniy_mario/chorniy_cutscene_spawner.gd" id="25_6fygy"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="26_egbi2"]
 
 [sub_resource type="Gradient" id="Gradient_ehahp"]
 colors = PackedColorArray(0, 0.435294, 0.87451, 1, 0.823529, 0.917647, 0.972549, 1)
@@ -434,3 +435,5 @@ metadata/_edit_lock_ = true
 
 [node name="ChorniyCutsceneSpawner" type="Node" parent="." unique_id=700340034]
 script = ExtResource("25_6fygy")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("26_egbi2")]

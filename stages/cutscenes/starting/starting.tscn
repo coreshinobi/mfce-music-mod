@@ -31,6 +31,7 @@
 [ext_resource type="Script" uid="uid://bd84boxhd3oty" path="res://stages/cutscenes/starting/scripts/bifcioz.gd" id="31_8arhu"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="31_62hof"]
 [ext_resource type="Texture2D" uid="uid://vmkr0eaks2fr" path="res://gfx/fancy_graphics/bighill.png" id="32_t7u8o"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="33_b44ch"]
 [ext_resource type="Texture2D" uid="uid://6bwpp568bmq0" path="res://gfx/fancy_graphics/giant_clouds.png" id="33_dodfw"]
 
 [sub_resource type="Gradient" id="Gradient_ehahp"]
@@ -1073,3 +1074,5 @@ texture = ExtResource("33_dodfw")
 modulate = Color(1, 1, 1, 0.713726)
 position = Vector2(1600, -336)
 texture = ExtResource("33_dodfw")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("33_b44ch")]

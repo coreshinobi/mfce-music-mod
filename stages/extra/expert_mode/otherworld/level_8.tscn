@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_0opou"]
 [ext_resource type="AudioStream" uid="uid://bos7x4s7qm6xu" path="res://music/newermod/CoreSHINOBI - The Fall of Apoplexy.tres" id="5_djipu"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_k2qwk"]
+[ext_resource type="AudioStream" uid="uid://mgwmdmsoubf3" path="res://music/sera/AquaticAlloy - FREEYOURSELF (Edit).opus" id="6_l0v3a"]
 [ext_resource type="Script" uid="uid://dc824j5folagw" path="res://engine/objects/players/player_camera_autoscroll.gd" id="6_ud7yp"]
 [ext_resource type="AudioStream" uid="uid://cusrgc7jqf7qy" path="res://music/extra/expert_mode/short-die.ogg" id="7_bkord"]
 [ext_resource type="PackedScene" uid="uid://plwu5cvfuyab" path="res://components/music_overlay/music_overlay_synchronizefailsafe.tscn" id="7_bvktt"]
@@ -91,12 +92,6 @@ trans_inheritances = 7
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ycrm"]
 size = Vector2(26, 352)
 
-[sub_resource type="Resource" id="Resource_l0v3a"]
-resource_local_to_scene = true
-script = ExtResource("20_y3043")
-creation_nodepack = ExtResource("46_1r7q0")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_yj0ng"]
 resource_local_to_scene = true
 script = ExtResource("20_y3043")
@@ -115,6 +110,12 @@ script = ExtResource("20_y3043")
 creation_nodepack = ExtResource("46_1r7q0")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_rvt38"]
+resource_local_to_scene = true
+script = ExtResource("20_y3043")
+creation_nodepack = ExtResource("46_1r7q0")
+trans_inheritances = 7
+
 [node name="Level8-4" type="Node2D" unique_id=1127540583]
 script = ExtResource("1_yv082")
 completion_music = ExtResource("2_6uhfe")
@@ -126,6 +127,7 @@ metadata/_edit_lock_ = true
 script = ExtResource("3_csfh4")
 music_var_1 = Array[Resource]([ExtResource("4_i5rdm")])
 music_var_2 = Array[Resource]([ExtResource("4_djipu")])
+music_var_3 = Array[Resource]([ExtResource("6_l0v3a")])
 music = Array[Resource]([ExtResource("5_djipu")])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=2112042400 instance=ExtResource("5_0opou")]
@@ -934,21 +936,21 @@ position = Vector2(4688, 304)
 
 [node name="QuestionBlock" parent="." unique_id=447306649 instance=ExtResource("17_ax5ta")]
 position = Vector2(1776, 208)
-result = SubResource("Resource_l0v3a")
+result = SubResource("Resource_yj0ng")
 
 [node name="QuestionBlock3" parent="." unique_id=1062191143 instance=ExtResource("17_ax5ta")]
 position = Vector2(1712, 208)
-result = SubResource("Resource_yj0ng")
+result = SubResource("Resource_kyrvk")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock4" parent="." unique_id=1663540196 instance=ExtResource("17_ax5ta")]
 position = Vector2(1648, 208)
-result = SubResource("Resource_kyrvk")
+result = SubResource("Resource_kw2ep")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock2" parent="." unique_id=1818283557 instance=ExtResource("17_ax5ta")]
 position = Vector2(912, 304)
-result = SubResource("Resource_kw2ep")
+result = SubResource("Resource_rvt38")
 
 [node name="Coin" parent="." unique_id=502595507 instance=ExtResource("50_n5aq1")]
 position = Vector2(1680, 128)
