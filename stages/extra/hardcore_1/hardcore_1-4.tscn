@@ -56,7 +56,7 @@
 [ext_resource type="PackedScene" uid="uid://dnyk0ph5vd52a" path="res://engine/objects/enemies/cheeps/cheep_blue.tscn" id="42_v2t7y"]
 [ext_resource type="AudioStream" uid="uid://db1po7qs16q2a" path="res://sfx/dr1_voice_hca_us.awb.05113.ogg" id="43_1vqy3"]
 [ext_resource type="PackedScene" uid="uid://cvfwhq3j5n5k5" path="res://engine/objects/enemies/cheeps/cheep_yellow.tscn" id="43_ihka2"]
-[ext_resource type="Texture2D" uid="uid://cibua3r8id0ca" path="res://gfx/mukuro_checkpoint (by Drakidor and XxGoldMadnessXx).png" id="44_1bovv"]
+[ext_resource type="Texture2D" uid="uid://cibua3r8id0ca" path="res://gfx/checkpoint_shenanigans/mukuro_checkpoint (by Drakidor and XxGoldMadnessXx).png" id="44_1bovv"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="44_sahew"]
 [ext_resource type="TileSet" uid="uid://b5c17g3cwebar" path="res://tilesets/underground/underground.tres" id="45_24j7d"]
 [ext_resource type="PackedScene" uid="uid://72feht11cer2" path="res://engine/components/audio_area/audio_area_cave.tscn" id="46_05b7l"]

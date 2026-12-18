@@ -40,8 +40,14 @@
 [ext_resource type="Texture2D" uid="uid://d0v12838slwnk" path="res://engine/tilesets/underwater/gfx/UWcoral2.png" id="27_ugclg"]
 [ext_resource type="Texture2D" uid="uid://cat3i3pljsllh" path="res://engine/tilesets/underwater/gfx/UWrocks.png" id="28_g0rg5"]
 [ext_resource type="Material" uid="uid://b3pip1m8xaqk3" path="res://materials/lava_material_OW2-2.tres" id="30_n0o8m"]
+[ext_resource type="AudioStream" uid="uid://c30i7t55v5m4a" path="res://sfx/HS_SE_110.wav" id="35_230p3"]
+[ext_resource type="AudioStream" uid="uid://c6cc3gflggnka" path="res://sfx/vic_monaka_5_196.wav" id="36_4wmtx"]
+[ext_resource type="AudioStream" uid="uid://br5a7qxwvnhmj" path="res://sfx/vic_monaka_5_210.wav" id="37_c3cli"]
 [ext_resource type="Texture2D" uid="uid://dii887xxrfhqi" path="res://gfx/fancy_graphics/cloud_light_effect.png" id="38_d8ap7"]
+[ext_resource type="AudioStream" uid="uid://bewi37rbonteu" path="res://sfx/vic_monaka_5_221.wav" id="38_j11mn"]
 [ext_resource type="Texture2D" uid="uid://cube175uuy8i6" path="res://engine/objects/core/finish_line/textures/finishline.png" id="38_n0o8m"]
+[ext_resource type="AudioStream" uid="uid://cv7crnqtur6yj" path="res://sfx/vic_monaka_5_300.wav" id="39_yqqu5"]
+[ext_resource type="Texture2D" uid="uid://bd818udu8ahcd" path="res://gfx/checkpoint_shenanigans/monaca_-_that_fucking_bitch_that_i_hate.png" id="40_j8jve"]
 [ext_resource type="PackedScene" uid="uid://dh4kf1w7jyseo" path="res://engine/objects/warps/pipe_in.tscn" id="44_m5rqh"]
 [ext_resource type="PackedScene" uid="uid://dfm7d4qtja67b" path="res://engine/objects/core/finish_line/finish_line.tscn" id="45_68ve4"]
 [ext_resource type="PackedScene" uid="uid://d0121yqkw7b6i" path="res://engine/objects/fluid/lava_area.tscn" id="45_wyca4"]
@@ -119,14 +125,14 @@ size = Vector2(7904, 412)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4x4c5"]
 size = Vector2(20, 58)
 
-[sub_resource type="Resource" id="Resource_xxpxx"]
+[sub_resource type="Resource" id="Resource_etygc"]
 resource_local_to_scene = true
 script = ExtResource("5_3vig6")
 creation_fallback_node = ExtResource("3_iqfr0")
 creation_nodepack = ExtResource("51_xb6qv")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_xnqbs"]
+[sub_resource type="Resource" id="Resource_j3unk"]
 resource_local_to_scene = true
 script = ExtResource("5_3vig6")
 creation_fallback_node = ExtResource("3_iqfr0")
@@ -405,6 +411,12 @@ color = Color(0.482353, 0, 0, 1)
 
 [node name="Checkpoint" parent="." unique_id=748342250 instance=ExtResource("48_ulxni")]
 position = Vector2(4096, 416)
+sound = ExtResource("35_230p3")
+voice_lines = Array[AudioStream]([ExtResource("36_4wmtx"), ExtResource("37_c3cli"), ExtResource("38_j11mn"), ExtResource("39_yqqu5")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("40_j8jve")
+script = null
 
 [node name="Objects" type="Node2D" parent="." unique_id=992522602]
 metadata/_edit_lock_ = true
@@ -900,11 +912,11 @@ script = ExtResource("52_d8ap7")
 
 [node name="QuestionBlockBeetroot" parent="." unique_id=1927192353 instance=ExtResource("49_sklqv")]
 position = Vector2(464, 336)
-result = SubResource("Resource_xxpxx")
+result = SubResource("Resource_etygc")
 
 [node name="QuestionBlockBeetroot2" parent="." unique_id=1781509050 instance=ExtResource("49_sklqv")]
 position = Vector2(4080, 272)
-result = SubResource("Resource_xnqbs")
+result = SubResource("Resource_j3unk")
 
 [node name="GreenPipeEnteringAnother" type="Sprite2D" parent="." unique_id=52777218]
 position = Vector2(7104, -608)
@@ -942,6 +954,7 @@ texture = ExtResource("57_4x4c5")
 [connection signal="entered_castle" from="Area2D2/Marker2D" to="Area2D2/Marker2D" method="_on_level_completed"]
 [connection signal="life_text_triggered" from="Area2D2/Marker2D" to="HUD/ExtraGOContinue" method="activate"]
 
+[editable path="Checkpoint"]
 [editable path="Path2D/PathFollow2D3"]
 [editable path="Path2D/PathFollow2D4"]
 [editable path="Path2D/PathFollow2D12"]

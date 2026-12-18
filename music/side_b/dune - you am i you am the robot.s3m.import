@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://bs1lo66kjsgky"
+path="res://.godot/imported/dune - you am i you am the robot.s3m-cc3fdd9eb45fe7e474ffb2a0a41c2b75.res"
+
+[deps]
+
+source_file="res://music/side_b/dune - you am i you am the robot.s3m"
+dest_files=["res://.godot/imported/dune - you am i you am the robot.s3m-cc3fdd9eb45fe7e474ffb2a0a41c2b75.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=1
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

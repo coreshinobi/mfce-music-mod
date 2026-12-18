@@ -9,7 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://bni7g3qyvbd88" path="res://music/side_b/Super Mario Bros 3 - Underwater (Hardcore Edit).it" id="6_gaujv"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_k14ad"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="6_nmmfv"]
-[ext_resource type="AudioStream" uid="uid://86jvi3o36lhg" path="res://music/side_b/CoreSHINOBI @ Zetsuboukai - lonewind.mod" id="7_2kf4y"]
+[ext_resource type="AudioStream" uid="uid://86jvi3o36lhg" path="res://music/side_b/CoreSHINOBI @ Zetsubounoji - lonewind.mod" id="7_2kf4y"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="7_id3b8"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_k5rv5"]
 [ext_resource type="AudioStream" uid="uid://k1uw0ka6y13g" path="res://music/newermod/dj mayhem - let me tell you something.ogg" id="7_msora"]

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://m8animnnoux6"
+path="res://.godot/imported/Mic - your photo.xm-32a9cc411a85cbf64c1d65eaa52a8e8b.res"
+
+[deps]
+
+source_file="res://music/sera/Mic - your photo.xm"
+dest_files=["res://.godot/imported/Mic - your photo.xm-32a9cc411a85cbf64c1d65eaa52a8e8b.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

@@ -45,7 +45,7 @@
 [ext_resource type="AudioStream" uid="uid://qaat44qp3all" path="res://sfx/vic_Iruma_21_014.wav" id="37_ki00k"]
 [ext_resource type="AudioStream" uid="uid://8sqrwc186eij" path="res://sfx/vic_Iruma_31_008.wav" id="38_hplpi"]
 [ext_resource type="AudioStream" uid="uid://jkaecgyk34w8" path="res://sfx/vic_Iruma_11_003.wav" id="39_8mjyp"]
-[ext_resource type="Texture2D" uid="uid://ds5wdvxjijx20" path="res://gfx/miu_iruma_checkpoint.png" id="40_yex43"]
+[ext_resource type="Texture2D" uid="uid://ds5wdvxjijx20" path="res://gfx/checkpoint_shenanigans/miu_iruma_checkpoint.png" id="40_yex43"]
 
 [sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_d6pl4"]
 stream_count = 2

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cxcokuu6u1n7o"
+path="res://.godot/imported/dreamer - elektrocity.mod-8b00af61c86c195e3b01ef5cd04f7237.res"
+
+[deps]
+
+source_file="res://music/sera/dreamer - elektrocity.mod"
+dest_files=["res://.godot/imported/dreamer - elektrocity.mod-8b00af61c86c195e3b01ef5cd04f7237.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

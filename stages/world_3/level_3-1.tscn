@@ -9,6 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://dc1sdb20ygqw" path="res://music/newermod/Liftin' Spirits - Cup A Cha.ogg" id="4_fnjcn"]
 [ext_resource type="AudioStream" uid="uid://dsbo3s5e2sxdn" path="res://music/newermod/toal nkor - forest dream.mod" id="5_8ex4a"]
 [ext_resource type="AudioStream" uid="uid://b7jxkekqonq5r" path="res://music/side_a/ResQ - 3D Bonus Section.ogg" id="5_evv3b"]
+[ext_resource type="AudioStream" uid="uid://dgxmryoj2t2sp" path="res://music/side_b/revisq - cosmos for ia.mod" id="6_1sfvq"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="6_87vu5"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_q2taa"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="7_r21lo"]
@@ -283,8 +284,9 @@ lighting_force_hide_on_start = false
 [node name="MusicLoader" type="Node" parent="." unique_id=1981039380]
 script = ExtResource("3_5p4rg")
 music_var_1 = Array[Resource]([ExtResource("4_evv3b"), ExtResource("5_evv3b")])
-music_var_2 = Array[Resource]([ExtResource("4_fnjcn"), ExtResource("4_8ex4a")])
+music_var_2 = Array[Resource]([ExtResource("6_1sfvq"), ExtResource("4_8ex4a")])
 var_1_volume_db = Array[float]([0.0, 0.2])
+var_2_volume_db = Array[float]([0.3, 0.0])
 music = Array[Resource]([ExtResource("4_fnjcn"), ExtResource("5_8ex4a")])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_87vu5")]
@@ -1460,7 +1462,7 @@ position = Vector2(95.9998, 1040)
 
 [connection signal="music_started" from="MusicLoader" to="MusicOverlay" method="play"]
 [connection signal="warp_started" from="PipeIn" to="SecretUnlocker" method="unlock_secret"]
-[connection signal="warp_started" from="PipeIn" to="HUD/World8Warp" method="warp_split"]
 [connection signal="warp_started" from="PipeIn" to="HUD/World8Warp" method="activate"]
+[connection signal="warp_started" from="PipeIn" to="HUD/World8Warp" method="warp_split"]
 [connection signal="warp_started" from="PipeIn" to="SecretUnlocker" method="add_shit_to_profile" binds= ["warped"]]
 [connection signal="warp_started" from="PipeIn2" to="SecretUnlocker" method="progress_secret" binds= [1]]

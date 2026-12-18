@@ -60,7 +60,7 @@
 [ext_resource type="AudioStream" uid="uid://bma7o5bk4fy02" path="res://sfx/dr1_voice_hca_us.awb.05115.ogg" id="58_a5lui"]
 [ext_resource type="AudioStream" uid="uid://dgijxmejq20w8" path="res://sfx/dr1_voice_hca_us.awb.05114.ogg" id="59_cn4ne"]
 [ext_resource type="AudioStream" uid="uid://db1po7qs16q2a" path="res://sfx/dr1_voice_hca_us.awb.05113.ogg" id="60_wnxmj"]
-[ext_resource type="Texture2D" uid="uid://cibua3r8id0ca" path="res://gfx/mukuro_checkpoint (by Drakidor and XxGoldMadnessXx).png" id="61_8dpy1"]
+[ext_resource type="Texture2D" uid="uid://cibua3r8id0ca" path="res://gfx/checkpoint_shenanigans/mukuro_checkpoint (by Drakidor and XxGoldMadnessXx).png" id="61_8dpy1"]
 
 [sub_resource type="Curve2D" id="Curve2D_0x2h0"]
 _data = {

@@ -19,7 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://cwc3illfrnkws" path="res://engine/tilesets/castle/gfx/gray_pipe.png" id="16_ewf40"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="17_jtakk"]
 [ext_resource type="PackedScene" uid="uid://b8q8ngpgfgjl5" path="res://engine/objects/bosses/bowser/bowser.tscn" id="19_msrk4"]
-[ext_resource type="AudioStream" uid="uid://bptfba06xgujk" path="res://music/sera/doc-ultr.xm" id="19_shd7d"]
+[ext_resource type="AudioStream" uid="uid://bptfba06xgujk" path="res://music/sera/Dr. Retro - Ultra (H.V.).xm" id="19_shd7d"]
 [ext_resource type="Script" uid="uid://dj1lojmei1a1t" path="res://stages/mario_forever_flash/scripts/bowser_attack_fireball.gd" id="20_tkcoo"]
 [ext_resource type="Script" uid="uid://cuk2r1fe7ae7n" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_random.gd" id="23_32733"]
 [ext_resource type="Script" uid="uid://co2tyasfdab1" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_flame.gd" id="23_shd7d"]

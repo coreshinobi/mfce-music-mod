@@ -40,7 +40,7 @@
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="37_i4fdv"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="38_1msnq"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="40_3e0ui"]
-[ext_resource type="AudioStream" uid="uid://bfj4kr5yuv5am" path="res://music/sera/extremo.mod" id="40_duesj"]
+[ext_resource type="AudioStream" uid="uid://bfj4kr5yuv5am" path="res://music/sera/ham - extremo.mod" id="40_duesj"]
 [ext_resource type="PackedScene" uid="uid://kc2ukyx68s2q" path="res://engine/objects/enemies/podoboo/podoboo_volcano_launcher.tscn" id="41_kvr2j"]
 [ext_resource type="PackedScene" uid="uid://c3xlrqjfbegm6" path="res://stages/mario_forever_flash/objects/paratroopa_green_jumping.tscn" id="43_xrqs2"]
 [ext_resource type="PackedScene" uid="uid://bqjnaf8ggec04" path="res://engine/objects/bumping_blocks/brick/templates/Coin Brick Gray.tscn" id="44_i7prq"]

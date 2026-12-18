@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://bulrrelnyn4fx"
+path="res://.godot/imported/Dippy - MOVE IT!.it-d96726302db186dff29b528f153dc09a.res"
+
+[deps]
+
+source_file="res://music/sera/Dippy - MOVE IT!.it"
+dest_files=["res://.godot/imported/Dippy - MOVE IT!.it-d96726302db186dff29b528f153dc09a.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

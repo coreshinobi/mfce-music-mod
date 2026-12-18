@@ -38,7 +38,7 @@
 [ext_resource type="AudioStream" uid="uid://86b8renp3rhe" path="res://sfx/dr1_voice_hca_us.awb.03743.ogg" id="32_0sfbv"]
 [ext_resource type="Texture2D" uid="uid://bviqja31upt4m" path="res://engine/tilesets/overworld/gfx/green_pipe.png" id="32_jc4sx"]
 [ext_resource type="AudioStream" uid="uid://dxg4mn8htwmsb" path="res://sfx/dr1_voice_hca_us.awb.03744.ogg" id="33_7q7e2"]
-[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/kyoko_checkpoint.png" id="34_mm0km"]
+[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/checkpoint_shenanigans/kyoko_checkpoint.png" id="34_mm0km"]
 
 [sub_resource type="Gradient" id="Gradient_ehahp"]
 colors = PackedColorArray(0, 0.435294, 0.87451, 1, 0.823529, 0.917647, 0.972549, 1)

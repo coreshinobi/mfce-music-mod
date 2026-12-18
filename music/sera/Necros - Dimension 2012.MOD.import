@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://uet0vi3qaqxb"
+path="res://.godot/imported/Necros - Dimension 2012.MOD-3313fc0e47f34874d679236097226566.res"
+
+[deps]
+
+source_file="res://music/sera/Necros - Dimension 2012.MOD"
+dest_files=["res://.godot/imported/Necros - Dimension 2012.MOD-3313fc0e47f34874d679236097226566.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

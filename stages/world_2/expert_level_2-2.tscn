@@ -8,10 +8,11 @@
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="3_nb7ib"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="3_xnnua"]
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="4_ad18a"]
-[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/sera/mus_2.xm" id="4_dths0"]
+[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/sera/Rapture - Summertime.xm" id="4_dths0"]
 [ext_resource type="FontFile" uid="uid://8het0yea87eq" path="res://gfx/fonts/tahomabd.ttf" id="5_ay83c"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_f731h"]
 [ext_resource type="AudioStream" uid="uid://no8rqi6mwk8c" path="res://music/smw-overworld.ogg" id="5_mljo6"]
+[ext_resource type="AudioStream" uid="uid://86jvi3o36lhg" path="res://music/side_b/CoreSHINOBI @ Zetsubounoji - lonewind.mod" id="5_n7v1q"]
 [ext_resource type="TileSet" uid="uid://7ahm7i5kbbn6" path="res://engine/tilesets/underwater/underwater.tres" id="5_potf4"]
 [ext_resource type="Script" uid="uid://ck8etkhldnph8" path="res://stages/world_1/scripts/text_secret_passage.gd" id="6_7mnor"]
 [ext_resource type="PackedScene" uid="uid://0ugpa0ybv34g" path="res://engine/objects/enemies/rotos/roto_center.tscn" id="6_c7i7g"]
@@ -62,6 +63,12 @@
 [ext_resource type="PackedScene" uid="uid://chn8d8bjrm7eu" path="res://engine/objects/fluid/whirlpool.tscn" id="51_iq1b7"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="58_4dsm3"]
 [ext_resource type="Texture2D" uid="uid://bghn6wrlbas7n" path="res://engine/tilesets/overworld/gfx/green_pipe_entering_another.png" id="59_h25sh"]
+[ext_resource type="AudioStream" uid="uid://cok1vwy3v88lv" path="res://sfx/se01b (Explode).wav" id="63_uihe0"]
+[ext_resource type="AudioStream" uid="uid://b80emdst1tlfd" path="res://sfx/se_court_023.en (JP Kellams).wav" id="64_ym84v"]
+[ext_resource type="AudioStream" uid="uid://qi4hgbxo3r4t" path="res://sfx/se_court_013.en (JP Kellams).wav" id="65_8fbdq"]
+[ext_resource type="AudioStream" uid="uid://dongao0p0gydv" path="res://sfx/se_court_012.en (JP Kellams).wav" id="66_1ap14"]
+[ext_resource type="AudioStream" uid="uid://dgspx4ku82fw3" path="res://sfx/se_court_014.en (JP Kellams).wav" id="67_hw8o3"]
+[ext_resource type="Texture2D" uid="uid://dh5qu3j7qc2rj" path="res://gfx/checkpoint_shenanigans/Apollo_Justice.png" id="68_k6xty"]
 
 [sub_resource type="Gradient" id="Gradient_v0cwa"]
 colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 0.835294)
@@ -133,7 +140,7 @@ gradient = SubResource("Gradient_cfp1v")
 height = 16
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_n7v1q"]
+[sub_resource type="Resource" id="Resource_pg1qm"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_fallback_node = ExtResource("3_nb7ib")
@@ -146,7 +153,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_g10ld"]
+[sub_resource type="Resource" id="Resource_dvcdn"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_nodepack = ExtResource("19_mnapb")
@@ -159,9 +166,9 @@ jump_to_scene = "res://stages/world_2/expert_map_2.tscn"
 
 [node name="MusicLoader" type="Node" parent="." unique_id=1362802441]
 script = ExtResource("3_g10ld")
-music_var_2 = Array[Resource]([ExtResource("4_dths0"), ExtResource("5_mljo6")])
+music_var_2 = Array[Resource]([ExtResource("4_dths0"), ExtResource("5_n7v1q")])
 music_var_3 = Array[Resource]([ExtResource("6_hu3h3"), ExtResource("5_mljo6")])
-var_2_volume_db = Array[float]([0.0, 4.0])
+var_2_volume_db = Array[float]([0.0, 7.6])
 var_3_volume_db = Array[float]([0.0, 4.0])
 music = Array[Resource]([ExtResource("7_dths0"), ExtResource("8_n7v1q")])
 volume_db = Array[float]([1.7, 3.5])
@@ -666,7 +673,7 @@ metadata/_edit_lock_ = true
 [node name="QuestionBlockFireFlower" parent="." unique_id=1287956312 instance=ExtResource("42_xee7k")]
 position = Vector2(464, 336)
 disable_mode = 0
-result = SubResource("Resource_n7v1q")
+result = SubResource("Resource_pg1qm")
 
 [node name="CheepBlue" parent="." unique_id=93165486 instance=ExtResource("7_5mgao")]
 position = Vector2(5200, 192)
@@ -955,11 +962,17 @@ script = ExtResource("14_7mnor")
 
 [node name="QuestionBlock" parent="." unique_id=928724188 instance=ExtResource("18_7mnor")]
 position = Vector2(1328, 240)
-result = SubResource("Resource_g10ld")
+result = SubResource("Resource_dvcdn")
 initially_visible_and_solid = false
 
 [node name="Checkpoint" parent="." unique_id=1943319696 instance=ExtResource("58_4dsm3")]
 position = Vector2(4096, 416)
+sound = ExtResource("63_uihe0")
+voice_lines = Array[AudioStream]([ExtResource("64_ym84v"), ExtResource("65_8fbdq"), ExtResource("66_1ap14"), ExtResource("67_hw8o3")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("68_k6xty")
+script = null
 
 [node name="GreenPipeEnteringAnother" type="Sprite2D" parent="." unique_id=962839898]
 position = Vector2(7104, -608)
@@ -977,3 +990,4 @@ texture = ExtResource("59_h25sh")
 [editable path="Path2D/PathFollow2D4"]
 [editable path="Path2D/PathFollow2D12"]
 [editable path="Path2D/PathFollow2D7"]
+[editable path="Checkpoint"]

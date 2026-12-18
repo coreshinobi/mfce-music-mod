@@ -41,7 +41,7 @@
 [ext_resource type="AudioStream" uid="uid://dxg4mn8htwmsb" path="res://sfx/dr1_voice_hca_us.awb.03744.ogg" id="30_ojfqa"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="30_qp4ed"]
 [ext_resource type="Texture2D" uid="uid://vmkr0eaks2fr" path="res://gfx/fancy_graphics/bighill.png" id="31_uor01"]
-[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/kyoko_checkpoint.png" id="31_utba6"]
+[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/checkpoint_shenanigans/kyoko_checkpoint.png" id="31_utba6"]
 [ext_resource type="Texture2D" uid="uid://6bwpp568bmq0" path="res://gfx/fancy_graphics/giant_clouds.png" id="32_5s401"]
 
 [sub_resource type="Gradient" id="Gradient_01f74"]

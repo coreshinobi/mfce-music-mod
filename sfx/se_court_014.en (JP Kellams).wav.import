@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dgspx4ku82fw3"
+path="res://.godot/imported/se_court_014.en (JP Kellams).wav-8ecdeb50a5fe876a81c56291d292701b.sample"
+
+[deps]
+
+source_file="res://sfx/se_court_014.en (JP Kellams).wav"
+dest_files=["res://.godot/imported/se_court_014.en (JP Kellams).wav-8ecdeb50a5fe876a81c56291d292701b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

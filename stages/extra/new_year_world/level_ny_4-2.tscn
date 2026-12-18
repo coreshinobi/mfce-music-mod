@@ -9,7 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://bwiia806yrnyh" path="res://music/newermod/OcularNebula - Stay Inside Me.ogg" id="6_vjldv"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_r22af"]
 [ext_resource type="AudioStream" uid="uid://btu51hvkn2or8" path="res://music/side_b/Danganronpa 3 TEOHPA - This is Mademoiselle.ogg" id="7_slanw"]
-[ext_resource type="AudioStream" uid="uid://b77lg5lt5k3ip" path="res://music/sera/why_dont_you_dance_with_me_cut.xm" id="8_6hidr"]
+[ext_resource type="AudioStream" uid="uid://b77lg5lt5k3ip" path="res://music/sera/NeoTraxx - Why Don't You Dance With Me (Cut).xm" id="8_6hidr"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="9_tppbk"]
 [ext_resource type="Script" uid="uid://ni4fmo2rm5g" path="res://objects/extra_enemies/roto_snowcover/scripts/snow_cover_node.gd" id="10_fimqj"]
 [ext_resource type="Texture2D" uid="uid://bs57b16ok6fv5" path="res://tilesets/icy_ground/snow_night_forest.png" id="11_g06dx"]

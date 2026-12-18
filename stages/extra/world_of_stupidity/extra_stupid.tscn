@@ -45,7 +45,7 @@
 [ext_resource type="AudioStream" uid="uid://c30i7t55v5m4a" path="res://sfx/HS_SE_110.wav" id="40_dvylo"]
 [ext_resource type="PackedScene" uid="uid://b6ulux7lueoko" path="res://objects/human_lab_at_home/genocide_jack_doppelganger/genocide_jack_doppelganger.tscn" id="42_mxyfi"]
 [ext_resource type="AudioStream" uid="uid://ec1enjfwusg8" path="res://objects/chorniy_mario/death_sounds/cs/celestialudenberg.ogg" id="44_lc8n4"]
-[ext_resource type="Texture2D" uid="uid://t7ll2yqnsmbp" path="res://gfx/three for all.png" id="45_02hij"]
+[ext_resource type="Texture2D" uid="uid://t7ll2yqnsmbp" path="res://gfx/checkpoint_shenanigans/three for all.png" id="45_02hij"]
 
 [sub_resource type="FontVariation" id="FontVariation_okntd"]
 base_font = ExtResource("16_jvful")

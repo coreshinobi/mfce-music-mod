@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://byatqplb2s3pv"
+path="res://.godot/imported/SB-Trance - not'a'tric.xm-5dff4f9752d6643c8a8522937d370c4f.res"
+
+[deps]
+
+source_file="res://music/sera/SB-Trance - not'a'tric.xm"
+dest_files=["res://.godot/imported/SB-Trance - not'a'tric.xm-5dff4f9752d6643c8a8522937d370c4f.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

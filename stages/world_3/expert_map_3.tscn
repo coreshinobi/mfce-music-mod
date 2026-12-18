@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_x3py0"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_jkx50"]
 [ext_resource type="AudioStream" uid="uid://de0omfehegx4r" path="res://music/newermod/hoffman - jungle love.mod" id="5_4hiwk"]
-[ext_resource type="AudioStream" uid="uid://dv5f8e4vf3gls" path="res://music/sera/quasian_-_lost_cause.it" id="5_sb130"]
+[ext_resource type="AudioStream" uid="uid://dv5f8e4vf3gls" path="res://music/sera/quasian - lost_cause.it" id="5_sb130"]
 [ext_resource type="Script" uid="uid://cie1fyqus2m6a" path="res://stages/extra/expert_mode/scripts/world_3_map_music_secret.gd" id="5_uwufi"]
 [ext_resource type="AudioStream" uid="uid://dk5tt7utn58g4" path="res://music/newermod/Intec Interact - 89-in-1 Menu Loop.ogg" id="6_w3sr8"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_7vjyj"]

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://b77lg5lt5k3ip"
+path="res://.godot/imported/NeoTraxx - Why Don't You Dance With Me (Cut).xm-0bc60feab348e538ce28012180c37a9b.res"
+
+[deps]
+
+source_file="res://music/sera/NeoTraxx - Why Don't You Dance With Me (Cut).xm"
+dest_files=["res://.godot/imported/NeoTraxx - Why Don't You Dance With Me (Cut).xm-0bc60feab348e538ce28012180c37a9b.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

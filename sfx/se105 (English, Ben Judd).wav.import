@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dyokvswcyijx2"
+path="res://.godot/imported/se105 (English, Ben Judd).wav-bf0a9795b48e75c01c17ba3e2fe7394f.sample"
+
+[deps]
+
+source_file="res://sfx/se105 (English, Ben Judd).wav"
+dest_files=["res://.godot/imported/se105 (English, Ben Judd).wav-bf0a9795b48e75c01c17ba3e2fe7394f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

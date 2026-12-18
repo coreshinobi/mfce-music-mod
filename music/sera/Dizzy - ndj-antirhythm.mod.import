@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://237h8lhqjwgq"
+path="res://.godot/imported/Dizzy - ndj-antirhythm.mod-024585535556131e45b46c79b2bf0d5e.res"
+
+[deps]
+
+source_file="res://music/sera/Dizzy - ndj-antirhythm.mod"
+dest_files=["res://.godot/imported/Dizzy - ndj-antirhythm.mod-024585535556131e45b46c79b2bf0d5e.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

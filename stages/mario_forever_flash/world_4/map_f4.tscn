@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_lklbx"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_d0dkl"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_d26jn"]
-[ext_resource type="AudioStream" uid="uid://daqjjp2pu2qgr" path="res://music/sera/quasian_-_elusive_images.it" id="5_d0dkl"]
+[ext_resource type="AudioStream" uid="uid://daqjjp2pu2qgr" path="res://music/sera/quasian - elusive_images.it" id="5_d0dkl"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="6_pjtnc"]
 [ext_resource type="Texture2D" uid="uid://bquhepyvwi8fc" path="res://stages/mario_forever_flash/gfx/map4.png" id="7_jtlu4"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="8_sl5j0"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cj7lh3h2ovg1v"
+path="res://.godot/imported/Danganronpa - Closing Argument.ogg-676335ed3c134364293ee57bcb38b7e6.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/Danganronpa - Closing Argument.ogg"
+dest_files=["res://.godot/imported/Danganronpa - Closing Argument.ogg-676335ed3c134364293ee57bcb38b7e6.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=76.38
+bpm=0.0
+beat_count=0
+bar_beats=4

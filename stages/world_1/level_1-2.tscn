@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="4_ex788"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_jw6ru"]
 [ext_resource type="AudioStream" uid="uid://c8l43lh2l3ru3" path="res://music/newermod/big daddy - limb the mash up.mod" id="4_uau2n"]
-[ext_resource type="AudioStream" uid="uid://dny7n0gx8dhv2" path="res://music/sera/grovhakkepostej.mod" id="5_76iwb"]
+[ext_resource type="AudioStream" uid="uid://dny7n0gx8dhv2" path="res://music/sera/Rambones - grovhakkepostej.mod" id="5_76iwb"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_trjbf"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_c5oti"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="8_c3v34"]

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://4homkx6n1hxo"
+path="res://.godot/imported/jazz - quit.mod-24358613a720b8b8a170b36b46d9ce6b.res"
+
+[deps]
+
+source_file="res://music/sera/jazz - quit.mod"
+dest_files=["res://.godot/imported/jazz - quit.mod-24358613a720b8b8a170b36b46d9ce6b.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

@@ -45,7 +45,7 @@
 [ext_resource type="PackedScene" uid="uid://8iaacf404in1" path="res://stages/extra/world_of_stupidity/chmurka_debil/stupidity_cloud_super_hidden.tscn" id="38_6p5cv"]
 [ext_resource type="PackedScene" uid="uid://dywfh3t3hg6is" path="res://stages/extra/world_of_stupidity/falling_qblock/falling_qblock.tscn" id="38_tplnh"]
 [ext_resource type="PackedScene" uid="uid://brkhmn6vdf25a" path="res://engine/objects/bumping_blocks/question_block/templates/Poison Mushroom Question Block.tscn" id="39_lng57"]
-[ext_resource type="Texture2D" uid="uid://ds5wdvxjijx20" path="res://gfx/miu_iruma_checkpoint.png" id="39_x1kbe"]
+[ext_resource type="Texture2D" uid="uid://ds5wdvxjijx20" path="res://gfx/checkpoint_shenanigans/miu_iruma_checkpoint.png" id="39_x1kbe"]
 [ext_resource type="PackedScene" uid="uid://chmx1h5asmnqr" path="res://stages/extra/world_of_stupidity/hidden_piranha_head/piranha_head_hidden.tscn" id="39_ydq7m"]
 
 [sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_d6pl4"]

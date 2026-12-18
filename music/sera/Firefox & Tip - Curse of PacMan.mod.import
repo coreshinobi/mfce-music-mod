@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dhadekqhdugsq"
+path="res://.godot/imported/Firefox & Tip - Curse of PacMan.mod-a5d30a13bd802a13f124cb84b1c8de4b.res"
+
+[deps]
+
+source_file="res://music/sera/Firefox & Tip - Curse of PacMan.mod"
+dest_files=["res://.godot/imported/Firefox & Tip - Curse of PacMan.mod-a5d30a13bd802a13f124cb84b1c8de4b.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

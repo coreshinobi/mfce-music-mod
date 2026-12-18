@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cjqm3w6kbr4f6"
+path="res://.godot/imported/pirat - house is mine.mod-71cc604957faef7a039268bb4d964431.res"
+
+[deps]
+
+source_file="res://music/side_b/pirat - house is mine.mod"
+dest_files=["res://.godot/imported/pirat - house is mine.mod-71cc604957faef7a039268bb4d964431.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

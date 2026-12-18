@@ -9,12 +9,13 @@
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="3_bbgpc"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="3_inatc"]
 [ext_resource type="Script" uid="uid://bvmuncyek1tsx" path="res://stages/extra/expert_mode/scripts/bowser_advance_checker.gd" id="3_ltjmr"]
-[ext_resource type="AudioStream" uid="uid://dm1ej20aykh3p" path="res://music/sera/goackery_.mod" id="4_3yrav"]
-[ext_resource type="AudioStream" uid="uid://d313yqys5yxof" path="res://music/sera/deathjester_-_entity.mod" id="4_71n1w"]
+[ext_resource type="AudioStream" uid="uid://dm1ej20aykh3p" path="res://music/sera/toal nkor - goackery !.mod" id="4_3yrav"]
+[ext_resource type="AudioStream" uid="uid://d313yqys5yxof" path="res://music/sera/deathjester - entity.mod" id="4_71n1w"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="4_jeef1"]
 [ext_resource type="AudioStream" uid="uid://wt5v0eqxjvbm" path="res://music/newermod/Danganronpa V3 - V3 Argument -Panic-.ogg" id="5_1epgr"]
+[ext_resource type="AudioStream" uid="uid://bihhk83j8xwol" path="res://music/side_b/pink - dove part 2.mod" id="5_7i2ly"]
 [ext_resource type="TileSet" uid="uid://co4kwf1fb2y5i" path="res://tilesets/castle/castle_tileset.tres" id="5_34pn1"]
-[ext_resource type="AudioStream" uid="uid://0mq6vuf8h6t1" path="res://music/sera/masp.mod" id="5_jgdip"]
+[ext_resource type="AudioStream" uid="uid://0mq6vuf8h6t1" path="res://music/sera/laxical - masp.mod" id="5_jgdip"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="5_jxdww"]
 [ext_resource type="PackedScene" uid="uid://oe7i3cief0g" path="res://engine/objects/enemies/_dead/enemy_killed.tscn" id="6_4oddl"]
 [ext_resource type="PackedScene" uid="uid://c58i0gaq0il4o" path="res://engine/objects/enemies/spinies/spiny_red.tscn" id="6_83w51"]
@@ -46,10 +47,15 @@
 [ext_resource type="PackedScene" uid="uid://byfm436d1p7j8" path="res://engine/objects/platform/platform_path_gray.tscn" id="22_bu7el"]
 [ext_resource type="Texture2D" uid="uid://mp4id2ldm8ef" path="res://gfx/humanlab_house/clone_car.png" id="23_yxt8h"]
 [ext_resource type="Texture2D" uid="uid://fpk3edsind4g" path="res://gfx/humanlab_house/explod3.png" id="24_e54ir"]
+[ext_resource type="AudioStream" uid="uid://c30i7t55v5m4a" path="res://sfx/HS_SE_110.wav" id="25_hh2g6"]
 [ext_resource type="Texture2D" uid="uid://cmhplsu5ol8q" path="res://gfx/texts/wordart.png" id="25_ptyjo"]
 [ext_resource type="Script" uid="uid://c245k36x0shwv" path="res://stages/extra/expert_mode/scripts/bowser_flame_generator.gd" id="26_5k7ds"]
+[ext_resource type="AudioStream" uid="uid://cnsf4kb2f8nuo" path="res://sfx/seikokimura_01.ogg" id="26_m5ysx"]
 [ext_resource type="PackedScene" uid="uid://8a7nemgi0b6q" path="res://engine/objects/powerups/beetroot/beetroot.tscn" id="27_2pqm0"]
+[ext_resource type="AudioStream" uid="uid://ble1k7fau0tqm" path="res://sfx/seikokimura_02.ogg" id="27_4jr00"]
 [ext_resource type="Resource" uid="uid://bhj2oucfcluw6" path="res://engine/objects/bosses/bowser/attacks/prefabs/flame.tres" id="27_8lytr"]
+[ext_resource type="AudioStream" uid="uid://cugn8na00jy4s" path="res://sfx/seikokimura_03.ogg" id="28_2pqm0"]
+[ext_resource type="Texture2D" uid="uid://0t5tluustd7f" path="res://gfx/checkpoint_shenanigans/seiko_kimura_checkpoint (by bastart13).png" id="29_ltw2a"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="30_ltw2a"]
 [ext_resource type="Texture2D" uid="uid://b4bidw2kq5wd" path="res://tilesets/castle/gfx/gray_platform_bg.png" id="31_mx3gb"]
 [ext_resource type="Material" uid="uid://bqbnhvliq3s32" path="res://engine/shaders/add_unshaded_effect.tres" id="36_fngym"]
@@ -77,13 +83,13 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_jgdip"]
+[sub_resource type="Resource" id="Resource_mx3gb"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_71n1w"]
+[sub_resource type="Resource" id="Resource_fngym"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
@@ -101,13 +107,13 @@ creation_fallback_node = ExtResource("2_3fdkw")
 creation_nodepack = ExtResource("3_bbgpc")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_7i2ly"]
+[sub_resource type="Resource" id="Resource_kfmu2"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_gqhaf"]
+[sub_resource type="Resource" id="Resource_fni5p"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("10_34pn1")
@@ -525,8 +531,11 @@ completion_center_on_player_after_transition = true
 [node name="MusicLoader" type="Node" parent="." unique_id=670252914]
 script = ExtResource("3_1epgr")
 music_var_2 = Array[Resource]([ExtResource("4_71n1w")])
+music_var_3 = Array[Resource]([ExtResource("5_7i2ly")])
+var_3_volume_db = Array[float]([2.1])
 boss_music_var_2 = ExtResource("4_3yrav")
 boss_music_var_3 = ExtResource("5_jgdip")
+boss_music_volume_db = Array[float]([0.0, 2.1, 2.5])
 music = Array[Resource]([ExtResource("5_1epgr")])
 
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=1598836614 instance=ExtResource("2_tj7dm")]
@@ -615,6 +624,12 @@ follow_viewport_enabled = true
 
 [node name="Checkpoint" parent="." unique_id=527661622 instance=ExtResource("19_hh2g6")]
 position = Vector2(5424, 352)
+sound = ExtResource("25_hh2g6")
+voice_lines = Array[AudioStream]([ExtResource("26_m5ysx"), ExtResource("27_4jr00"), ExtResource("28_2pqm0")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("29_ltw2a")
+script = null
 
 [node name="Brick3" parent="." unique_id=1796487765 instance=ExtResource("20_m5ysx")]
 position = Vector2(-48, 16)
@@ -723,11 +738,11 @@ position = Vector2(5200, 304)
 
 [node name="QuestionBlock14" parent="." unique_id=2127377926 instance=ExtResource("9_a3v0t")]
 position = Vector2(3280, 176)
-result = SubResource("Resource_jgdip")
+result = SubResource("Resource_mx3gb")
 
 [node name="QuestionBlock15" parent="." unique_id=1683432457 instance=ExtResource("9_a3v0t")]
 position = Vector2(3248, 176)
-result = SubResource("Resource_71n1w")
+result = SubResource("Resource_fngym")
 
 [node name="QuestionBlock16" parent="." unique_id=400085170 instance=ExtResource("9_a3v0t")]
 position = Vector2(7888, 144)
@@ -741,12 +756,12 @@ initially_visible_and_solid = false
 
 [node name="QuestionBlock17" parent="." unique_id=766742025 instance=ExtResource("9_a3v0t")]
 position = Vector2(496, 176)
-result = SubResource("Resource_7i2ly")
+result = SubResource("Resource_kfmu2")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="." unique_id=757671819 instance=ExtResource("9_a3v0t")]
 position = Vector2(272, 176)
-result = SubResource("Resource_gqhaf")
+result = SubResource("Resource_fni5p")
 initially_visible_and_solid = false
 
 [node name="Bowser2" parent="." unique_id=622524411 instance=ExtResource("7_n6wm8")]
@@ -1371,3 +1386,5 @@ shape = SubResource("RectangleShape2D_71n1w")
 [connection signal="timeout" from="Marker2D/Timer" to="Marker2D" method="_on_timer_timeout"]
 [connection signal="player_enter" from="Area2D" to="PlayerCamera2D" method="toggle_retro_scroll" binds= [true]]
 [connection signal="player_enter" from="Area2D2" to="PlayerCamera2D" method="toggle_retro_scroll" binds= [false]]
+
+[editable path="Checkpoint"]

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://b2ng2qsxttw7k"
+path="res://.godot/imported/kyze - 404.xm-e67fddae8ec1ba326bf005fdccfee823.res"
+
+[deps]
+
+source_file="res://music/sera/kyze - 404.xm"
+dest_files=["res://.godot/imported/kyze - 404.xm-e67fddae8ec1ba326bf005fdccfee823.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

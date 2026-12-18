@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://0mq6vuf8h6t1"
+path="res://.godot/imported/laxical - masp.mod-e78c875f3e777978bd2e5647fb4ad145.res"
+
+[deps]
+
+source_file="res://music/sera/laxical - masp.mod"
+dest_files=["res://.godot/imported/laxical - masp.mod-e78c875f3e777978bd2e5647fb4ad145.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

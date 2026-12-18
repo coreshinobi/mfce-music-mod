@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dgxmryoj2t2sp"
+path="res://.godot/imported/revisq - cosmos for ia.mod-57c3b51a3dfd7572e56c0f5426627098.res"
+
+[deps]
+
+source_file="res://music/side_b/revisq - cosmos for ia.mod"
+dest_files=["res://.godot/imported/revisq - cosmos for ia.mod-57c3b51a3dfd7572e56c0f5426627098.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

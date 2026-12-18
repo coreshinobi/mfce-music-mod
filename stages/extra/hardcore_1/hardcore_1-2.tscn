@@ -43,7 +43,7 @@
 [ext_resource type="PackedScene" uid="uid://dfm7d4qtja67b" path="res://engine/objects/core/finish_line/finish_line.tscn" id="33_cw7jw"]
 [ext_resource type="AudioStream" uid="uid://86b8renp3rhe" path="res://sfx/dr1_voice_hca_us.awb.03743.ogg" id="34_dwpue"]
 [ext_resource type="AudioStream" uid="uid://dxg4mn8htwmsb" path="res://sfx/dr1_voice_hca_us.awb.03744.ogg" id="35_yo4d2"]
-[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/kyoko_checkpoint.png" id="37_dwpue"]
+[ext_resource type="Texture2D" uid="uid://d2lq6uy7uobd7" path="res://gfx/checkpoint_shenanigans/kyoko_checkpoint.png" id="37_dwpue"]
 [ext_resource type="Texture2D" uid="uid://dii887xxrfhqi" path="res://gfx/fancy_graphics/cloud_light_effect.png" id="38_hw31p"]
 
 [sub_resource type="Gradient" id="Gradient_ah4ih"]

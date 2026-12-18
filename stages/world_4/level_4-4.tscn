@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_wr4k5"]
 [ext_resource type="AudioStream" uid="uid://bym2ya3o210cd" path="res://music/side_a/Alien Soldier - From Objector.ogg" id="4_d4tly"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_kckq7"]
+[ext_resource type="AudioStream" uid="uid://bs1lo66kjsgky" path="res://music/side_b/dune - you am i you am the robot.s3m" id="4_m1qap"]
 [ext_resource type="AudioStream" uid="uid://b0lybjcoutm4b" path="res://music/newermod/Intense - Only You (Peshay Pitch).ogg" id="4_oerp6"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="5_d4tly"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="6_a37vx"]
@@ -47,12 +48,6 @@
 [ext_resource type="Texture2D" uid="uid://b4wbjvprni38v" path="res://engine/objects/enemies/lakitus/textures/lakitu.png" id="39_778tp"]
 [ext_resource type="Texture2D" uid="uid://djeepjjheqxl" path="res://engine/tilesets/castle/gfx/castle_tileset.png" id="39_t11cp"]
 [ext_resource type="PackedScene" uid="uid://d13yixatuidg5" path="res://stages/world_1/objects/1-4_castle_brick_alt.tscn" id="40_hta36"]
-
-[sub_resource type="Resource" id="Resource_m1qap"]
-resource_local_to_scene = true
-script = ExtResource("15_0e7j6")
-creation_nodepack = ExtResource("14_sv1vb")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_t0omq"]
 resource_local_to_scene = true
@@ -127,6 +122,12 @@ creation_nodepack = ExtResource("14_sv1vb")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_4n3tb"]
+resource_local_to_scene = true
+script = ExtResource("15_0e7j6")
+creation_nodepack = ExtResource("14_sv1vb")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_lpoqc"]
 resource_local_to_scene = true
 script = ExtResource("15_0e7j6")
 creation_nodepack = ExtResource("14_sv1vb")
@@ -302,6 +303,8 @@ completion_center_on_player_after_transition = true
 [node name="MusicLoader" type="Node" parent="." unique_id=945544113]
 script = ExtResource("3_wr4k5")
 music_var_1 = Array[Resource]([ExtResource("3_oerp6")])
+music_var_2 = Array[Resource]([ExtResource("4_m1qap")])
+var_2_volume_db = Array[float]([5.6])
 boss_music_var_1 = ExtResource("4_d4tly")
 music = Array[Resource]([ExtResource("4_oerp6")])
 
@@ -356,59 +359,59 @@ horizontal_alignment = 1
 
 [node name="QuestionBlock9" parent="." unique_id=2069390576 instance=ExtResource("11_hyjrc")]
 position = Vector2(752, 112)
-result = SubResource("Resource_m1qap")
+result = SubResource("Resource_t0omq")
 
 [node name="QuestionBlock12" parent="." unique_id=1470269482 instance=ExtResource("11_hyjrc")]
 position = Vector2(3024, 80)
-result = SubResource("Resource_t0omq")
+result = SubResource("Resource_rhj3v")
 
 [node name="QuestionBlock13" parent="." unique_id=772972285 instance=ExtResource("11_hyjrc")]
 position = Vector2(3056, 80)
-result = SubResource("Resource_rhj3v")
+result = SubResource("Resource_7kv61")
 
 [node name="QuestionBlock14" parent="." unique_id=451588596 instance=ExtResource("11_hyjrc")]
 position = Vector2(3088, 80)
-result = SubResource("Resource_7kv61")
+result = SubResource("Resource_m6ofc")
 
 [node name="QuestionBlock15" parent="." unique_id=1509544516 instance=ExtResource("11_hyjrc")]
 position = Vector2(3120, 80)
-result = SubResource("Resource_m6ofc")
+result = SubResource("Resource_ioxkn")
 
 [node name="QuestionBlock16" parent="." unique_id=1310591406 instance=ExtResource("11_hyjrc")]
 position = Vector2(3152, 80)
-result = SubResource("Resource_ioxkn")
+result = SubResource("Resource_j4kpx")
 
 [node name="QuestionBlock17" parent="." unique_id=99592085 instance=ExtResource("11_hyjrc")]
 position = Vector2(3248, 80)
-result = SubResource("Resource_j4kpx")
+result = SubResource("Resource_2dd0j")
 
 [node name="QuestionBlock18" parent="." unique_id=847515173 instance=ExtResource("11_hyjrc")]
 position = Vector2(3408, 176)
-result = SubResource("Resource_2dd0j")
+result = SubResource("Resource_fojp8")
 
 [node name="QuestionBlock19" parent="." unique_id=1867726466 instance=ExtResource("11_hyjrc")]
 position = Vector2(3440, 176)
-result = SubResource("Resource_fojp8")
+result = SubResource("Resource_hlk33")
 
 [node name="QuestionBlock20" parent="." unique_id=619424306 instance=ExtResource("11_hyjrc")]
 position = Vector2(3472, 176)
-result = SubResource("Resource_hlk33")
+result = SubResource("Resource_cehr6")
 
 [node name="QuestionBlock21" parent="." unique_id=661289400 instance=ExtResource("11_hyjrc")]
 position = Vector2(3504, 176)
-result = SubResource("Resource_cehr6")
+result = SubResource("Resource_sgfj5")
 
 [node name="QuestionBlock22" parent="." unique_id=1538480670 instance=ExtResource("11_hyjrc")]
 position = Vector2(3536, 176)
-result = SubResource("Resource_sgfj5")
+result = SubResource("Resource_y4uek")
 
 [node name="QuestionBlock24" parent="." unique_id=1995114397 instance=ExtResource("11_hyjrc")]
 position = Vector2(7408, 240)
-result = SubResource("Resource_y4uek")
+result = SubResource("Resource_4n3tb")
 
 [node name="QuestionBlock25" parent="." unique_id=837876421 instance=ExtResource("11_hyjrc")]
 position = Vector2(7440, 240)
-result = SubResource("Resource_4n3tb")
+result = SubResource("Resource_lpoqc")
 
 [node name="QuestionBlock23" parent="." unique_id=41066667 instance=ExtResource("11_hyjrc")]
 position = Vector2(5008, 240)

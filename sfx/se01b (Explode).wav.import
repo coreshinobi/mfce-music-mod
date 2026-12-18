@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cok1vwy3v88lv"
+path="res://.godot/imported/se01b (Explode).wav-3b17876d7bc611eb0faa8c7426d3dcca.sample"
+
+[deps]
+
+source_file="res://sfx/se01b (Explode).wav"
+dest_files=["res://.godot/imported/se01b (Explode).wav-3b17876d7bc611eb0faa8c7426d3dcca.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

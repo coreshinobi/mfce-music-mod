@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dny7n0gx8dhv2"
+path="res://.godot/imported/Rambones - grovhakkepostej.mod-f3e3912caca9c10d1ced3599bf9241ff.res"
+
+[deps]
+
+source_file="res://music/sera/Rambones - grovhakkepostej.mod"
+dest_files=["res://.godot/imported/Rambones - grovhakkepostej.mod-f3e3912caca9c10d1ced3599bf9241ff.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

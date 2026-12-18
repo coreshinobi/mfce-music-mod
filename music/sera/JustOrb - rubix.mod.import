@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cbepsvwo2n1bj"
+path="res://.godot/imported/JustOrb - rubix.mod-c5916fec01b935e8eca7834f8d3d46cb.res"
+
+[deps]
+
+source_file="res://music/sera/JustOrb - rubix.mod"
+dest_files=["res://.godot/imported/JustOrb - rubix.mod-c5916fec01b935e8eca7834f8d3d46cb.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

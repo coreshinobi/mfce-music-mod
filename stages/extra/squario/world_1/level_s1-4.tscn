@@ -40,7 +40,7 @@
 [ext_resource type="PackedScene" uid="uid://b8q8ngpgfgjl5" path="res://engine/objects/bosses/bowser/bowser.tscn" id="39_cbup5"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="40_j8sma"]
 [ext_resource type="PackedScene" uid="uid://b88ks57c23lyq" path="res://engine/objects/effects/bubble/lava_bubbles.tscn" id="41_ckecq"]
-[ext_resource type="AudioStream" uid="uid://bfj4kr5yuv5am" path="res://music/sera/extremo.mod" id="41_p0fiw"]
+[ext_resource type="AudioStream" uid="uid://bfj4kr5yuv5am" path="res://music/sera/ham - extremo.mod" id="41_p0fiw"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="41_uocd4"]
 [ext_resource type="PackedScene" uid="uid://ddwxc43m3q1c6" path="res://engine/objects/core/checkpoint/checkpoint.tscn" id="43_bw1ve"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="44_q8k85"]
@@ -79,13 +79,13 @@ creation_fallback_node = ExtResource("25_nsfxj")
 creation_nodepack = ExtResource("26_17b8f")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_diphs"]
+[sub_resource type="Resource" id="Resource_p0fiw"]
 resource_local_to_scene = true
 script = ExtResource("27_eb53c")
 creation_nodepack = ExtResource("14_v6ndq")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_jbkjn"]
+[sub_resource type="Resource" id="Resource_q8k85"]
 resource_local_to_scene = true
 script = ExtResource("27_eb53c")
 creation_nodepack = ExtResource("14_v6ndq")
@@ -630,11 +630,11 @@ position = Vector2(1712, 208)
 
 [node name="QuestionBlock" parent="." unique_id=360691192 instance=ExtResource("24_lw152")]
 position = Vector2(592, 208)
-result = SubResource("Resource_diphs")
+result = SubResource("Resource_p0fiw")
 
 [node name="QuestionBlock5" parent="." unique_id=843732663 instance=ExtResource("24_lw152")]
 position = Vector2(1168, 240)
-result = SubResource("Resource_jbkjn")
+result = SubResource("Resource_q8k85")
 
 [node name="QuestionBlock23" parent="." unique_id=603569180 instance=ExtResource("24_lw152")]
 position = Vector2(5456, 112)

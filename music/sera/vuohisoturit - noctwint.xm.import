@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cmovqbv8ib07o"
+path="res://.godot/imported/vuohisoturit - noctwint.xm-54c3fa5e4772a0ce42f5a09a93b8d224.res"
+
+[deps]
+
+source_file="res://music/sera/vuohisoturit - noctwint.xm"
+dest_files=["res://.godot/imported/vuohisoturit - noctwint.xm-54c3fa5e4772a0ce42f5a09a93b8d224.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false
