@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="3_bbgpc"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="3_inatc"]
 [ext_resource type="Script" uid="uid://bvmuncyek1tsx" path="res://stages/extra/expert_mode/scripts/bowser_advance_checker.gd" id="3_ltjmr"]
-[ext_resource type="AudioStream" uid="uid://dm1ej20aykh3p" path="res://music/sera/toal nkor - goackery !.mod" id="4_3yrav"]
+[ext_resource type="AudioStream" uid="uid://dm1ej20aykh3p" path="res://music/side_b/toal nkor - goackery !.mod" id="4_3yrav"]
 [ext_resource type="AudioStream" uid="uid://d313yqys5yxof" path="res://music/sera/deathjester - entity.mod" id="4_71n1w"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="4_jeef1"]
 [ext_resource type="AudioStream" uid="uid://wt5v0eqxjvbm" path="res://music/newermod/Danganronpa V3 - V3 Argument -Panic-.ogg" id="5_1epgr"]
@@ -83,13 +83,13 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_mx3gb"]
+[sub_resource type="Resource" id="Resource_hh2g6"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_fngym"]
+[sub_resource type="Resource" id="Resource_m5ysx"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
@@ -107,13 +107,13 @@ creation_fallback_node = ExtResource("2_3fdkw")
 creation_nodepack = ExtResource("3_bbgpc")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_kfmu2"]
+[sub_resource type="Resource" id="Resource_4jr00"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("5_jxdww")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_fni5p"]
+[sub_resource type="Resource" id="Resource_2pqm0"]
 resource_local_to_scene = true
 script = ExtResource("4_jeef1")
 creation_nodepack = ExtResource("10_34pn1")
@@ -738,11 +738,11 @@ position = Vector2(5200, 304)
 
 [node name="QuestionBlock14" parent="." unique_id=2127377926 instance=ExtResource("9_a3v0t")]
 position = Vector2(3280, 176)
-result = SubResource("Resource_mx3gb")
+result = SubResource("Resource_hh2g6")
 
 [node name="QuestionBlock15" parent="." unique_id=1683432457 instance=ExtResource("9_a3v0t")]
 position = Vector2(3248, 176)
-result = SubResource("Resource_fngym")
+result = SubResource("Resource_m5ysx")
 
 [node name="QuestionBlock16" parent="." unique_id=400085170 instance=ExtResource("9_a3v0t")]
 position = Vector2(7888, 144)
@@ -756,12 +756,12 @@ initially_visible_and_solid = false
 
 [node name="QuestionBlock17" parent="." unique_id=766742025 instance=ExtResource("9_a3v0t")]
 position = Vector2(496, 176)
-result = SubResource("Resource_kfmu2")
+result = SubResource("Resource_4jr00")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="." unique_id=757671819 instance=ExtResource("9_a3v0t")]
 position = Vector2(272, 176)
-result = SubResource("Resource_fni5p")
+result = SubResource("Resource_2pqm0")
 initially_visible_and_solid = false
 
 [node name="Bowser2" parent="." unique_id=622524411 instance=ExtResource("7_n6wm8")]

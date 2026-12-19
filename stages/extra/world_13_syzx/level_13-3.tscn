@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="5_d1gie"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_smnd8"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_v5vmp"]
-[ext_resource type="AudioStream" uid="uid://ckya226ak17ks" path="res://music/newermod/DM DOKURO @ Terraria Calamity Mod - Old Duke.ogg" id="6_645im"]
+[ext_resource type="AudioStream" uid="uid://ckya226ak17ks" path="res://music/newermod/DM DOKURO @ Terraria Calamity Mod - Toxic Wisdom.ogg" id="6_645im"]
 [ext_resource type="AudioStream" uid="uid://c0ap1u3l7vttd" path="res://music/newermod/Toby Fox, Spy Trolling - Spawn (1990’s arrangement).ogg" id="6_vkbpu"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_645im"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_33wpv"]

@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://cao6pl54iqq3g"
+path="res://.godot/imported/Selina - Bowser (1994 Ver.) - Yoshi's Island (Fantrack).it-179d345bfa8b248353575cf253eb4c8f.res"
+
+[deps]
+
+source_file="res://music/side_b/Selina - Bowser (1994 Ver.) - Yoshi's Island (Fantrack).it"
+dest_files=["res://.godot/imported/Selina - Bowser (1994 Ver.) - Yoshi's Island (Fantrack).it-179d345bfa8b248353575cf253eb4c8f.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

@@ -44,7 +44,7 @@ height = 480
 fill_from = Vector2(1, 0)
 fill_to = Vector2(1, 1)
 
-[sub_resource type="Resource" id="Resource_7xp8d"]
+[sub_resource type="Resource" id="Resource_irnp4"]
 resource_local_to_scene = true
 script = ExtResource("19_u3e7d")
 creation_nodepack = ExtResource("18_3ulbo")
@@ -183,7 +183,7 @@ metadata/_edit_pinned_properties_ = [&"medium", &"minimum", &"maximum"]
 
 [node name="QuestionBlockLife" parent="." unique_id=1511535961 instance=ExtResource("17_ub02r")]
 position = Vector2(6640, 208)
-result = SubResource("Resource_7xp8d")
+result = SubResource("Resource_irnp4")
 initially_visible_and_solid = false
 exists_once = true
 

@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="6_ad0sw"]
 [ext_resource type="AudioStream" uid="uid://dyfs81bqjx2tf" path="res://music/newermod/Tom & Jerry (4Hero) - Nine Lives (Mind Out Tube Mice).ogg" id="6_r7mmn"]
 [ext_resource type="AudioStream" uid="uid://kue24jrggoeq" path="res://music/side_a/Sailor Moon (PC Engine CD) - Track 18.ogg" id="6_tglf0"]
-[ext_resource type="AudioStream" uid="uid://b534mhq14o2k1" path="res://music/sera/revisq- insider1 tune1.mod" id="7_mqn4d"]
+[ext_resource type="AudioStream" uid="uid://b534mhq14o2k1" path="res://music/side_b/revisq- insider1 tune1.mod" id="7_mqn4d"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_stial"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_tglf0"]
 [ext_resource type="Texture2D" uid="uid://jyw17rjqnji" path="res://engine/tilesets/starland/gfx/starland_ground.png" id="8_euidw"]

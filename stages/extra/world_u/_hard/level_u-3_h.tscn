@@ -107,13 +107,13 @@ gradient = SubResource("Gradient_cfxbo")
 height = 18
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_r7umn"]
+[sub_resource type="Resource" id="Resource_44dvk"]
 resource_local_to_scene = true
 script = ExtResource("27_743m8")
 creation_nodepack = ExtResource("26_0su00")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_k250h"]
+[sub_resource type="Resource" id="Resource_6gpou"]
 resource_local_to_scene = true
 script = ExtResource("27_743m8")
 creation_fallback_node = ExtResource("28_2mx6d")
@@ -1540,11 +1540,11 @@ position = Vector2(592, 112)
 
 [node name="QuestionBlock" parent="." unique_id=1343117640 instance=ExtResource("25_2ri8s")]
 position = Vector2(592, 304)
-result = SubResource("Resource_r7umn")
+result = SubResource("Resource_44dvk")
 
 [node name="QuestionBlock2" parent="." unique_id=899925071 instance=ExtResource("25_2ri8s")]
 position = Vector2(4240, 176)
-result = SubResource("Resource_k250h")
+result = SubResource("Resource_6gpou")
 
 [node name="CheepBlue" parent="." unique_id=162070024 instance=ExtResource("30_hgjd0")]
 position = Vector2(976, 336)

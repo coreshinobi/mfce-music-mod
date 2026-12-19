@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="3_nb7ib"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="3_xnnua"]
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="4_ad18a"]
-[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/sera/Rapture - Summertime.xm" id="4_dths0"]
+[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/Rapture - Summertime.xm" id="4_dths0"]
 [ext_resource type="FontFile" uid="uid://8het0yea87eq" path="res://gfx/fonts/tahomabd.ttf" id="5_ay83c"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_f731h"]
 [ext_resource type="AudioStream" uid="uid://no8rqi6mwk8c" path="res://music/smw-overworld.ogg" id="5_mljo6"]
@@ -140,7 +140,7 @@ gradient = SubResource("Gradient_cfp1v")
 height = 16
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_pg1qm"]
+[sub_resource type="Resource" id="Resource_uihe0"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_fallback_node = ExtResource("3_nb7ib")
@@ -153,7 +153,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_dvcdn"]
+[sub_resource type="Resource" id="Resource_ym84v"]
 resource_local_to_scene = true
 script = ExtResource("5_f731h")
 creation_nodepack = ExtResource("19_mnapb")
@@ -673,7 +673,7 @@ metadata/_edit_lock_ = true
 [node name="QuestionBlockFireFlower" parent="." unique_id=1287956312 instance=ExtResource("42_xee7k")]
 position = Vector2(464, 336)
 disable_mode = 0
-result = SubResource("Resource_pg1qm")
+result = SubResource("Resource_uihe0")
 
 [node name="CheepBlue" parent="." unique_id=93165486 instance=ExtResource("7_5mgao")]
 position = Vector2(5200, 192)
@@ -962,7 +962,7 @@ script = ExtResource("14_7mnor")
 
 [node name="QuestionBlock" parent="." unique_id=928724188 instance=ExtResource("18_7mnor")]
 position = Vector2(1328, 240)
-result = SubResource("Resource_dvcdn")
+result = SubResource("Resource_ym84v")
 initially_visible_and_solid = false
 
 [node name="Checkpoint" parent="." unique_id=1943319696 instance=ExtResource("58_4dsm3")]

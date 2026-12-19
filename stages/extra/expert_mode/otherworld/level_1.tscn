@@ -9,7 +9,7 @@
 [ext_resource type="TileSet" uid="uid://7ahm7i5kbbn6" path="res://engine/tilesets/underwater/underwater.tres" id="4_chph8"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="4_ntdn8"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="4_q8yqm"]
-[ext_resource type="AudioStream" uid="uid://byatqplb2s3pv" path="res://music/sera/SB-Trance - not'a'tric.xm" id="4_s3y8q"]
+[ext_resource type="AudioStream" uid="uid://byatqplb2s3pv" path="res://music/side_b/SB-Trance - not'a'tric.xm" id="4_s3y8q"]
 [ext_resource type="PackedScene" uid="uid://d3x5itop6w8qu" path="res://engine/objects/powerups/poisonous_mushroom/poisonous_mushroom.tscn" id="5_5wm8q"]
 [ext_resource type="AudioStream" uid="uid://b8mk7qrq6jnji" path="res://music/newermod/Bandurin and Vashukov - Chastushki (Instrumental).ogg" id="5_0325p"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="5_lr2rq"]

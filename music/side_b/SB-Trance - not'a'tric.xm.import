@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://byatqplb2s3pv"
-path="res://.godot/imported/SB-Trance - not'a'tric.xm-5dff4f9752d6643c8a8522937d370c4f.res"
+path="res://.godot/imported/SB-Trance - not'a'tric.xm-76ab8ed384456e0c75206c804a6abedc.res"
 
 [deps]
 
-source_file="res://music/sera/SB-Trance - not'a'tric.xm"
-dest_files=["res://.godot/imported/SB-Trance - not'a'tric.xm-5dff4f9752d6643c8a8522937d370c4f.res"]
+source_file="res://music/side_b/SB-Trance - not'a'tric.xm"
+dest_files=["res://.godot/imported/SB-Trance - not'a'tric.xm-76ab8ed384456e0c75206c804a6abedc.res"]
 
 [params]
 
