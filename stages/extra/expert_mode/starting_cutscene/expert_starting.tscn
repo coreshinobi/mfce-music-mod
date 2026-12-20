@@ -63,6 +63,7 @@
 [ext_resource type="Texture2D" uid="uid://ehrk7tmgv47w" path="res://engine/objects/enemies/piranha_plants/textures/piranha_green.png" id="59_xjoa7"]
 [ext_resource type="PackedScene" uid="uid://dgcgfl28trox0" path="res://engine/objects/springboard/springboard.tscn" id="61_x5otd"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="62_xjoa7"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="64_furqn"]
 
 [sub_resource type="Gradient" id="Gradient_x532m"]
 colors = PackedColorArray(0.231373, 0.482353, 0.639216, 1, 0.94902, 0.992157, 0.988235, 1)
@@ -1022,7 +1023,6 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("5_x4acr")])
 play_immediately = false
 stop_all_music_on_start = false
@@ -1890,3 +1890,5 @@ region_rect = Rect2(0, 32, 64, 32)
 [node name="Player" parent="." unique_id=169935397 instance=ExtResource("62_xjoa7")]
 position = Vector2(686, -236)
 gravity_scale = 0.0
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("64_furqn")]

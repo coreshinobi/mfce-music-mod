@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfmdmq4biyg04"
+path="res://.godot/imported/Toby Fox - Power of NEO (SiIvagunner).ogg-b9af467b3f92721c16376cf523b933fa.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Toby Fox - Power of NEO (SiIvagunner).ogg"
+dest_files=["res://.godot/imported/Toby Fox - Power of NEO (SiIvagunner).ogg-b9af467b3f92721c16376cf523b933fa.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

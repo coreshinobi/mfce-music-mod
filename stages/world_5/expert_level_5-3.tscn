@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dh7ob1sbo8lx7" path="res://engine/scripts/classes/level/level.gd" id="1_35dj5"]
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_3yuwx"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_n31uq"]
-[ext_resource type="AudioStream" uid="uid://dsue8wfpkrn1l" path="res://music/newermod/Toby Fox - Rouxls Kaard.ogg" id="4_j1bi5"]
+[ext_resource type="AudioStream" uid="uid://dsue8wfpkrn1l" path="res://music/side_b/Toby Fox - Rouxls Kaard.ogg" id="4_j1bi5"]
 [ext_resource type="AudioStream" uid="uid://cybf8qmrysnit" path="res://music/newermod/ADSRe - Time for a Killing (Amiga Remix).ogg" id="4_x8u40"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_0vlu5"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_onr37"]
@@ -55,7 +55,7 @@
 [ext_resource type="Texture2D" uid="uid://dii887xxrfhqi" path="res://gfx/fancy_graphics/cloud_light_effect.png" id="46_x8u40"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="48_ei4jt"]
 [ext_resource type="PackedScene" uid="uid://bq45lxt7bqoma" path="res://engine/objects/bosses/bowser/bowser_edge.tscn" id="49_j1bi5"]
-[ext_resource type="AudioStream" uid="uid://dfmdmq4biyg04" path="res://music/newermod/Toby Fox - Power of NEO (SiIvagunner).ogg" id="55_1korq"]
+[ext_resource type="AudioStream" uid="uid://dfmdmq4biyg04" path="res://music/side_a/Toby Fox - Power of NEO (SiIvagunner).ogg" id="55_1korq"]
 [ext_resource type="AudioStream" uid="uid://dpuwlgiklgd18" path="res://music/newermod/Toby Fox - Power of NEO.ogg" id="56_1korq"]
 
 [sub_resource type="Gradient" id="Gradient_ouh1y"]
@@ -309,7 +309,6 @@ volume_db = Array[float]([0.0])
 [node name="AntiafkExpertMode" parent="MusicLoader" unique_id=982264380 instance=ExtResource("5_onr37")]
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_iho4x")]
-text = Array[String](["ADSRe - Time For A Killing (Amiga Remix)"])
 
 [node name="Mario" parent="." unique_id=794240659 instance=ExtResource("5_0vlu5")]
 position = Vector2(144, 400)

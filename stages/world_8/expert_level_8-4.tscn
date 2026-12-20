@@ -4,7 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_3irkx"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_e3wc5"]
 [ext_resource type="AudioStream" uid="uid://by8u00aq24rm7" path="res://music/newermod/quasian - second_time.it" id="4_yjxps"]
-[ext_resource type="AudioStream" uid="uid://dmbh6d44c76af" path="res://music/newermod/Unknown Modland Artist - kyxi techno #1.mod" id="5_25ek7"]
+[ext_resource type="AudioStream" uid="uid://dmbh6d44c76af" path="res://music/newermod/chorus & sid - kyxi techno #1.mod" id="5_25ek7"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_qhwki"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_xgxqh"]
 [ext_resource type="Script" uid="uid://dc824j5folagw" path="res://engine/objects/players/player_camera_autoscroll.gd" id="6_rnu55"]

@@ -13,7 +13,7 @@
 [ext_resource type="AudioStream" uid="uid://d313yqys5yxof" path="res://music/sera/deathjester - entity.mod" id="4_71n1w"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="4_jeef1"]
 [ext_resource type="AudioStream" uid="uid://wt5v0eqxjvbm" path="res://music/newermod/Danganronpa V3 - V3 Argument -Panic-.ogg" id="5_1epgr"]
-[ext_resource type="AudioStream" uid="uid://bihhk83j8xwol" path="res://music/side_b/pink - dove part 2.mod" id="5_7i2ly"]
+[ext_resource type="AudioStream" uid="uid://bihhk83j8xwol" path="res://music/side_c/pink - dove part 2.mod" id="5_7i2ly"]
 [ext_resource type="TileSet" uid="uid://co4kwf1fb2y5i" path="res://tilesets/castle/castle_tileset.tres" id="5_34pn1"]
 [ext_resource type="AudioStream" uid="uid://0mq6vuf8h6t1" path="res://music/sera/laxical - masp.mod" id="5_jgdip"]
 [ext_resource type="PackedScene" uid="uid://b8kgbn8f7lvf0" path="res://engine/objects/items/coin/coin.tscn" id="5_jxdww"]

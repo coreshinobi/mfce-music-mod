@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://ciy13x23m6o12"
-path="res://.godot/imported/Rapture - Summertime.xm-3ea8dcd6a8becc36e6ee8c63067b54e1.res"
+path="res://.godot/imported/Rapture - Summertime.xm-86d057772807f1215b0d87810545d18e.res"
 
 [deps]
 
-source_file="res://music/Rapture - Summertime.xm"
-dest_files=["res://.godot/imported/Rapture - Summertime.xm-3ea8dcd6a8becc36e6ee8c63067b54e1.res"]
+source_file="res://music/side_b/Rapture - Summertime.xm"
+dest_files=["res://.godot/imported/Rapture - Summertime.xm-86d057772807f1215b0d87810545d18e.res"]
 
 [params]
 

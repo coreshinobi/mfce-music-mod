@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b71msw28e37a" path="res://engine/objects/powerups/red_mushroom/red_mushroom.tscn" id="3_nb7ib"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="3_xnnua"]
 [ext_resource type="PackedScene" uid="uid://bsdcxwngf5hru" path="res://engine/objects/powerups/fire_flower/fire_flower.tscn" id="4_ad18a"]
-[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/Rapture - Summertime.xm" id="4_dths0"]
+[ext_resource type="AudioStream" uid="uid://ciy13x23m6o12" path="res://music/side_b/Rapture - Summertime.xm" id="4_dths0"]
 [ext_resource type="FontFile" uid="uid://8het0yea87eq" path="res://gfx/fonts/tahomabd.ttf" id="5_ay83c"]
 [ext_resource type="Script" uid="uid://chvjy6okoognf" path="res://engine/objects/powerups/instance_powerup.gd" id="5_f731h"]
 [ext_resource type="AudioStream" uid="uid://no8rqi6mwk8c" path="res://music/smw-overworld.ogg" id="5_mljo6"]

@@ -4,9 +4,11 @@
 [ext_resource type="AudioStream" uid="uid://bqiy8kvcsy0rk" path="res://engine/scripts/classes/level/complete.ogg" id="2_txgab"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_oy6t3"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="4_fe6rt"]
+[ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_p1cai"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="4_v5d83"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="4_wfd38"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="5_358cv"]
+[ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_djkw4"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="5_fe6rt"]
 [ext_resource type="PackedScene" uid="uid://diivlwjl0y1i7" path="res://engine/objects/bosses/bowser/bowser_trigger.tscn" id="6_coe6e"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_22jmk"]
@@ -172,14 +174,14 @@ colors = PackedColorArray(0, 0, 0, 0.792157, 0, 0, 0, 0)
 gradient = SubResource("Gradient_rft62")
 width = 112
 
-[sub_resource type="Resource" id="Resource_fe6rt"]
+[sub_resource type="Resource" id="Resource_dxay1"]
 resource_local_to_scene = true
 script = ExtResource("22_eedvc")
 creation_fallback_node = ExtResource("20_dn1a1")
 creation_nodepack = ExtResource("21_ka5y3")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_mffvg"]
+[sub_resource type="Resource" id="Resource_w8vj0"]
 resource_local_to_scene = true
 script = ExtResource("22_eedvc")
 creation_fallback_node = ExtResource("20_dn1a1")
@@ -208,6 +210,23 @@ metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 metadata/_edit_vertical_guides_ = [2000.0]
 
 [node name="MusicLoader" parent="." unique_id=619612557 instance=ExtResource("3_oy6t3")]
+script = ExtResource("4_p1cai")
+tweaked_completion_music = ExtResource("5_djkw4")
+ignore_fade_in_tweak = false
+music_var_1 = Array[Resource]([])
+music_var_2 = Array[Resource]([])
+music_var_3 = Array[Resource]([])
+var_1_volume_db = Array[float]([0.0])
+var_1_start_from_sec = Array[float]([0.0])
+var_2_volume_db = Array[float]([0.0])
+var_2_start_from_sec = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.0])
+var_3_start_from_sec = Array[float]([0.0])
+boss_music_var_1 = null
+boss_music_var_2 = null
+boss_music_var_3 = null
+boss_music_volume_db = Array[float]([0.0])
+boss_music_start_from_sec = Array[float]([0.0])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("4_fe6rt")]
 
@@ -358,11 +377,11 @@ centered = false
 
 [node name="QuestionBlock" parent="." unique_id=2123551148 instance=ExtResource("19_4og7x")]
 position = Vector2(144, 240)
-result = SubResource("Resource_fe6rt")
+result = SubResource("Resource_dxay1")
 
 [node name="QuestionBlock2" parent="." unique_id=1275168295 instance=ExtResource("19_4og7x")]
 position = Vector2(272, 240)
-result = SubResource("Resource_mffvg")
+result = SubResource("Resource_w8vj0")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=606116812]
 collision_layer = 112

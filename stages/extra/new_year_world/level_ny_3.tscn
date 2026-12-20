@@ -10,7 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_vl4hm"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_022fh"]
 [ext_resource type="TileSet" uid="uid://b64c2na1dguy6" path="res://stages/extra/new_year_world/objects/tileset_ny.tres" id="8_dadqq"]
-[ext_resource type="AudioStream" uid="uid://mwuntio6bqu4" path="res://music/newermod/pete h - always on my mind.it" id="8_u53lq"]
+[ext_resource type="AudioStream" uid="uid://mwuntio6bqu4" path="res://music/newermod/pete_h - always on my mind.it" id="8_u53lq"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_yfjf1"]
 [ext_resource type="AudioStream" uid="uid://bl4i7uvn5bvya" path="res://music/side_c/svolkraq - assorted themes.mod" id="8_yoey5"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="9_yoey5"]

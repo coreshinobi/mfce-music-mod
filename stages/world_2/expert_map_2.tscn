@@ -72,12 +72,10 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("5_iun7i"), ExtResource("6_epv41")])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_jgima")]
 displaying_mode = 1
-text = Array[String](["Ace Attorney Justice For All - Court is Now in Session", "Danganronpa V3 - Our Class Trial"])
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=316670332]
 texture = ExtResource("6_nfyds")

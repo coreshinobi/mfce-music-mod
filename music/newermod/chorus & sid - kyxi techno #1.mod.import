@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dmbh6d44c76af"
+path="res://.godot/imported/chorus & sid - kyxi techno #1.mod-3f1a3ca90a925c2a31b6efe6393508df.res"
+
+[deps]
+
+source_file="res://music/newermod/chorus & sid - kyxi techno #1.mod"
+dest_files=["res://.godot/imported/chorus & sid - kyxi techno #1.mod-3f1a3ca90a925c2a31b6efe6393508df.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

@@ -3,7 +3,9 @@
 [ext_resource type="Script" uid="uid://cpeocq4h0mrbk" path="res://stages/extra/expert_mode/scripts/advance_edition_title.gd" id="1_w048x"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_wpc5r"]
 [ext_resource type="AudioStream" uid="uid://wdlmwr066f64" path="res://music/newermod/Denes Nagy @ Wendetta 2175 - Moonlight Rave.MOD" id="3_kiqqt"]
+[ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_xomv0"]
 [ext_resource type="Texture2D" uid="uid://b782w03rntnew" path="res://stages/extra/expert_mode/gfx/expert_mode_bg.png" id="4_6bjbc"]
+[ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_dlm2b"]
 [ext_resource type="Texture2D" uid="uid://c0vrbxhu1er6s" path="res://stages/extra/lost_map/gfx/lostmap_title_press_enter.png" id="6_yp0iw"]
 [ext_resource type="Texture2D" uid="uid://38slikh3xcfa" path="res://stages/extra/expert_mode/gfx/title_border.png" id="7_w13uc"]
 [ext_resource type="Script" uid="uid://drr3wdl8celkj" path="res://engine/scripts/nodes/effects/blinking_canvas_item.gd" id="7_ywxol"]
@@ -28,6 +30,7 @@
 [ext_resource type="Script" uid="uid://b1fji5ve3eoe0" path="res://engine/components/ui/generic/selector_player_animation.gd" id="20_vd6fh"]
 [ext_resource type="PackedScene" uid="uid://u6gxj4cj5m4f" path="res://engine/objects/bumping_blocks/message_block/message_block.tscn" id="22_63t78"]
 [ext_resource type="Script" uid="uid://bkeybtjyi0dba" path="res://engine/scenes/main_menu/scripts/selector_blinking.gd" id="28_kiqqt"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="31_hy5j1"]
 
 [sub_resource type="Gradient" id="Gradient_byexe"]
 colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0.835294)
@@ -49,6 +52,23 @@ goto_scene = "res://stages/extra/expert_mode/starting_cutscene/expert_starting.t
 disable_pause_menu = true
 
 [node name="MusicLoader" parent="." unique_id=380223274 instance=ExtResource("2_wpc5r")]
+script = ExtResource("3_xomv0")
+tweaked_completion_music = ExtResource("4_dlm2b")
+ignore_fade_in_tweak = false
+music_var_1 = Array[Resource]([])
+music_var_2 = Array[Resource]([])
+music_var_3 = Array[Resource]([])
+var_1_volume_db = Array[float]([0.0])
+var_1_start_from_sec = Array[float]([0.0])
+var_2_volume_db = Array[float]([0.0])
+var_2_start_from_sec = Array[float]([0.0])
+var_3_volume_db = Array[float]([0.0])
+var_3_start_from_sec = Array[float]([0.0])
+boss_music_var_1 = null
+boss_music_var_2 = null
+boss_music_var_3 = null
+boss_music_volume_db = Array[float]([0.0])
+boss_music_start_from_sec = Array[float]([0.0])
 music = Array[Resource]([ExtResource("3_kiqqt")])
 channel_id = 2
 volume_db = Array[float]([2.6])
@@ -365,6 +385,9 @@ hide_by_mouse_click = true
 [node name="Node" type="Node" parent="." unique_id=1025885320]
 script = ExtResource("28_kiqqt")
 menu_items_controller_path = NodePath("../Controls")
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("31_hy5j1")]
+displaying_mode = 1
 
 [connection signal="selected" from="Controls" to="Selector" method="handle_selection"]
 [connection signal="selected" from="Controls" to="Node" method="handle_selection"]

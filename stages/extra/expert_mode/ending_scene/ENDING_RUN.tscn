@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_1xlnr"]
 [ext_resource type="AudioStream" uid="uid://degkif37abmgy" path="res://music/side_a/MEGACHEB - Everything And Red In Your Wake.ogg" id="4_ddpqt"]
 [ext_resource type="AudioStream" uid="uid://dbdahe66kvtao" path="res://music/newermod/panik - b00m-crash-m00.mod" id="4_lgipb"]
-[ext_resource type="AudioStream" uid="uid://b2eyd8ihd8qpn" path="res://music/newermod/Unknown Modland Artist - Fuck You.mod.mod" id="4_mvw6i"]
+[ext_resource type="AudioStream" uid="uid://b2eyd8ihd8qpn" path="res://music/newermod/Gryzor - Fuck You.mod.mod" id="4_mvw6i"]
 [ext_resource type="PackedScene" uid="uid://cvigdw7nldify" path="res://objects/antiafk_expert_mode/antiafk_expert_mode.tscn" id="5_6j0rj"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="6_7q0yb"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_86jr5"]

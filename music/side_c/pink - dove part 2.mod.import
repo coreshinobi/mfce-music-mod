@@ -3,12 +3,12 @@
 importer="dudejoe870.openmptimporter"
 type="AudioStreamMPT"
 uid="uid://bihhk83j8xwol"
-path="res://.godot/imported/pink - dove part 2.mod-2b350b316934b649571a23832a56409e.res"
+path="res://.godot/imported/pink - dove part 2.mod-995c5c5c70bbaa2f54166ba9a4174cbd.res"
 
 [deps]
 
-source_file="res://music/side_b/pink - dove part 2.mod"
-dest_files=["res://.godot/imported/pink - dove part 2.mod-2b350b316934b649571a23832a56409e.res"]
+source_file="res://music/side_c/pink - dove part 2.mod"
+dest_files=["res://.godot/imported/pink - dove part 2.mod-995c5c5c70bbaa2f54166ba9a4174cbd.res"]
 
 [params]
 

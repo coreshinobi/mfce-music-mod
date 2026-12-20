@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dsue8wfpkrn1l"
+path="res://.godot/imported/Toby Fox - Rouxls Kaard.ogg-5260a9effaca3d5c86fbe41897b6925b.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_b/Toby Fox - Rouxls Kaard.ogg"
+dest_files=["res://.godot/imported/Toby Fox - Rouxls Kaard.ogg-5260a9effaca3d5c86fbe41897b6925b.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
