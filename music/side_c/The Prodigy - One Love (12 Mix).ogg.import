@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c7aoso2roo05i"
+path="res://.godot/imported/The Prodigy - One Love (12 Mix).ogg-aa83713d2d7b816f55762038a2722a5c.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/The Prodigy - One Love (12 Mix).ogg"
+dest_files=["res://.godot/imported/The Prodigy - One Love (12 Mix).ogg-aa83713d2d7b816f55762038a2722a5c.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=39.89
+bpm=0.0
+beat_count=0
+bar_beats=4

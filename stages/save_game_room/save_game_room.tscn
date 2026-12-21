@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://dgvxy6qwwrxi7" path="res://gfx/fancy_graphics/saveroom_giant_sunray.png" id="10_j0xnu"]
 [ext_resource type="AudioStream" uid="uid://crk2hqljvly0i" path="res://music/side_c/ronny - funky!.mod" id="10_ywkxl"]
 [ext_resource type="SpriteFrames" uid="uid://cp03ve7ed68js" path="res://engine/objects/players/prefabs/animations/mario/animation_mario_small.tres" id="11_lxbw5"]
+[ext_resource type="AudioStream" uid="uid://dxy5lxrtuxrqt" path="res://music/newermod/Danganronpa Ultra Despair Girls - Warriors of Hope.ogg" id="11_n7ayv"]
 [ext_resource type="Script" uid="uid://162k44nrujdv" path="res://stages/save_game_room/scripts/easing_texture.gd" id="11_obqea"]
 [ext_resource type="Script" uid="uid://bntpe7ouucn1o" path="res://stages/save_game_room/scripts/custom_prcon_selection.gd" id="11_t2ent"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="12_smei1"]
@@ -1179,14 +1180,14 @@ load_path = "res://.godot/imported/cp_star.png-8aad299551c69fcc1fb6b6d3d28cbf85.
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4vmn"]
 size = Vector2(32, 32)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_n7ayv"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0nct"]
 resource_local_to_scene = true
 shader = ExtResource("142_a6k2i")
 shader_parameter/hue = 0.12
 shader_parameter/saturation = 0.0
 shader_parameter/value = 0.0
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0nct"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4dojx"]
 resource_local_to_scene = true
 shader = ExtResource("142_a6k2i")
 shader_parameter/hue = 0.12
@@ -1344,7 +1345,7 @@ tweaked_completion_music = ExtResource("5_5w725")
 ignore_fade_in_tweak = true
 music_var_1 = Array[Resource]([ExtResource("5_q1lqq"), ExtResource("6_q1lqq")])
 music_var_2 = Array[Resource]([ExtResource("8_nhn85"), ExtResource("9_ywkxl")])
-music_var_3 = Array[Resource]([ExtResource("10_ywkxl")])
+music_var_3 = Array[Resource]([ExtResource("10_ywkxl"), ExtResource("11_n7ayv")])
 var_1_volume_db = Array[float]([0.0, 0.3])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([8.3, 0.0])
@@ -5873,7 +5874,7 @@ font_size = 16
 box_size = Vector2(0, 0)
 
 [node name="AnimatedSprite2D" parent="MessageBlockPlaceholder/Sprites" parent_id_path=PackedInt32Array(716242457, 294550689) index="1" unique_id=1604913855]
-material = SubResource("ShaderMaterial_n7ayv")
+material = SubResource("ShaderMaterial_k0nct")
 
 [node name="Texture" parent="MessageBlockPlaceholder/CanvasLayer/Box" parent_id_path=PackedInt32Array(716242457, 1618357154) index="0" unique_id=1552683647]
 offset_left = -160.0
@@ -5893,7 +5894,7 @@ font_size = 16
 box_size = Vector2(0, 0)
 
 [node name="AnimatedSprite2D" parent="MessageBlock2/Sprites" parent_id_path=PackedInt32Array(851353606, 294550689) index="1" unique_id=1604913855]
-material = SubResource("ShaderMaterial_k0nct")
+material = SubResource("ShaderMaterial_4dojx")
 
 [node name="Texture" parent="MessageBlock2/CanvasLayer/Box" parent_id_path=PackedInt32Array(851353606, 1618357154) index="0" unique_id=1552683647]
 offset_left = -232.0

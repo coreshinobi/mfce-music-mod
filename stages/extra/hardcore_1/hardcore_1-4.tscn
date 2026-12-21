@@ -7,7 +7,9 @@
 [ext_resource type="AudioStream" uid="uid://cn2jmkrtcdv1h" path="res://music/newermod/Koji Kondo - Castle & Fortress (Hardcore Mew).it" id="5_io6qn"]
 [ext_resource type="AudioStream" uid="uid://bib8e242n23ub" path="res://music/side_b/Danganronpa - Climactic Re-enactment.ogg" id="5_krfdn"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="6_2yjwr"]
+[ext_resource type="AudioStream" uid="uid://yir7wknsejpx" path="res://music/side_c/The Prodigy - Wind It Up (2009 Live Edit, Rapraiz Rework) (Cut).ogg" id="6_63wpn"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="6_krfdn"]
+[ext_resource type="AudioStream" uid="uid://7hm6rd6jk325" path="res://music/side_c/Pistolman - The Nutty Professor Boss but it's a Danganronpa OST.ogg" id="7_1vqy3"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="7_kgary"]
 [ext_resource type="Script" uid="uid://cfpyjxx0phndx" path="res://stages/extra/hardcore_1/scripts/show_label.gd" id="7_qrawe"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_044sj"]
@@ -100,30 +102,6 @@ fill_to = Vector2(0, 0)
 script = ExtResource("21_l2adl")
 creation_nodepack = ExtResource("20_dghrb")
 
-[sub_resource type="Resource" id="Resource_1bovv"]
-resource_local_to_scene = true
-script = ExtResource("21_l2adl")
-creation_nodepack = ExtResource("20_dghrb")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_1f6sl"]
-resource_local_to_scene = true
-script = ExtResource("21_l2adl")
-creation_nodepack = ExtResource("20_dghrb")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_63wpn"]
-resource_local_to_scene = true
-script = ExtResource("21_l2adl")
-creation_nodepack = ExtResource("20_dghrb")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_1vqy3"]
-resource_local_to_scene = true
-script = ExtResource("21_l2adl")
-creation_nodepack = ExtResource("20_dghrb")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_ljm3e"]
 resource_local_to_scene = true
 script = ExtResource("21_l2adl")
@@ -155,6 +133,30 @@ creation_nodepack = ExtResource("20_dghrb")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_0ed5i"]
+resource_local_to_scene = true
+script = ExtResource("21_l2adl")
+creation_nodepack = ExtResource("20_dghrb")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_gx72h"]
+resource_local_to_scene = true
+script = ExtResource("21_l2adl")
+creation_nodepack = ExtResource("20_dghrb")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_k1q34"]
+resource_local_to_scene = true
+script = ExtResource("21_l2adl")
+creation_nodepack = ExtResource("20_dghrb")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_37il5"]
+resource_local_to_scene = true
+script = ExtResource("21_l2adl")
+creation_nodepack = ExtResource("20_dghrb")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_dkofn"]
 resource_local_to_scene = true
 script = ExtResource("21_l2adl")
 creation_nodepack = ExtResource("20_dghrb")
@@ -245,7 +247,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="Resource" id="Resource_gx72h"]
+[sub_resource type="Resource" id="Resource_xae7y"]
 resource_local_to_scene = true
 script = ExtResource("21_l2adl")
 creation_nodepack = ExtResource("38_y70uq")
@@ -272,7 +274,9 @@ jump_to_scene = "res://stages/extra/hardcore_1/end_cutscene.tscn"
 script = ExtResource("3_mwev7")
 music_var_1 = Array[Resource]([ExtResource("4_krfdn")])
 music_var_2 = Array[Resource]([ExtResource("5_krfdn")])
+music_var_3 = Array[Resource]([ExtResource("6_63wpn")])
 var_2_volume_db = Array[float]([-9.5])
+boss_music_var_3 = ExtResource("7_1vqy3")
 music = Array[Resource]([ExtResource("5_io6qn")])
 volume_db = Array[float]([9.4])
 
@@ -581,46 +585,46 @@ result = SubResource("Resource_uttvg")
 
 [node name="QuestionBlock14" parent="." unique_id=459641265 instance=ExtResource("22_mbk65")]
 position = Vector2(720, 112)
-result = SubResource("Resource_1bovv")
+result = SubResource("Resource_ljm3e")
 
 [node name="QuestionBlock15" parent="." unique_id=2094755340 instance=ExtResource("22_mbk65")]
 position = Vector2(784, 112)
-result = SubResource("Resource_1f6sl")
+result = SubResource("Resource_q8au6")
 
 [node name="QuestionBlock16" parent="." unique_id=1243708844 instance=ExtResource("22_mbk65")]
 position = Vector2(1488, 208)
-result = SubResource("Resource_63wpn")
+result = SubResource("Resource_r6bi7")
 
 [node name="QuestionBlock17" parent="." unique_id=179551708 instance=ExtResource("22_mbk65")]
 position = Vector2(1520, 208)
-result = SubResource("Resource_1vqy3")
+result = SubResource("Resource_o3ceb")
 
 [node name="QuestionBlock18" parent="." unique_id=1316676998 instance=ExtResource("22_mbk65")]
 position = Vector2(2288, 208)
-result = SubResource("Resource_ljm3e")
+result = SubResource("Resource_ucftl")
 
 [node name="QuestionBlock19" parent="." unique_id=1780045360 instance=ExtResource("22_mbk65")]
 position = Vector2(2320, 208)
-result = SubResource("Resource_q8au6")
+result = SubResource("Resource_0ed5i")
 
 [node name="QuestionBlock20" parent="." unique_id=1273319648 instance=ExtResource("22_mbk65")]
 position = Vector2(8880, 144)
-result = SubResource("Resource_r6bi7")
+result = SubResource("Resource_gx72h")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock22" parent="." unique_id=336311112 instance=ExtResource("22_mbk65")]
 position = Vector2(8848, 144)
-result = SubResource("Resource_o3ceb")
+result = SubResource("Resource_k1q34")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock23" parent="." unique_id=130858382 instance=ExtResource("22_mbk65")]
 position = Vector2(8816, 304)
-result = SubResource("Resource_ucftl")
+result = SubResource("Resource_37il5")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock21" parent="." unique_id=840222200 instance=ExtResource("22_mbk65")]
 position = Vector2(8912, 304)
-result = SubResource("Resource_0ed5i")
+result = SubResource("Resource_dkofn")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock26" parent="." unique_id=1974498986 instance=ExtResource("22_mbk65")]
@@ -1276,7 +1280,7 @@ texture = ExtResource("50_1h0uk")
 
 [node name="QuestionBlockLifeFarAway" parent="." unique_id=508540699 instance=ExtResource("53_t4x4i")]
 position = Vector2(7792, -48)
-result = SubResource("Resource_gx72h")
+result = SubResource("Resource_xae7y")
 
 [node name="LavaHeat14" type="Sprite2D" parent="." unique_id=835575189]
 position = Vector2(976, 400)

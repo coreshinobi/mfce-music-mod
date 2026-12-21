@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://dlq1ite06ikik"
+path="res://.godot/imported/deetail - firestarter.mod-97be4c055e765ceb60768939a74f759c.res"
+
+[deps]
+
+source_file="res://music/side_c/deetail - firestarter.mod"
+dest_files=["res://.godot/imported/deetail - firestarter.mod-97be4c055e765ceb60768939a74f759c.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

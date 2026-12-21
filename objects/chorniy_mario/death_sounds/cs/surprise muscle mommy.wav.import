@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vt7u5dweflo7"
+path="res://.godot/imported/surprise muscle mommy.wav-f5f80a1de94b3ac19648e7de6781a37c.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/surprise muscle mommy.wav"
+dest_files=["res://.godot/imported/surprise muscle mommy.wav-f5f80a1de94b3ac19648e7de6781a37c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

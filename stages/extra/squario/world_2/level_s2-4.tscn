@@ -4,10 +4,10 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_bcxqf"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_r5xc2"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_fhtrm"]
-[ext_resource type="AudioStream" uid="uid://c8gbceeyp84i" path="res://music/extra/mf_flash/smb_castle.ogg" id="5_3diy5"]
 [ext_resource type="AudioStream" uid="uid://dsn3klgjkowxd" path="res://music/extra/squario/im_coming.mod" id="5_53hmh"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_8an4p"]
 [ext_resource type="AudioStream" uid="uid://dmfvyxy4rrib3" path="res://music/extra/squario/megatekkno.mod" id="6_da6ux"]
+[ext_resource type="AudioStream" uid="uid://d21j06tex087" path="res://music/newermod/Peglin - What A Hassle This Castle Is.ogg" id="7_da6ux"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_uotux"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_feq0x"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="9_j8g6a"]
@@ -86,19 +86,19 @@ creation_fallback_node = ExtResource("22_vxqps")
 creation_nodepack = ExtResource("23_i4dru")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_100k6"]
+[sub_resource type="Resource" id="Resource_u36in"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("25_oe5u5")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_vvqfs"]
+[sub_resource type="Resource" id="Resource_100k6"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("13_w8muu")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_s77pj"]
+[sub_resource type="Resource" id="Resource_vvqfs"]
 resource_local_to_scene = true
 script = ExtResource("24_um7ou")
 creation_nodepack = ExtResource("13_w8muu")
@@ -189,7 +189,8 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_3diy5")])
+music = Array[Resource]([ExtResource("7_da6ux")])
+volume_db = Array[float]([1.1])
 
 [node name="Player" parent="." unique_id=1995746326 instance=ExtResource("6_8an4p")]
 position = Vector2(48, 208)
@@ -660,7 +661,7 @@ result = SubResource("Resource_cxhyf")
 
 [node name="QuestionBlock11" parent="." unique_id=178713687 instance=ExtResource("21_rypqc")]
 position = Vector2(688, 208)
-result = SubResource("Resource_100k6")
+result = SubResource("Resource_u36in")
 
 [node name="Brick2" parent="." unique_id=583609233 instance=ExtResource("25_4sggl")]
 position = Vector2(592, 208)
@@ -679,11 +680,11 @@ position = Vector2(848, 208)
 
 [node name="QuestionBlock" parent="." unique_id=1914976383 instance=ExtResource("21_rypqc")]
 position = Vector2(624, 208)
-result = SubResource("Resource_vvqfs")
+result = SubResource("Resource_100k6")
 
 [node name="QuestionBlock2" parent="." unique_id=1508100054 instance=ExtResource("21_rypqc")]
 position = Vector2(816, 208)
-result = SubResource("Resource_s77pj")
+result = SubResource("Resource_vvqfs")
 
 [node name="QuestionBlock23" parent="." unique_id=968080877 instance=ExtResource("21_rypqc")]
 position = Vector2(5488, 240)

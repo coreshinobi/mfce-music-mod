@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://lb0ofu6pcyyn"
+path="res://.godot/imported/Demon's Crest - Battle of the Zombie Dragon.ogg-79818ebbbb9f1f96084a604cdf436f84.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Demon's Crest - Battle of the Zombie Dragon.ogg"
+dest_files=["res://.godot/imported/Demon's Crest - Battle of the Zombie Dragon.ogg-79818ebbbb9f1f96084a604cdf436f84.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=2.427
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dyn048qirnlmy"
+path="res://.godot/imported/well that's totally bullshit.wav-b724942aac6d7252887a34b892ca10b6.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/well that's totally bullshit.wav"
+dest_files=["res://.godot/imported/well that's totally bullshit.wav-b724942aac6d7252887a34b892ca10b6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cbcxdfblogvxx"
+path="res://.godot/imported/Peglin - Sphere of the Dark.ogg-fdba73a357743a3039d810de6b42c448.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Peglin - Sphere of the Dark.ogg"
+dest_files=["res://.godot/imported/Peglin - Sphere of the Dark.ogg-fdba73a357743a3039d810de6b42c448.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

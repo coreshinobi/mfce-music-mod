@@ -48,7 +48,11 @@ const DEATH_SOUNDS = [
 	preload("res://objects/chorniy_mario/death_sounds/cs/Buzz lightyear idret.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/the easiest.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/ron damon.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/MAMAAAAAAAAAAAAAAAAAAA.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/WEE WEE WE WE WEEEEEEEEE.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/Se aprovechan de mi nobleza.ogg"),
 	preload("res://objects/chorniy_mario/death_sounds/cs/When the El Chavo episode cuts to commercials in 1974.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/son reebok o son nike.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/esa misma!.ogg"),
-	preload("res://objects/chorniy_mario/death_sounds/cs/AAAAAAAAAAHAHAHAHAHA.ogg")
+	preload("res://objects/chorniy_mario/death_sounds/cs/AAAAAAAAAAHAHAHAHAHA.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/good job zoyune.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/looper_laugh.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/looper_excusemewhat.ogg"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/dr2_voice_hca.awb.08532.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/mkbloopers_laugh.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/mkbloopers_laugh2.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/bigmonkey_01.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/holyshit.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/corey_FUCK.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/I can't get up-DANG IT GRANDPA.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/surprise muscle mommy.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/that's coming from me.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/personal philosophy of rehabilitation.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/well that's totally bullshit.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/that turn you on.wav"),
+	preload("res://objects/chorniy_mario/death_sounds/cs/i'm totally fucked.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/you got a bae or nah.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/RAREDTH1.wav"),preload("res://objects/chorniy_mario/death_sounds/cs/RAREDTH9.ogg"),preload("res://objects/chorniy_mario/death_sounds/cs/RAREDT12.ogg")
 ]
 
 const EXPLOSION = preload("res://engine/objects/effects/explosion/explosion.tscn")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b0uw3no53o2lr"
+path="res://.godot/imported/The Prodigy - We Are The Ruffest.ogg-c0305b4336605a498d864ed3a2f71735.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/The Prodigy - We Are The Ruffest.ogg"
+dest_files=["res://.godot/imported/The Prodigy - We Are The Ruffest.ogg-c0305b4336605a498d864ed3a2f71735.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=47.98
+bpm=0.0
+beat_count=0
+bar_beats=4

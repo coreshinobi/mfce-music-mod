@@ -4,11 +4,11 @@
 [ext_resource type="AudioStream" uid="uid://crvta6brv8cka" path="res://music/extra/mf_flash/smb1_course_clear.ogg" id="2_dgrnk"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="3_7hvws"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="4_yo8n8"]
-[ext_resource type="AudioStream" uid="uid://c8gbceeyp84i" path="res://music/extra/mf_flash/smb_castle.ogg" id="5_4wmds"]
 [ext_resource type="AudioStream" uid="uid://dsn3klgjkowxd" path="res://music/extra/squario/im_coming.mod" id="5_6l13o"]
 [ext_resource type="AudioStream" uid="uid://dmfvyxy4rrib3" path="res://music/extra/squario/megatekkno.mod" id="6_7erwv"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="6_f0mb8"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="7_56t38"]
+[ext_resource type="AudioStream" uid="uid://d21j06tex087" path="res://music/newermod/Peglin - What A Hassle This Castle Is.ogg" id="7_duesj"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_iluj7"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="9_5ui8g"]
 [ext_resource type="TileSet" uid="uid://nn3qh4xlblbd" path="res://stages/extra/squario/tilesets/castle_squario.tres" id="10_3qxdg"]
@@ -88,6 +88,12 @@ creation_fallback_node = ExtResource("21_y1t70")
 creation_nodepack = ExtResource("22_s3qi7")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_nrrj0"]
+resource_local_to_scene = true
+script = ExtResource("23_rs253")
+creation_nodepack = ExtResource("13_bc1f7")
+trans_inheritances = 7
+
 [sub_resource type="Resource" id="Resource_us4yv"]
 resource_local_to_scene = true
 script = ExtResource("23_rs253")
@@ -155,12 +161,6 @@ creation_nodepack = ExtResource("13_bc1f7")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_pomo4"]
-resource_local_to_scene = true
-script = ExtResource("23_rs253")
-creation_nodepack = ExtResource("13_bc1f7")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_tl06a"]
 resource_local_to_scene = true
 script = ExtResource("23_rs253")
 creation_nodepack = ExtResource("13_bc1f7")
@@ -251,7 +251,8 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_4wmds")])
+music = Array[Resource]([ExtResource("7_duesj")])
+volume_db = Array[float]([1.1])
 
 [node name="Player" parent="." unique_id=1772149308 instance=ExtResource("6_f0mb8")]
 position = Vector2(48, 240)
@@ -609,47 +610,47 @@ position = Vector2(6032, 336)
 
 [node name="QuestionBlock" parent="." unique_id=658936041 instance=ExtResource("20_h5hc7")]
 position = Vector2(592, 112)
-result = SubResource("Resource_us4yv")
+result = SubResource("Resource_nrrj0")
 
 [node name="QuestionBlock2" parent="." unique_id=523077032 instance=ExtResource("20_h5hc7")]
 position = Vector2(624, 112)
-result = SubResource("Resource_35yde")
+result = SubResource("Resource_us4yv")
 
 [node name="QuestionBlock3" parent="." unique_id=651006209 instance=ExtResource("20_h5hc7")]
 position = Vector2(3920, 144)
-result = SubResource("Resource_aesrd")
+result = SubResource("Resource_35yde")
 
 [node name="QuestionBlock4" parent="." unique_id=1739959597 instance=ExtResource("20_h5hc7")]
 position = Vector2(3888, 272)
-result = SubResource("Resource_o4w3i")
+result = SubResource("Resource_aesrd")
 
 [node name="QuestionBlock5" parent="." unique_id=176927612 instance=ExtResource("20_h5hc7")]
 position = Vector2(3920, 272)
-result = SubResource("Resource_icji6")
+result = SubResource("Resource_o4w3i")
 
 [node name="QuestionBlock6" parent="." unique_id=1058525889 instance=ExtResource("20_h5hc7")]
 position = Vector2(4368, 208)
-result = SubResource("Resource_4t4qf")
+result = SubResource("Resource_icji6")
 
 [node name="QuestionBlock7" parent="." unique_id=151494500 instance=ExtResource("20_h5hc7")]
 position = Vector2(4400, 208)
-result = SubResource("Resource_gbj88")
+result = SubResource("Resource_4t4qf")
 
 [node name="QuestionBlock8" parent="." unique_id=283307727 instance=ExtResource("20_h5hc7")]
 position = Vector2(5424, 240)
-result = SubResource("Resource_wrttv")
+result = SubResource("Resource_gbj88")
 
 [node name="QuestionBlock9" parent="." unique_id=804753301 instance=ExtResource("20_h5hc7")]
 position = Vector2(5552, 240)
-result = SubResource("Resource_26ehi")
+result = SubResource("Resource_wrttv")
 
 [node name="QuestionBlock12" parent="." unique_id=1835078281 instance=ExtResource("20_h5hc7")]
 position = Vector2(5936, 240)
-result = SubResource("Resource_q5csy")
+result = SubResource("Resource_26ehi")
 
 [node name="QuestionBlock13" parent="." unique_id=987783923 instance=ExtResource("20_h5hc7")]
 position = Vector2(6064, 240)
-result = SubResource("Resource_k3tjp")
+result = SubResource("Resource_q5csy")
 
 [node name="Coin36" parent="." unique_id=814724049 instance=ExtResource("13_bc1f7")]
 position = Vector2(6480, 336)
@@ -677,11 +678,11 @@ position = Vector2(6576, 336)
 
 [node name="QuestionBlock14" parent="." unique_id=101156851 instance=ExtResource("20_h5hc7")]
 position = Vector2(6480, 240)
-result = SubResource("Resource_pomo4")
+result = SubResource("Resource_k3tjp")
 
 [node name="QuestionBlock15" parent="." unique_id=708228742 instance=ExtResource("20_h5hc7")]
 position = Vector2(6608, 240)
-result = SubResource("Resource_tl06a")
+result = SubResource("Resource_pomo4")
 
 [node name="QuestionBlock23" parent="." unique_id=523416315 instance=ExtResource("20_h5hc7")]
 position = Vector2(16, 80)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d21j06tex087"
+path="res://.godot/imported/Peglin - What A Hassle This Castle Is.ogg-fd187766beafbaccc751ae4cb68c9402.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Peglin - What A Hassle This Castle Is.ogg"
+dest_files=["res://.godot/imported/Peglin - What A Hassle This Castle Is.ogg-fd187766beafbaccc751ae4cb68c9402.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.01
+bpm=0.0
+beat_count=0
+bar_beats=4

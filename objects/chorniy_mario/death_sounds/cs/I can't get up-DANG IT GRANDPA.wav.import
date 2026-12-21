@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b7pibgrrfpcet"
+path="res://.godot/imported/I can't get up-DANG IT GRANDPA.wav-846005fd3d015d1503011d73b285797f.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/I can't get up-DANG IT GRANDPA.wav"
+dest_files=["res://.godot/imported/I can't get up-DANG IT GRANDPA.wav-846005fd3d015d1503011d73b285797f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

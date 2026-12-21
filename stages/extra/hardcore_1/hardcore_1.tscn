@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dm3c1d75b2nas" path="res://music/newermod/Toby Fox - Who You Might Be.ogg" id="3_itpqs"]
 [ext_resource type="AudioStream" uid="uid://cj7lh3h2ovg1v" path="res://music/side_b/Danganronpa - Closing Argument.ogg" id="3_y7iwv"]
 [ext_resource type="Texture2D" uid="uid://dnrl17sekrmvi" path="res://gfx/map/maps/bg_extended.png" id="4_hutd7"]
+[ext_resource type="AudioStream" uid="uid://dlq1ite06ikik" path="res://music/side_c/deetail - firestarter.mod" id="4_mg70g"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="4_o0xcr"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="4_y7iwv"]
 [ext_resource type="Texture2D" uid="uid://dqc0xavg0oqdu" path="res://gfx/map/maps/maphardcore.png" id="5_ey0pl"]
@@ -44,6 +45,8 @@ metadata/_edit_lock_ = true
 [node name="MusicLoader" type="Node" parent="." unique_id=688802258]
 script = ExtResource("2_2s72r")
 music_var_2 = Array[Resource]([ExtResource("3_y7iwv")])
+music_var_3 = Array[Resource]([ExtResource("4_mg70g")])
+var_3_volume_db = Array[float]([4.4])
 music = Array[Resource]([ExtResource("3_itpqs")])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("4_y7iwv")]

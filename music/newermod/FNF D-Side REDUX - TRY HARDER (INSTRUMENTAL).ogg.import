@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b24skcl2wrbyt"
+path="res://.godot/imported/FNF D-Side REDUX - TRY HARDER (INSTRUMENTAL).ogg-db8b4f0408fbce1172e823547e8a2327.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/FNF D-Side REDUX - TRY HARDER (INSTRUMENTAL).ogg"
+dest_files=["res://.godot/imported/FNF D-Side REDUX - TRY HARDER (INSTRUMENTAL).ogg-db8b4f0408fbce1172e823547e8a2327.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

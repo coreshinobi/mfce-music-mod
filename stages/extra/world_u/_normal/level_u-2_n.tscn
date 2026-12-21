@@ -15,9 +15,11 @@
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_0al6v"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="9_8wc66"]
 [ext_resource type="AudioStream" uid="uid://c63v4ebgfjkvs" path="res://music/newermod/seth - sense of dreams.mod" id="9_a2e1o"]
+[ext_resource type="AudioStream" uid="uid://bsrhihgj4rpv0" path="res://music/newermod/Unknown Modland Artist - beatfx.mod" id="10_23jef"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="10_e3e7h"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_r42xg"]
 [ext_resource type="TileSet" uid="uid://b5c17g3cwebar" path="res://tilesets/underground/underground.tres" id="11_1ejbp"]
+[ext_resource type="AudioStream" uid="uid://lb0ofu6pcyyn" path="res://music/newermod/Demon's Crest - Battle of the Zombie Dragon.ogg" id="11_i1lrh"]
 [ext_resource type="TileSet" uid="uid://bkc31edmhu6n3" path="res://engine/tilesets/underground/blue_platforms.tres" id="12_hpo5j"]
 [ext_resource type="TileSet" uid="uid://dtvs1rult8kbe" path="res://tilesets/overworld_green/overworld_green.tres" id="13_2lv8u"]
 [ext_resource type="Texture2D" uid="uid://b8nk2hemt3jpg" path="res://tilesets/overworld_red/gfx/pipe_red.png" id="14_7lrtj"]
@@ -123,19 +125,19 @@ width = 640
 height = 400
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_23jef"]
-resource_local_to_scene = true
-script = ExtResource("31_c13xt")
-creation_nodepack = ExtResource("30_8hsn7")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_i1lrh"]
-resource_local_to_scene = true
-script = ExtResource("31_c13xt")
-creation_nodepack = ExtResource("30_8hsn7")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_sy6wy"]
+resource_local_to_scene = true
+script = ExtResource("31_c13xt")
+creation_nodepack = ExtResource("30_8hsn7")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_y7rbr"]
+resource_local_to_scene = true
+script = ExtResource("31_c13xt")
+creation_nodepack = ExtResource("30_8hsn7")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_g2qyg"]
 resource_local_to_scene = true
 script = ExtResource("31_c13xt")
 creation_nodepack = ExtResource("30_8hsn7")
@@ -160,7 +162,7 @@ colors = PackedColorArray(0.364706, 0.00392157, 0.00392157, 0, 0.364706, 0.00392
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_jh5j3"]
 gradient = SubResource("Gradient_dhq3r")
 
-[sub_resource type="Resource" id="Resource_y7rbr"]
+[sub_resource type="Resource" id="Resource_h2hoy"]
 resource_local_to_scene = true
 script = ExtResource("31_c13xt")
 creation_nodepack = ExtResource("52_4isnx")
@@ -212,12 +214,12 @@ tweaked_completion_music = ExtResource("5_7umdf")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_a2e1o"), ExtResource("7_dvq0q")])
 music_var_2 = Array[Resource]([ExtResource("6_b0kb0"), ExtResource("7_e3e7h")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("10_23jef"), ExtResource("11_i1lrh")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.8, 0.8])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([4.4, 4.4])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null
@@ -723,15 +725,15 @@ position = Vector2(2352, 336)
 
 [node name="QuestionBlock" parent="." unique_id=1192705899 instance=ExtResource("29_eujks")]
 position = Vector2(1648, 272)
-result = SubResource("Resource_23jef")
+result = SubResource("Resource_sy6wy")
 
 [node name="QuestionBlock2" parent="." unique_id=1883023867 instance=ExtResource("29_eujks")]
 position = Vector2(1840, 144)
-result = SubResource("Resource_i1lrh")
+result = SubResource("Resource_y7rbr")
 
 [node name="QuestionBlock3" parent="." unique_id=460423097 instance=ExtResource("29_eujks")]
 position = Vector2(2896, 48)
-result = SubResource("Resource_sy6wy")
+result = SubResource("Resource_g2qyg")
 
 [node name="RotoCenter" parent="." unique_id=746002377 instance=ExtResource("32_qpa3o")]
 position = Vector2(1648, 272)
@@ -1383,7 +1385,7 @@ jumping_height = 300.0
 
 [node name="QuestionBlockLife" parent="." unique_id=184243530 instance=ExtResource("51_fbbbq")]
 position = Vector2(6704, 1232)
-result = SubResource("Resource_y7rbr")
+result = SubResource("Resource_h2hoy")
 
 [node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1598839108]
 position = Vector2(6288, 1408)

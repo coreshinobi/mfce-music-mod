@@ -68,8 +68,14 @@
 [ext_resource type="Script" uid="uid://ddh5g4b7vqg8n" path="res://engine/objects/platform/platform_block.gd" id="58_ha2ek"]
 [ext_resource type="Texture2D" uid="uid://de5hk77lmaf5c" path="res://engine/tilesets/signs/sign.png" id="58_mcys0"]
 [ext_resource type="PackedScene" uid="uid://bj3fvmd6bah6d" path="res://engine/fonts/templates/mister_earl_font.tscn" id="59_424ok"]
+[ext_resource type="AudioStream" uid="uid://thgofkbk45pc" path="res://sfx/snd_pink_coin.wav" id="64_4jftw"]
+[ext_resource type="AudioStream" uid="uid://bchr5xdb34mle" path="res://sfx/MewMew_Check01.ogg" id="65_myysy"]
 [ext_resource type="Script" uid="uid://b0s5ys74515i8" path="res://stages/extra/expert_mode/scripts/6-4_bowser_crutch.gd" id="65_tfq5h"]
+[ext_resource type="AudioStream" uid="uid://bvra31a6fd0lt" path="res://sfx/MewMew_Check02.ogg" id="66_5koh4"]
 [ext_resource type="Texture2D" uid="uid://6110am7wr7ow" path="res://tilesets/castle/gfx/gray_platform.png" id="66_8s7ro"]
+[ext_resource type="AudioStream" uid="uid://cwhbw77xf1ect" path="res://sfx/MewMew_Check03.ogg" id="67_dc8kd"]
+[ext_resource type="AudioStream" uid="uid://btnw3p2x3vbpb" path="res://sfx/MewMew_Check04.ogg" id="68_xoj8x"]
+[ext_resource type="Texture2D" uid="uid://cebo3cuqr6vvq" path="res://gfx/checkpoint_shenanigans/mewmew_check.png" id="69_v6kbm"]
 
 [sub_resource type="Curve2D" id="Curve2D_k5i2x"]
 _data = {
@@ -82,31 +88,31 @@ script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("21_0hy5b")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_jx33t"]
+[sub_resource type="Resource" id="Resource_bd8qu"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_ioryh"]
+[sub_resource type="Resource" id="Resource_xpllc"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_ka2g6"]
+[sub_resource type="Resource" id="Resource_jhav0"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_4a28f"]
+[sub_resource type="Resource" id="Resource_4ege4"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_btxmk"]
+[sub_resource type="Resource" id="Resource_qjdus"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
@@ -187,7 +193,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_qqkkt"]
+[sub_resource type="Resource" id="Resource_4glqo"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("56_1vj7g")
@@ -550,23 +556,23 @@ result = SubResource("Resource_4qj43")
 
 [node name="QuestionBlock9" parent="." unique_id=992026078 instance=ExtResource("20_ha2ek")]
 position = Vector2(4208, 144)
-result = SubResource("Resource_jx33t")
+result = SubResource("Resource_bd8qu")
 
 [node name="QuestionBlock15" parent="." unique_id=114489486 instance=ExtResource("20_ha2ek")]
 position = Vector2(4176, 144)
-result = SubResource("Resource_ioryh")
+result = SubResource("Resource_xpllc")
 
 [node name="QuestionBlock12" parent="." unique_id=250283884 instance=ExtResource("20_ha2ek")]
 position = Vector2(9904, 16)
-result = SubResource("Resource_ka2g6")
+result = SubResource("Resource_jhav0")
 
 [node name="QuestionBlock13" parent="." unique_id=1504468321 instance=ExtResource("20_ha2ek")]
 position = Vector2(9936, 16)
-result = SubResource("Resource_4a28f")
+result = SubResource("Resource_4ege4")
 
 [node name="QuestionBlock14" parent="." unique_id=549361663 instance=ExtResource("20_ha2ek")]
 position = Vector2(10320, 16)
-result = SubResource("Resource_btxmk")
+result = SubResource("Resource_qjdus")
 
 [node name="QuestionBlock16" parent="." unique_id=996285803 instance=ExtResource("20_ha2ek")]
 position = Vector2(2736, 272)
@@ -1256,7 +1262,7 @@ trigger_area = Rect2(-100, -340, 200, 820)
 
 [node name="QuestionBlockLifeFarAway" parent="." unique_id=546615797 instance=ExtResource("55_7fpmv")]
 position = Vector2(3184, -48)
-result = SubResource("Resource_qqkkt")
+result = SubResource("Resource_4glqo")
 initially_visible_and_solid = false
 
 [node name="Bowser" parent="." unique_id=1104454406 instance=ExtResource("27_btxmk")]
@@ -1320,6 +1326,12 @@ position = Vector2(13488, 48)
 
 [node name="Checkpoint" parent="." unique_id=1650019296 instance=ExtResource("29_4jftw")]
 position = Vector2(8128, 416)
+sound = ExtResource("64_4jftw")
+voice_lines = Array[AudioStream]([ExtResource("65_myysy"), ExtResource("66_5koh4"), ExtResource("67_dc8kd"), ExtResource("68_xoj8x")])
+
+[node name="SpriteMaxQuality" parent="Checkpoint" index="3" unique_id=1715540176]
+texture = ExtResource("69_v6kbm")
+script = null
 
 [node name="TileMapAfterCP" type="TileMapLayer" parent="." unique_id=842365127]
 visible = false
@@ -1625,3 +1637,4 @@ region_rect = Rect2(32, 0, 32, 32)
 [connection signal="health_changed" from="Bowser" to="Node2D3" method="_on_bowser_health_changed"]
 
 [editable path="Path2D2/PlatformPathGray"]
+[editable path="Checkpoint"]

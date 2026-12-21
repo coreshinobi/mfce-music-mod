@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://26bjlvv1lbpo"
+path="res://.godot/imported/personal philosophy of rehabilitation.wav-6e723423696a91ea6ff76b74cdf085b1.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/personal philosophy of rehabilitation.wav"
+dest_files=["res://.godot/imported/personal philosophy of rehabilitation.wav-6e723423696a91ea6ff76b74cdf085b1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
