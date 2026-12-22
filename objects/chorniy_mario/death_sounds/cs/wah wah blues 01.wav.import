@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bdx7h53ppva2h"
+path="res://.godot/imported/wah wah blues 01.wav-5d533ef0227af23c95f792e193d38d36.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/wah wah blues 01.wav"
+dest_files=["res://.godot/imported/wah wah blues 01.wav-5d533ef0227af23c95f792e193d38d36.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

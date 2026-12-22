@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://xk2y8ybb6c4a"
+path="res://.godot/imported/Nars - Star Buster.ogg-1c734ead008969dbd73f87a06661472b.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/Nars - Star Buster.ogg"
+dest_files=["res://.godot/imported/Nars - Star Buster.ogg-1c734ead008969dbd73f87a06661472b.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=1.07
+bpm=0.0
+beat_count=0
+bar_beats=4

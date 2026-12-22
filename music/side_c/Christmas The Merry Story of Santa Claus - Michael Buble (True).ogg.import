@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bto25u2q1gtv0"
+path="res://.godot/imported/Christmas The Merry Story of Santa Claus - Michael Buble (True).ogg-93c1f66a208c4573f03a844bc3e634d4.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/Christmas The Merry Story of Santa Claus - Michael Buble (True).ogg"
+dest_files=["res://.godot/imported/Christmas The Merry Story of Santa Claus - Michael Buble (True).ogg-93c1f66a208c4573f03a844bc3e634d4.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=26.89
+bpm=0.0
+beat_count=0
+bar_beats=4

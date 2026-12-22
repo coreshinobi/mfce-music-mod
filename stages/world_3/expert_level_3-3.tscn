@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://dgcgfl28trox0" path="res://engine/objects/springboard/springboard.tscn" id="6_d0c6s"]
 [ext_resource type="FontFile" uid="uid://8het0yea87eq" path="res://gfx/fonts/tahomabd.ttf" id="6_llauh"]
 [ext_resource type="AudioStream" uid="uid://bb0l0fdxdv51w" path="res://music/newermod/Garvoxious - Knurpy Samba.ogg" id="6_xr3vd"]
+[ext_resource type="AudioStream" uid="uid://xk2y8ybb6c4a" path="res://music/side_c/Nars - Star Buster.ogg" id="7_3hoe8"]
 [ext_resource type="FontVariation" uid="uid://4h0cbbutybo2" path="res://engine/fonts/font_variations/mister_earl_variation.tres" id="7_88ke4"]
 [ext_resource type="Script" uid="uid://ck8etkhldnph8" path="res://stages/world_1/scripts/text_secret_passage.gd" id="7_d6oxt"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="8_3hoe8"]
@@ -357,13 +358,13 @@ fill_to = Vector2(0.875, 0.25)
 metadata/_snap_enabled = true
 metadata/_snap_count = 8
 
-[sub_resource type="Resource" id="Resource_3hoe8"]
+[sub_resource type="Resource" id="Resource_tx5cv"]
 resource_local_to_scene = true
 script = ExtResource("4_xu06v")
 creation_nodepack = ExtResource("5_ncvxr")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_tx5cv"]
+[sub_resource type="Resource" id="Resource_uwjxc"]
 resource_local_to_scene = true
 script = ExtResource("4_xu06v")
 creation_nodepack = ExtResource("3_0l66k")
@@ -372,12 +373,6 @@ trans_inheritances = 7
 [sub_resource type="Resource" id="Resource_c4a6i"]
 script = ExtResource("4_xu06v")
 creation_nodepack = ExtResource("5_ncvxr")
-
-[sub_resource type="Resource" id="Resource_uwjxc"]
-resource_local_to_scene = true
-script = ExtResource("4_xu06v")
-creation_nodepack = ExtResource("5_ncvxr")
-trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_s5uyc"]
 resource_local_to_scene = true
@@ -469,11 +464,17 @@ script = ExtResource("4_xu06v")
 creation_nodepack = ExtResource("5_ncvxr")
 trans_inheritances = 7
 
+[sub_resource type="Resource" id="Resource_d35nh"]
+resource_local_to_scene = true
+script = ExtResource("4_xu06v")
+creation_nodepack = ExtResource("5_ncvxr")
+trans_inheritances = 7
+
 [sub_resource type="Resource" id="Resource_nlj3o"]
 script = ExtResource("4_xu06v")
 creation_nodepack = ExtResource("5_ncvxr")
 
-[sub_resource type="Resource" id="Resource_d35nh"]
+[sub_resource type="Resource" id="Resource_k51x7"]
 resource_local_to_scene = true
 script = ExtResource("4_xu06v")
 creation_fallback_node = ExtResource("16_30bjn")
@@ -528,12 +529,12 @@ tweaked_completion_music = ExtResource("5_cp6sa")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_cp6sa")])
 music_var_2 = Array[Resource]([])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("7_3hoe8")])
 var_1_volume_db = Array[float]([1.2])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([3.4])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null
@@ -1556,11 +1557,11 @@ script = ExtResource("21_ctsxo")
 
 [node name="QuestionBlock" parent="." unique_id=1347794570 instance=ExtResource("22_d6oxt")]
 position = Vector2(2640, 144)
-result = SubResource("Resource_3hoe8")
+result = SubResource("Resource_tx5cv")
 
 [node name="QuestionBlock2" parent="." unique_id=248926419 instance=ExtResource("22_d6oxt")]
 position = Vector2(2608, 144)
-result = SubResource("Resource_tx5cv")
+result = SubResource("Resource_uwjxc")
 
 [node name="Brick" parent="." unique_id=459066344 instance=ExtResource("21_llauh")]
 position = Vector2(2352, 144)
@@ -1568,78 +1569,78 @@ result = SubResource("Resource_c4a6i")
 
 [node name="QuestionBlock3" parent="." unique_id=952621783 instance=ExtResource("22_d6oxt")]
 position = Vector2(6032, 176)
-result = SubResource("Resource_uwjxc")
+result = SubResource("Resource_s5uyc")
 
 [node name="QuestionBlock4" parent="." unique_id=525840696 instance=ExtResource("22_d6oxt")]
 position = Vector2(6064, 176)
-result = SubResource("Resource_s5uyc")
+result = SubResource("Resource_ugcjb")
 
 [node name="QuestionBlock5" parent="." unique_id=1172526343 instance=ExtResource("22_d6oxt")]
 position = Vector2(6096, 176)
-result = SubResource("Resource_ugcjb")
+result = SubResource("Resource_nww23")
 
 [node name="QuestionBlock6" parent="." unique_id=157259527 instance=ExtResource("22_d6oxt")]
 position = Vector2(6128, 176)
-result = SubResource("Resource_nww23")
+result = SubResource("Resource_1f2io")
 
 [node name="QuestionBlock7" parent="." unique_id=1309677385 instance=ExtResource("22_d6oxt")]
 position = Vector2(6032, 16)
-result = SubResource("Resource_1f2io")
+result = SubResource("Resource_v2q0q")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock8" parent="." unique_id=1429501218 instance=ExtResource("22_d6oxt")]
 position = Vector2(6064, 16)
-result = SubResource("Resource_v2q0q")
+result = SubResource("Resource_2neew")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock9" parent="." unique_id=1265732451 instance=ExtResource("22_d6oxt")]
 position = Vector2(6096, 16)
-result = SubResource("Resource_2neew")
+result = SubResource("Resource_qaxfm")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock10" parent="." unique_id=1028625915 instance=ExtResource("22_d6oxt")]
 position = Vector2(6128, 16)
-result = SubResource("Resource_qaxfm")
+result = SubResource("Resource_lpav2")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock11" parent="." unique_id=1163611572 instance=ExtResource("22_d6oxt")]
 position = Vector2(6832, 48)
-result = SubResource("Resource_lpav2")
+result = SubResource("Resource_tv6xq")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock12" parent="." unique_id=423798305 instance=ExtResource("22_d6oxt")]
 position = Vector2(6864, 48)
-result = SubResource("Resource_tv6xq")
+result = SubResource("Resource_f841p")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock13" parent="." unique_id=1773590104 instance=ExtResource("22_d6oxt")]
 position = Vector2(6896, 48)
-result = SubResource("Resource_f841p")
+result = SubResource("Resource_6axqh")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock14" parent="." unique_id=1435916508 instance=ExtResource("22_d6oxt")]
 position = Vector2(6928, 48)
-result = SubResource("Resource_6axqh")
+result = SubResource("Resource_rw0cm")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock15" parent="." unique_id=1788336802 instance=ExtResource("22_d6oxt")]
 position = Vector2(6832, 240)
-result = SubResource("Resource_rw0cm")
+result = SubResource("Resource_p4hsf")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock16" parent="." unique_id=328043069 instance=ExtResource("22_d6oxt")]
 position = Vector2(6864, 240)
-result = SubResource("Resource_p4hsf")
+result = SubResource("Resource_fmpwu")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock17" parent="." unique_id=1007422078 instance=ExtResource("22_d6oxt")]
 position = Vector2(6896, 240)
-result = SubResource("Resource_fmpwu")
+result = SubResource("Resource_knpws")
 initially_visible_and_solid = false
 
 [node name="QuestionBlock18" parent="." unique_id=1489558134 instance=ExtResource("22_d6oxt")]
 position = Vector2(6928, 240)
-result = SubResource("Resource_knpws")
+result = SubResource("Resource_d35nh")
 initially_visible_and_solid = false
 
 [node name="Brick2" parent="." unique_id=1250184926 instance=ExtResource("21_llauh")]
@@ -1678,7 +1679,7 @@ result = SubResource("Resource_nlj3o")
 
 [node name="QuestionBlock19" parent="." unique_id=2055261363 instance=ExtResource("22_d6oxt")]
 position = Vector2(4368, 208)
-result = SubResource("Resource_d35nh")
+result = SubResource("Resource_k51x7")
 
 [node name="Sign" type="Sprite2D" parent="." unique_id=115799901]
 z_index = -15

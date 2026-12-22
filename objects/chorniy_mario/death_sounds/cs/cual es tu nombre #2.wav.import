@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dqwmqtaoo6g07"
+path="res://.godot/imported/cual es tu nombre #2.wav-f8973bc9aea65902e3a2574879d7d64d.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/cual es tu nombre #2.wav"
+dest_files=["res://.godot/imported/cual es tu nombre #2.wav-f8973bc9aea65902e3a2574879d7d64d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bfviobq1brtac"
+path="res://.godot/imported/Advance Wars Days of Ruin - Gage -Proud Soldier- (Remaster).ogg-004959c5f985ee796f2f12c551097037.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Advance Wars Days of Ruin - Gage -Proud Soldier- (Remaster).ogg"
+dest_files=["res://.godot/imported/Advance Wars Days of Ruin - Gage -Proud Soldier- (Remaster).ogg-004959c5f985ee796f2f12c551097037.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=31.12
+bpm=0.0
+beat_count=0
+bar_beats=4

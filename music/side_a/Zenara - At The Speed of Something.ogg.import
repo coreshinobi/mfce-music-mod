@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cvgkjal1ednno"
+path="res://.godot/imported/Zenara - At The Speed of Something.ogg-63ba63bfbbf05a2d4add53dbae5fbafd.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/Zenara - At The Speed of Something.ogg"
+dest_files=["res://.godot/imported/Zenara - At The Speed of Something.ogg-63ba63bfbbf05a2d4add53dbae5fbafd.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

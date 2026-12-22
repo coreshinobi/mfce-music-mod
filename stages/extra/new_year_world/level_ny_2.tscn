@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_ugp4l"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="8_w88mg"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="9_cnnsv"]
+[ext_resource type="AudioStream" uid="uid://bto25u2q1gtv0" path="res://music/side_c/Christmas The Merry Story of Santa Claus - Michael Buble (True).ogg" id="9_ke0wx"]
 [ext_resource type="Texture2D" uid="uid://bs57b16ok6fv5" path="res://tilesets/icy_ground/snow_night_forest.png" id="9_uib43"]
 [ext_resource type="Texture2D" uid="uid://d22383p562ngu" path="res://stages/extra/new_year_world/gfx/ny2/mountain_bg.png" id="10_gw8vn"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="11_d3pvj"]
@@ -111,7 +112,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_cnnsv"]
+[sub_resource type="Resource" id="Resource_3xh1w"]
 resource_local_to_scene = true
 script = ExtResource("33_fjfm1")
 creation_nodepack = ExtResource("32_64t1w")
@@ -171,7 +172,7 @@ tweaked_completion_music = ExtResource("5_h0l75")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([])
 music_var_2 = Array[Resource]([ExtResource("8_cnnsv")])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("9_ke0wx")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])
@@ -785,7 +786,7 @@ metadata/_edit_pinned_properties_ = [&"medium", &"minimum", &"maximum"]
 
 [node name="QuestionBlock" parent="." unique_id=532113371 instance=ExtResource("31_6qspm")]
 position = Vector2(13168, 304)
-result = SubResource("Resource_cnnsv")
+result = SubResource("Resource_3xh1w")
 initially_visible_and_solid = false
 exists_once = true
 
