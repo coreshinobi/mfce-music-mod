@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kto5q0ji4qas"
-path="res://.godot/imported/choclate.png-ab3a32ff768fd67b0b4a5145282e811f.ctex"
+uid="uid://0483hyep7msh"
+path="res://.godot/imported/1.png-75153630df8ea0da34e123fb92cf614a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://stages/extra/grand_adventure_7/gfx/choclate.png"
-dest_files=["res://.godot/imported/choclate.png-ab3a32ff768fd67b0b4a5145282e811f.ctex"]
+source_file="res://stages/extra/grand_adventure_7/normal/1.png"
+dest_files=["res://.godot/imported/1.png-75153630df8ea0da34e123fb92cf614a.ctex"]
 
 [params]
 
