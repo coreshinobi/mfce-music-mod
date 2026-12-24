@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bukjyu7n0vf17"
+path="res://.godot/imported/Paul Tarsus - A PINK ZONE.ogg-49a036cd20ed7ed65b861ffafd45df3c.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Paul Tarsus - A PINK ZONE.ogg"
+dest_files=["res://.godot/imported/Paul Tarsus - A PINK ZONE.ogg-49a036cd20ed7ed65b861ffafd45df3c.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

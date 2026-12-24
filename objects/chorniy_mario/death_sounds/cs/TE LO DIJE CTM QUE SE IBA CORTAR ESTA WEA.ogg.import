@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d3ya4hkfbn0t5"
+path="res://.godot/imported/TE LO DIJE CTM QUE SE IBA CORTAR ESTA WEA.ogg-82a95944a3934057f8a31437012494cd.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/TE LO DIJE CTM QUE SE IBA CORTAR ESTA WEA.ogg"
+dest_files=["res://.godot/imported/TE LO DIJE CTM QUE SE IBA CORTAR ESTA WEA.ogg-82a95944a3934057f8a31437012494cd.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

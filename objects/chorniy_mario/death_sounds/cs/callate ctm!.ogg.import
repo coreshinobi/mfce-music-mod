@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d3gh6xn5dqt8b"
+path="res://.godot/imported/callate ctm!.ogg-5873a9da5646ac35f90485f20e282aad.oggvorbisstr"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/callate ctm!.ogg"
+dest_files=["res://.godot/imported/callate ctm!.ogg-5873a9da5646ac35f90485f20e282aad.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

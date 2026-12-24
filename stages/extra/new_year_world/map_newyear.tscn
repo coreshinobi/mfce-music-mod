@@ -8,6 +8,8 @@
 [ext_resource type="AudioStream" uid="uid://dwu52cg4w0ltx" path="res://music/side_b/toal nkor - logarithmic digressions.s3m" id="5_b40j4"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="5_iuk4s"]
 [ext_resource type="AudioStream" uid="uid://bdidk587j6hjw" path="res://music/newermod/spirit - xmasmix.mod" id="5_uxo7t"]
+[ext_resource type="AudioStream" uid="uid://cfjuwqt27uld7" path="res://music/side_c/cianeatsgrass - i had a dream Jingle Bells had the freedom motif.ogg" id="6_1ioyl"]
+[ext_resource type="AudioStream" uid="uid://dgtb037015vmj" path="res://music/side_b/Toby Fox - The distance between two.ogg" id="6_a6yu8"]
 [ext_resource type="PackedScene" uid="uid://beu6ovtvrvpfc" path="res://engine/scenes/map/prefabs/dot.tscn" id="6_m78mg"]
 [ext_resource type="Script" uid="uid://w38wmhi8lagh" path="res://engine/scenes/map/scripts/map_camera.gd" id="7_aqcxx"]
 [ext_resource type="Texture2D" uid="uid://lphdnew5hwhv" path="res://gfx/map/maps/map_ny.png" id="7_uxo7t"]
@@ -39,13 +41,13 @@ script = ExtResource("3_0j2s5")
 tweaked_completion_music = ExtResource("4_76elm")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("5_b40j4")])
-music_var_2 = Array[Resource]([])
-music_var_3 = Array[Resource]([])
+music_var_2 = Array[Resource]([ExtResource("6_a6yu8")])
+music_var_3 = Array[Resource]([ExtResource("6_1ioyl")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
-var_2_volume_db = Array[float]([0.0])
+var_2_volume_db = Array[float]([5.5])
 var_2_start_from_sec = Array[float]([0.0])
-var_3_volume_db = Array[float]([0.0])
+var_3_volume_db = Array[float]([2.5])
 var_3_start_from_sec = Array[float]([0.0])
 boss_music_var_1 = null
 boss_music_var_2 = null

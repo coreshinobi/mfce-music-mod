@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://01p5s0y3kgrl"
+path="res://.godot/imported/ParadoxPowerPlaysLaugh 2.wav-3cfdacd4d163ddcccb758788057aad92.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/ParadoxPowerPlaysLaugh 2.wav"
+dest_files=["res://.godot/imported/ParadoxPowerPlaysLaugh 2.wav-3cfdacd4d163ddcccb758788057aad92.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://30k3prw7ytnt"
+path="res://.godot/imported/fifa 17 fail ausraster.wav-806c7346dbf46312c70b262832c29d79.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/fifa 17 fail ausraster.wav"
+dest_files=["res://.godot/imported/fifa 17 fail ausraster.wav-806c7346dbf46312c70b262832c29d79.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

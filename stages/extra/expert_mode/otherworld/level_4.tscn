@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="5_eolmk"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_lw5oq"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="6_8b0sv"]
+[ext_resource type="AudioStream" uid="uid://cvtso3pf584x0" path="res://music/side_a/CoreSHINOBI - Argument -JUNGLE VIBE- (Danganronpa x The Prodigy).ogg" id="6_eu7if"]
 [ext_resource type="AudioStream" uid="uid://b5qlb0pan888w" path="res://music/newermod/Mopz - A Raver.mod" id="6_fb2v3"]
 [ext_resource type="AudioStream" uid="uid://bni4r5xujtmuv" path="res://music/newermod/KOTOKO - CAVE.ogg" id="6_q33h8"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="8_7cvf6"]
@@ -369,7 +370,7 @@ metadata/_custom_type_script = "uid://dh7ob1sbo8lx7"
 script = ExtResource("4_4tnju")
 tweaked_completion_music = ExtResource("5_eolmk")
 ignore_fade_in_tweak = false
-music_var_1 = Array[Resource]([])
+music_var_1 = Array[Resource]([ExtResource("6_eu7if")])
 music_var_2 = Array[Resource]([ExtResource("6_fb2v3")])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
@@ -383,7 +384,6 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("6_q33h8")])
 stop_all_music_on_start = false
 play_globally = 1
@@ -404,7 +404,6 @@ progress_secret_mode_ids = Array[int]([1])
 progress_reset_on_complete = false
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("10_fb2v3")]
-text = Array[String](["KOTOKO - CAVE"])
 
 [node name="SecretUnlocker3" parent="." unique_id=1392872699 instance=ExtResource("6_8b0sv")]
 secrets = Array[String](["otherworld easter eggs"])

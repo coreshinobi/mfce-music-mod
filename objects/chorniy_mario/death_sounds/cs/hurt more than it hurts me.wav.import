@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b8vpod4k3ntyh"
+path="res://.godot/imported/hurt more than it hurts me.wav-af17e265b633e3955c5339111dd9041f.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/hurt more than it hurts me.wav"
+dest_files=["res://.godot/imported/hurt more than it hurts me.wav-af17e265b633e3955c5339111dd9041f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

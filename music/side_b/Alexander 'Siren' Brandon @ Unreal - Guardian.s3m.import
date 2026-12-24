@@ -1,0 +1,20 @@
+[remap]
+
+importer="dudejoe870.openmptimporter"
+type="AudioStreamMPT"
+uid="uid://t3crbyo67vuk"
+path="res://.godot/imported/Alexander 'Siren' Brandon @ Unreal - Guardian.s3m-d66ae3592883fdd69d47ea2ad7a9fa47.res"
+
+[deps]
+
+source_file="res://music/side_b/Alexander 'Siren' Brandon @ Unreal - Guardian.s3m"
+dest_files=["res://.godot/imported/Alexander 'Siren' Brandon @ Unreal - Guardian.s3m-d66ae3592883fdd69d47ea2ad7a9fa47.res"]
+
+[params]
+
+force/mono=false
+playback/loop_mode=1
+playback/interpolation=2
+playback/emulate_amiga_filter=0
+load/skip_plugins=false
+load/skip_subsongs_init=false

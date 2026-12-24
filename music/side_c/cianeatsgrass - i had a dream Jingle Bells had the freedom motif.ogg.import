@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cfjuwqt27uld7"
+path="res://.godot/imported/cianeatsgrass - i had a dream Jingle Bells had the freedom motif.ogg-d8c2f20484df0757b70d87388aabf182.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_c/cianeatsgrass - i had a dream Jingle Bells had the freedom motif.ogg"
+dest_files=["res://.godot/imported/cianeatsgrass - i had a dream Jingle Bells had the freedom motif.ogg-d8c2f20484df0757b70d87388aabf182.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

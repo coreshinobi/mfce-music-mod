@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="12_mcys0"]
 [ext_resource type="FontFile" uid="uid://b1pi0t5byork2" path="res://engine/components/hud/hud_font.fnt" id="13_424ok"]
 [ext_resource type="Texture2D" uid="uid://bm62kwqcqdgkl" path="res://engine/tilesets/castle/gfx/BGCastle.png" id="14_1jxd6"]
+[ext_resource type="AudioStream" uid="uid://djymumre8rva2" path="res://music/newermod/giga - PINK PINK BLAST!.ogg" id="14_myysy"]
 [ext_resource type="Texture2D" uid="uid://datxucicbvxkp" path="res://engine/tilesets/castle/gfx/BGCastleLoop.png" id="15_l14q6"]
 [ext_resource type="PackedScene" uid="uid://dvmhwh1khygq6" path="res://engine/objects/bumping_blocks/brick/brick_gray.tscn" id="16_0d2lu"]
 [ext_resource type="PackedScene" uid="uid://0ugpa0ybv34g" path="res://engine/objects/enemies/rotos/roto_center.tscn" id="17_kvxyq"]
@@ -88,18 +89,6 @@ script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("21_0hy5b")
 trans_inheritances = 7
 
-[sub_resource type="Resource" id="Resource_4jftw"]
-resource_local_to_scene = true
-script = ExtResource("22_e2t8a")
-creation_nodepack = ExtResource("23_jx33t")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_myysy"]
-resource_local_to_scene = true
-script = ExtResource("22_e2t8a")
-creation_nodepack = ExtResource("23_jx33t")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_5koh4"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
@@ -113,6 +102,18 @@ creation_nodepack = ExtResource("23_jx33t")
 trans_inheritances = 7
 
 [sub_resource type="Resource" id="Resource_xoj8x"]
+resource_local_to_scene = true
+script = ExtResource("22_e2t8a")
+creation_nodepack = ExtResource("23_jx33t")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_v6kbm"]
+resource_local_to_scene = true
+script = ExtResource("22_e2t8a")
+creation_nodepack = ExtResource("23_jx33t")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_bd8qu"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("23_jx33t")
@@ -193,7 +194,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Resource" id="Resource_v6kbm"]
+[sub_resource type="Resource" id="Resource_xpllc"]
 resource_local_to_scene = true
 script = ExtResource("22_e2t8a")
 creation_nodepack = ExtResource("56_1vj7g")
@@ -274,7 +275,8 @@ position = Vector2(12672, 224)
 curve = SubResource("Curve2D_k5i2x")
 trigger_area = Rect2(0, 0, 32, 960)
 trigger_bowser = NodePath("../Bowser")
-boss_music = ExtResource("10_ha2ek")
+boss_music = ExtResource("14_myysy")
+boss_music_volume = 3.5
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=1375241548]
 position = Vector2(20464, 448)
@@ -557,23 +559,23 @@ result = SubResource("Resource_4qj43")
 
 [node name="QuestionBlock9" parent="." unique_id=992026078 instance=ExtResource("20_ha2ek")]
 position = Vector2(4208, 144)
-result = SubResource("Resource_4jftw")
+result = SubResource("Resource_5koh4")
 
 [node name="QuestionBlock15" parent="." unique_id=114489486 instance=ExtResource("20_ha2ek")]
 position = Vector2(4176, 144)
-result = SubResource("Resource_myysy")
+result = SubResource("Resource_dc8kd")
 
 [node name="QuestionBlock12" parent="." unique_id=250283884 instance=ExtResource("20_ha2ek")]
 position = Vector2(9904, 16)
-result = SubResource("Resource_5koh4")
+result = SubResource("Resource_xoj8x")
 
 [node name="QuestionBlock13" parent="." unique_id=1504468321 instance=ExtResource("20_ha2ek")]
 position = Vector2(9936, 16)
-result = SubResource("Resource_dc8kd")
+result = SubResource("Resource_v6kbm")
 
 [node name="QuestionBlock14" parent="." unique_id=549361663 instance=ExtResource("20_ha2ek")]
 position = Vector2(10320, 16)
-result = SubResource("Resource_xoj8x")
+result = SubResource("Resource_bd8qu")
 
 [node name="QuestionBlock16" parent="." unique_id=996285803 instance=ExtResource("20_ha2ek")]
 position = Vector2(2736, 272)
@@ -1263,7 +1265,7 @@ trigger_area = Rect2(-100, -340, 200, 820)
 
 [node name="QuestionBlockLifeFarAway" parent="." unique_id=546615797 instance=ExtResource("55_7fpmv")]
 position = Vector2(3184, -48)
-result = SubResource("Resource_v6kbm")
+result = SubResource("Resource_xpllc")
 initially_visible_and_solid = false
 
 [node name="Bowser" parent="." unique_id=1104454406 instance=ExtResource("27_btxmk")]

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bs4al8jlx6ok7"
+path="res://.godot/imported/afirmate ctm.wav-5f8b067a253590a7abe1d4323904f2d5.sample"
+
+[deps]
+
+source_file="res://objects/chorniy_mario/death_sounds/cs/afirmate ctm.wav"
+dest_files=["res://.godot/imported/afirmate ctm.wav-5f8b067a253590a7abe1d4323904f2d5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

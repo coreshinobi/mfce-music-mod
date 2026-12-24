@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://b12englh4x3ya" path="res://music/side_a/Hatsune Miku - Spiral Staircase (Prelude Loop).ogg" id="6_oi3qm"]
 [ext_resource type="Texture2D" uid="uid://usm6n80msr7n" path="res://engine/scenes/map/textures/bg.png" id="6_rfaw3"]
 [ext_resource type="PackedScene" uid="uid://w4jc7nb1lcsy" path="res://engine/scenes/map/prefabs/player.tscn" id="8_oi3qm"]
+[ext_resource type="AudioStream" uid="uid://bukjyu7n0vf17" path="res://music/newermod/Paul Tarsus - A PINK ZONE.ogg" id="8_q2f56"]
 [ext_resource type="PackedScene" uid="uid://beu6ovtvrvpfc" path="res://engine/scenes/map/prefabs/dot.tscn" id="9_q2f56"]
 [ext_resource type="Script" uid="uid://w38wmhi8lagh" path="res://engine/scenes/map/scripts/map_camera.gd" id="10_uvume"]
 [ext_resource type="Texture2D" uid="uid://dii887xxrfhqi" path="res://gfx/fancy_graphics/cloud_light_effect.png" id="11_v6u35"]
@@ -67,8 +68,7 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-music = Array[Resource]([ExtResource("5_cmigl"), ExtResource("5_cmigl")])
-start_from_sec = Array[float]([0.0, 29.53])
+music = Array[Resource]([ExtResource("5_cmigl"), ExtResource("8_q2f56")])
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("6_33iu6")]
 displaying_mode = 1
