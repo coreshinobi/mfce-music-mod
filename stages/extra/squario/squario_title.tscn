@@ -3,12 +3,10 @@
 [ext_resource type="Script" uid="uid://cnus1noarwkl2" path="res://stages/mario_forever_flash/scripts/flash_title_stage.gd" id="1_e27qq"]
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_cqjae"]
 [ext_resource type="AudioStream" uid="uid://dj3lnoycmfbv2" path="res://music/extra/mf_flash/smb_title_lost_levels.ogg" id="3_auujj"]
-[ext_resource type="AudioStream" uid="uid://b67v2p66rfhhd" path="res://music/extra/squario/rendering.mod" id="4_auujj"]
 [ext_resource type="Script" uid="uid://cn67joohcklbn" path="res://engine/components/ui/generic/menu_items_controller.gd" id="4_jcljo"]
 [ext_resource type="FontFile" uid="uid://cyijqik15r3me" path="res://gfx/fonts/QUANTUM.TTF" id="5_yhvcq"]
 [ext_resource type="Script" uid="uid://b6p871suo5jkl" path="res://engine/components/ui/generic/menu_selection.gd" id="6_12ip2"]
 [ext_resource type="Script" uid="uid://cvwo33bpa3jfn" path="res://stages/extra/minix/scripts/minix_end_sel.gd" id="7_xd5t0"]
-[ext_resource type="Script" uid="uid://b07ok684cyaeu" path="res://stages/extra/squario/scripts/squario_music_sel.gd" id="8_4ag53"]
 [ext_resource type="Script" uid="uid://cl31gyhukew6s" path="res://engine/components/ui/generic/menu_selector.gd" id="8_avwyq"]
 [ext_resource type="SpriteFrames" uid="uid://br3qktscdu8fx" path="res://engine/objects/players/prefabs/animations/mario/selector.tres" id="9_f8eba"]
 [ext_resource type="Script" uid="uid://b1fji5ve3eoe0" path="res://engine/components/ui/generic/selector_player_animation.gd" id="10_2rjf2"]
@@ -47,9 +45,8 @@ goto_scene = "res://stages/extra/squario/world_1/map_s1.tscn"
 disable_pause_menu = true
 
 [node name="MusicLoader" parent="." unique_id=896823830 instance=ExtResource("2_cqjae")]
-music = Array[Resource]([ExtResource("3_auujj"), ExtResource("4_auujj"), ExtResource("4_auujj")])
+music = Array[Resource]([ExtResource("3_auujj")])
 channel_id = 2
-play_immediately = false
 subsong = Array[int]([0, 1, 0])
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=896684710]
@@ -62,16 +59,16 @@ offset_bottom = 480.0
 color = Color(0, 0, 0, 1)
 metadata/_edit_lock_ = true
 
-[node name="MenuLayer" type="CanvasLayer" parent="." unique_id=2143708123]
+[node name="MenuLayer" type="CanvasLayer" parent="." unique_id=1704317477]
 
-[node name="Controls" type="VBoxContainer" parent="MenuLayer" unique_id=151818131]
+[node name="Controls" type="VBoxContainer" parent="MenuLayer" unique_id=789602874]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -320.0
-offset_top = -96.0
+offset_top = -83.0
 offset_right = 320.0
 offset_bottom = -12.0
 grow_horizontal = 2
@@ -79,12 +76,12 @@ grow_vertical = 0
 theme_override_constants/separation = 7
 script = ExtResource("4_jcljo")
 focused = false
-prev_screen_node_path = NodePath("Start6")
+prev_screen_node_path = NodePath("Start5")
 
-[node name="Start" type="Label" parent="MenuLayer/Controls" unique_id=644937442]
+[node name="Start" type="Label" parent="MenuLayer/Controls" unique_id=1583038912]
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_colors/font_outline_color = Color(0, 0, 0.0745098, 1)
+theme_override_colors/font_outline_color = Color(0.12549, 0.12549, 0.129412, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("5_yhvcq")
 theme_override_font_sizes/font_size = 18
@@ -92,25 +89,12 @@ text = "Start Game"
 horizontal_alignment = 1
 uppercase = true
 script = ExtResource("6_12ip2")
+selected_sound = null
 
-[node name="Start5" type="Label" parent="MenuLayer/Controls" unique_id=1350053347]
+[node name="Start5" type="Label" parent="MenuLayer/Controls" unique_id=54664426]
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_colors/font_outline_color = Color(0, 0, 0.0745098, 1)
-theme_override_constants/outline_size = 8
-theme_override_fonts/font = ExtResource("5_yhvcq")
-theme_override_font_sizes/font_size = 18
-text = "music: %s"
-horizontal_alignment = 1
-uppercase = true
-script = ExtResource("8_4ag53")
-
-[node name="Start6" type="Label" parent="MenuLayer/Controls" unique_id=1753195901]
-custom_minimum_size = Vector2(0, 22)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 6
-theme_override_colors/font_outline_color = Color(0, 0, 0.0745098, 1)
+theme_override_colors/font_outline_color = Color(0.12549, 0.12549, 0.12549, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("5_yhvcq")
 theme_override_font_sizes/font_size = 18
@@ -119,14 +103,14 @@ horizontal_alignment = 1
 uppercase = true
 script = ExtResource("7_xd5t0")
 
-[node name="Selector" type="AnimatedSprite2D" parent="MenuLayer" unique_id=690180563]
+[node name="Selector" type="AnimatedSprite2D" parent="MenuLayer" unique_id=1727075574]
 position = Vector2(256, 320)
 script = ExtResource("8_avwyq")
 smooth_speed = 0.4
 position_padding = 20
 position_paddings_array = Array[float]([0.0, 0.0, 0.0])
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MenuLayer/Selector" unique_id=1209492580]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MenuLayer/Selector" unique_id=612971779]
 position = Vector2(0, -2)
 sprite_frames = ExtResource("9_f8eba")
 script = ExtResource("10_2rjf2")
@@ -240,6 +224,6 @@ texture = ExtResource("23_ti1e4")
 script = ExtResource("22_0kcxk")
 metadata/_edit_lock_ = true
 
-[connection signal="selected" from="MenuLayer/Controls" to="MenuLayer/Selector" method="handle_selection"]
 [connection signal="selected" from="MenuLayer/Controls" to="Node" method="handle_selection"]
+[connection signal="selected" from="MenuLayer/Controls" to="MenuLayer/Selector" method="handle_selection"]
 [connection signal="menu_selected" from="MenuLayer/Controls/Start" to="." method="start_selected"]

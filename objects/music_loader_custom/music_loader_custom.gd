@@ -33,7 +33,6 @@ const PITCH_PREFIXES: Array = ["smw2-", "smw-", "smas-", "smrpg-", "smb-", "smb3
 @export var boss_music_start_from_sec: Array[float] = [0.0]
 
 var current_music: Array[Resource]
-var is_squario: bool
 var bgm_tweak: int
 
 func _ready():
@@ -154,19 +153,7 @@ func _ready_mus_hacks() -> void:
 		_level.completion_music = tweaked_completion_music
 		_level.DEFAULT_COMPLETION = tweaked_completion_music
 	
-	var scene_path: String = _level.scene_file_path
-	is_squario = _level is Stage2D && "/extra/squario" in scene_path
 	bgm_tweak = SettingsManager.get_tweak("bgm_as_in_version", 0)
-	if is_squario:
-		bgm_tweak = int(SettingsManager.get_tweak("squario_music", 1))
-		if bgm_tweak == 2:
-			music_var_2 = music_var_1
-			boss_music_var_2 = boss_music_var_1
-			var_2_volume_db = var_1_volume_db
-		if bgm_tweak != 0 && _level is Level && SecretsManager.has_meta(&"squario_lvl_complete"):
-			_level.completion_music = SecretsManager.get_meta(&"squario_lvl_complete")
-			_level.DEFAULT_COMPLETION = _level.completion_music
-			_level.completion_music_delay_sec = 3.0
 	
 	if bgm_tweak >= 1 && bgm_tweak <= 3:
 		var _set: bool = _bgm_tweak(bgm_tweak)
@@ -183,8 +170,6 @@ func _bgm_tweak(which: int) -> bool:
 			bowser_trigger.boss_music_volume = boss_music_volume_db[which - 1]
 		if len(boss_music_start_from_sec) > which - 1:
 			bowser_trigger.boss_music_start_from_sec = boss_music_start_from_sec[which - 1]
-		if is_squario && bgm_tweak == 1:
-			bowser_trigger.boss_music_subsong = 1
 	if get("music_var_" + str(which)).size() > 0:
 		current_music = get("music_var_" + str(which)).duplicate()
 		volume_db = get("var_%s_volume_db" % str(which)).duplicate()
@@ -205,8 +190,6 @@ func _change_music(ind: int, ch_id: int) -> void:
 			&"subsong": subsong[ind] if subsong.size() > ind else 0,
 		}
 	]
-	if is_squario && bgm_tweak == 1:
-		options[2].subsong = 1
 	if play_immediately:
 		music_started.emit(ind)
 		bgm_tweak = SettingsManager.get_tweak("bgm_as_in_version", 0)
