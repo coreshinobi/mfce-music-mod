@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cesk80j1kk4lv"
+path="res://.godot/imported/Haloboi3 @ ENMITY - ？？.ogg-c5f7d8e6d4e92df57516a1cb41fa521d.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/Haloboi3 @ ENMITY - ？？.ogg"
+dest_files=["res://.godot/imported/Haloboi3 @ ENMITY - ？？.ogg-c5f7d8e6d4e92df57516a1cb41fa521d.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

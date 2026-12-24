@@ -10,8 +10,10 @@
 [ext_resource type="AudioStream" uid="uid://by50qvo70fvrp" path="res://music/newermod/infinity (de) - shortie12 (mario.exe edit).mod" id="7_664kx"]
 [ext_resource type="AudioStream" uid="uid://boxr50yygki86" path="res://music/side_a/Super Danganronpa 2 - 5th Island Theme Song.ogg" id="7_os7li"]
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="8_hdndj"]
+[ext_resource type="AudioStream" uid="uid://cwlx1b7oq6hda" path="res://music/side_a/Danganronpa - Beautiful Death.ogg" id="8_hwkul"]
 [ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="8_n3ef4"]
 [ext_resource type="PackedScene" uid="uid://cat0b6208nfnh" path="res://components/secrets_manager/secret_unlocker.tscn" id="8_yjlyp"]
+[ext_resource type="AudioStream" uid="uid://bwnj5reg17lcf" path="res://music/side_c/marley jauz, aimdemiir and chugney - underground.ogg" id="9_7ddn4"]
 [ext_resource type="Script" uid="uid://7byhkvlnfxa" path="res://components/secrets_manager/unlock_multiple.gd" id="9_b56t7"]
 [ext_resource type="Script" uid="uid://xa87t7rc25gj" path="res://objects/player_camera_custom/player_camera_custom.gd" id="9_xucbg"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="10_e03xc"]
@@ -116,19 +118,19 @@ width = 640
 height = 400
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Resource" id="Resource_hwkul"]
-resource_local_to_scene = true
-script = ExtResource("31_hkiwj")
-creation_nodepack = ExtResource("30_5wjni")
-trans_inheritances = 7
-
-[sub_resource type="Resource" id="Resource_7ddn4"]
-resource_local_to_scene = true
-script = ExtResource("31_hkiwj")
-creation_nodepack = ExtResource("30_5wjni")
-trans_inheritances = 7
-
 [sub_resource type="Resource" id="Resource_m353i"]
+resource_local_to_scene = true
+script = ExtResource("31_hkiwj")
+creation_nodepack = ExtResource("30_5wjni")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_vca5t"]
+resource_local_to_scene = true
+script = ExtResource("31_hkiwj")
+creation_nodepack = ExtResource("30_5wjni")
+trans_inheritances = 7
+
+[sub_resource type="Resource" id="Resource_tyv8b"]
 resource_local_to_scene = true
 script = ExtResource("31_hkiwj")
 creation_nodepack = ExtResource("30_5wjni")
@@ -156,7 +158,7 @@ colors = PackedColorArray(0.364706, 0.00392157, 0.00392157, 0, 0.364706, 0.00392
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_jh5j3"]
 gradient = SubResource("Gradient_1rth5")
 
-[sub_resource type="Resource" id="Resource_vca5t"]
+[sub_resource type="Resource" id="Resource_e1yk2"]
 resource_local_to_scene = true
 script = ExtResource("31_hkiwj")
 creation_nodepack = ExtResource("52_vbu3f")
@@ -228,7 +230,7 @@ tweaked_completion_music = ExtResource("5_u8hy6")
 ignore_fade_in_tweak = false
 music_var_1 = Array[Resource]([ExtResource("6_wy2b5"), ExtResource("7_os7li")])
 music_var_2 = Array[Resource]([])
-music_var_3 = Array[Resource]([])
+music_var_3 = Array[Resource]([ExtResource("8_hwkul"), ExtResource("9_7ddn4")])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
 var_2_volume_db = Array[float]([0.0])
@@ -727,15 +729,15 @@ position = Vector2(2424, 336)
 
 [node name="QuestionBlock" parent="." unique_id=1833703357 instance=ExtResource("29_i5713")]
 position = Vector2(1648, 272)
-result = SubResource("Resource_hwkul")
+result = SubResource("Resource_m353i")
 
 [node name="QuestionBlock2" parent="." unique_id=1099043645 instance=ExtResource("29_i5713")]
 position = Vector2(1840, 144)
-result = SubResource("Resource_7ddn4")
+result = SubResource("Resource_vca5t")
 
 [node name="QuestionBlock3" parent="." unique_id=140953510 instance=ExtResource("29_i5713")]
 position = Vector2(2896, 48)
-result = SubResource("Resource_m353i")
+result = SubResource("Resource_tyv8b")
 
 [node name="RotoCenter" parent="." unique_id=523930589 instance=ExtResource("32_yho50")]
 position = Vector2(1648, 272)
@@ -1443,7 +1445,7 @@ jumping_height = 300.0
 
 [node name="QuestionBlockLife" parent="." unique_id=1480949130 instance=ExtResource("51_hcvpf")]
 position = Vector2(6704, 1232)
-result = SubResource("Resource_vca5t")
+result = SubResource("Resource_e1yk2")
 
 [node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1494574731]
 position = Vector2(6288, 1408)

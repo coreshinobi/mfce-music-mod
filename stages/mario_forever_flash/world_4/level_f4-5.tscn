@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://1do11cr84k7y" path="res://engine/objects/players/player.tscn" id="5_tcijh"]
 [ext_resource type="Script" uid="uid://cugmax5psc2oo" path="res://engine/objects/players/player_camera_2d.gd" id="6_5oe1s"]
 [ext_resource type="PackedScene" uid="uid://yqftjpfskche" path="res://engine/components/cam_area/cam_area.tscn" id="7_nat16"]
+[ext_resource type="PackedScene" uid="uid://c5s3uwx77gvab" path="res://components/music_overlay/music_overlay.tscn" id="7_pm5eg"]
 [ext_resource type="AudioStream" uid="uid://do2m1kc1sidik" path="res://music/extra/mf_flash/smb1_player_down.ogg" id="8_c1rxs"]
 [ext_resource type="TileSet" uid="uid://draawo3vjkcol" path="res://stages/mario_forever_flash/objects/castle.tres" id="8_k2h7a"]
 [ext_resource type="PackedScene" uid="uid://ugxjxrdao5el" path="res://engine/components/hud/hud.tscn" id="9_acojs"]
@@ -17,9 +18,9 @@
 [ext_resource type="Script" uid="uid://cor7d6o1ein1m" path="res://stages/mario_forever_flash/scripts/final_boss_logic.gd" id="14_dtq4j"]
 [ext_resource type="Texture2D" uid="uid://cwc3illfrnkws" path="res://engine/tilesets/castle/gfx/gray_pipe.png" id="15_lcesf"]
 [ext_resource type="PackedScene" uid="uid://b0b8he2bl1o4o" path="res://stages/mario_forever_flash/objects/bowser_lava_fin.tscn" id="17_j4kjs"]
-[ext_resource type="AudioStream" uid="uid://btk1ebe7xufut" path="res://music/extra/mf_flash/smb_last_battle.ogg" id="17_qmgka"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="17_qo6bl"]
 [ext_resource type="Script" uid="uid://b66w23lsb1766" path="res://gfx/fancy_graphics/scripts/lava_light_pulse.gd" id="18_4w7u5"]
+[ext_resource type="AudioStream" uid="uid://cesk80j1kk4lv" path="res://music/newermod/Haloboi3 @ ENMITY - ？？.ogg" id="18_c1rxs"]
 [ext_resource type="Script" uid="uid://co2tyasfdab1" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_flame.gd" id="21_qmgka"]
 [ext_resource type="Resource" uid="uid://bhj2oucfcluw6" path="res://engine/objects/bosses/bowser/attacks/prefabs/flame.tres" id="22_c1rxs"]
 [ext_resource type="Script" uid="uid://cuk2r1fe7ae7n" path="res://engine/objects/bosses/bowser/attacks/bowser_attack_random.gd" id="23_c1rxs"]
@@ -102,6 +103,8 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
+
+[node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("7_pm5eg")]
 
 [node name="Player" parent="." unique_id=570766581 instance=ExtResource("5_tcijh")]
 position = Vector2(320, 16)
@@ -191,7 +194,7 @@ position = Vector2(368, 176)
 curve = SubResource("Curve2D_lcesf")
 trigger_bowser = NodePath("../Bowser")
 camera_speed = 75.0
-boss_music = ExtResource("17_qmgka")
+boss_music = ExtResource("18_c1rxs")
 boss_music_fading = false
 
 [node name="LavaHeat" type="Sprite2D" parent="." unique_id=927584687]

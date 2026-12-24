@@ -6,9 +6,11 @@
 [ext_resource type="PackedScene" uid="uid://d3srfe2r6fg2u" path="res://engine/objects/core/music_loader/music_loader.tscn" id="2_wyplp"]
 [ext_resource type="Script" uid="uid://diwj4k540d7j" path="res://objects/music_loader_custom/music_loader_custom.gd" id="3_ujily"]
 [ext_resource type="AudioStream" uid="uid://c7matagtmeja5" path="res://music/complete_tweaked.ogg" id="4_5b0gg"]
+[ext_resource type="AudioStream" uid="uid://3dr0wef6mrn0" path="res://music/side_a/marley jauz - koopa swag type beat.ogg" id="5_expdt"]
 [ext_resource type="AudioStream" uid="uid://pxlimj5sye48" path="res://music/newermod/manwe - orcs war.s3m" id="5_x4acr"]
 [ext_resource type="Script" uid="uid://0h3x5dwndovw" path="res://engine/scripts/nodes/effects/quality_visible.gd" id="6_0yjtt"]
 [ext_resource type="Texture2D" uid="uid://bw6tt0msakat6" path="res://engine/tilesets/underground/gfx/underground.png" id="6_5id74"]
+[ext_resource type="AudioStream" uid="uid://cv1asqakw6hya" path="res://music/side_b/michiel van den bos @ unreal - queen of death.it" id="6_nlnqt"]
 [ext_resource type="Texture2D" uid="uid://djuoyh4schdj1" path="res://stages/cutscenes/ending/part_4/gfx/broken_tank_bg.png" id="7_c360q"]
 [ext_resource type="Texture2D" uid="uid://b5qvo4xgdxnrv" path="res://engine/objects/effects/wide_clouds_moving/texture.png" id="7_ojgh1"]
 [ext_resource type="Script" uid="uid://cg3pyfbjfcydc" path="res://engine/objects/effects/wide_clouds_moving/wide_clouds_moving.gd" id="8_n77jf"]
@@ -1009,12 +1011,12 @@ script = ExtResource("1_3u5r1")
 script = ExtResource("3_ujily")
 tweaked_completion_music = ExtResource("4_5b0gg")
 ignore_fade_in_tweak = false
-music_var_1 = Array[Resource]([])
-music_var_2 = Array[Resource]([])
+music_var_1 = Array[Resource]([ExtResource("5_expdt")])
+music_var_2 = Array[Resource]([ExtResource("6_nlnqt")])
 music_var_3 = Array[Resource]([])
 var_1_volume_db = Array[float]([0.0])
 var_1_start_from_sec = Array[float]([0.0])
-var_2_volume_db = Array[float]([0.0])
+var_2_volume_db = Array[float]([8.8])
 var_2_start_from_sec = Array[float]([0.0])
 var_3_volume_db = Array[float]([0.0])
 var_3_start_from_sec = Array[float]([0.0])

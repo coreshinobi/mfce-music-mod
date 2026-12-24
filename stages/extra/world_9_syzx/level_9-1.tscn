@@ -246,7 +246,6 @@ boss_music_var_2 = null
 boss_music_var_3 = null
 boss_music_volume_db = Array[float]([0.0])
 boss_music_start_from_sec = Array[float]([0.0])
-playback_pitch = 1.0
 music = Array[Resource]([ExtResource("9_iu55j"), ExtResource("9_iu55j")])
 play_immediately = false
 
@@ -254,7 +253,6 @@ play_immediately = false
 script = ExtResource("8_uxner")
 
 [node name="MusicOverlay" parent="." unique_id=1155586920 instance=ExtResource("11_f76iu")]
-text = Array[String](["Jichael Mackson - The Grass is Always Greener"])
 
 [node name="Mario" parent="." unique_id=446868583 instance=ExtResource("4_b17jv")]
 position = Vector2(76, 400)

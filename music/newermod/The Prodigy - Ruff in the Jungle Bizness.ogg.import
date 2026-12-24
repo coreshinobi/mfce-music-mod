@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0x4av0l6sm6l"
+path="res://.godot/imported/The Prodigy - Ruff in the Jungle Bizness.ogg-1321b070908e9f86eb679dc5df306c8d.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/newermod/The Prodigy - Ruff in the Jungle Bizness.ogg"
+dest_files=["res://.godot/imported/The Prodigy - Ruff in the Jungle Bizness.ogg-1321b070908e9f86eb679dc5df306c8d.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=25.38
+bpm=0.0
+beat_count=0
+bar_beats=4

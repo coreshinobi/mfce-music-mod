@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3dr0wef6mrn0"
+path="res://.godot/imported/marley jauz - koopa swag type beat.ogg-3e6b4e8a9672b6aebfd4062b7ff21ad7.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/side_a/marley jauz - koopa swag type beat.ogg"
+dest_files=["res://.godot/imported/marley jauz - koopa swag type beat.ogg-3e6b4e8a9672b6aebfd4062b7ff21ad7.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=4.42
+bpm=0.0
+beat_count=0
+bar_beats=4
